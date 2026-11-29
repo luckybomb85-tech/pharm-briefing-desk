@@ -1,0 +1,75 @@
+{
+  "schema_version": "briefing-editorial-v1",
+  "date": "2026-11-29",
+  "timezone": "Asia/Seoul",
+  "status": "editorial-selected",
+  "generated_by": "daily-editorial-snapshot-v3",
+  "editorial_scope": "중요 기사만 선별한 자동 브리핑. 주말도 최소 건수 없음",
+  "test_run": false,
+  "domestic": [
+    {
+      "title": "한인 신약개발 과학자들이 함께 쌓아 올린 25년의 거탑",
+      "summary": "1987년부터 도입된 물질특허 제도 이후, 미국과 한국에서 활동하는 한인 신약개발 과학자들이 교류하며 국내 제약산업 발전에 기여해왔다. 2001년 미국에 KASBP를 설립하고, 이후 귀국한 과학자들이 국내 연구 개발에 참여하며 네트워크를 확장해왔다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81115",
+      "source_name": "히트뉴스",
+      "published_at": "2026-11-28T21:00:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "올해 바이오텍 쇼핑에 600조 쓴 빅파마…내년 인수 경쟁 더 뜨거워진다 - Chosunbiz",
+      "summary": "(제목 기준·원문 미검증) 2026년 글로벌 빅파마들이 바이오텍 인수에 약 600조 원을 투입하며 시장 경쟁이 심화됐다. 내년에도 빅파마들의 대형 인수합병과 투자 경쟁이 더욱 치열해질 전망이다.",
+      "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbkZRLXRKVXVwNmoybHU3bGl5UThsOXRIR3hZMlhXUGJlcmt6cG14bG9RNEhyVy1MdTI4aFFzYVVNNHhuaFg3dE1SQzhVb1FqLWJndWYzVTBBWVVzak9nZVltZTdrcEJoTklMV2NNSVdlNmpGNUxzQjhSZXd0Ul9OMkEwVW9fc0nSAZsBQVVfeXFMTTlmWnZTZzd4R3puN1BqdmZYMks0TmNrMklQSHp5Q3JSQTAyTnRlWHZGd2Z2ODZMSUZ1WC0zU0tSY3UwTXlBbmlFdTg1di0yclRlZ1lBUU5tdGtEUEw2R3h5RnpZY3ZfQS0ya1lPZGNFcnVEc1hVNjd0ejJmR2lrWnp1Rkc2OER1UFAtcmlPVHFQQnMwQ0g5U2JjT1U?oc=5",
+      "source_name": "조선비즈",
+      "published_at": "2026-11-28T21:00:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "바로팜, 영업익 300억 청사진…적자 정우신약 인수 변수 - 데일리팜",
+      "summary": "(제목 기준·원문 미검증) 바로팜이 영업이익 300억 원 달성을 목표로 하는 가운데, 적자 상태인 정우신약 인수가 경영 변수로 작용하고 있다. 양사의 합병 및 인수 효과가 기업 실적에 미칠 영향이 주목된다.",
+      "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEci0zdVM3bW9GUXN6OGNxNlh3NTZndU1UWmlpVEVMalBoaFNTSkJmbEctSHBwUDBvNjBTN2hhcXBPLWFFTS1OakFvSWdjUlVIcENjWDRB?oc=5",
+      "source_name": "데일리팜",
+      "published_at": "2026-11-28T03:05:02+00:00",
+      "tag": "신약·임상",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "한국공학대 교원기업 '생분해성 두개골 임플란트', 美 FDA 시판 허가 - 머니투데이 - 머니투데이",
+      "summary": "(제목 기준·원문 미검증) 한국공학대학교 교원기업이 개발한 생분해성 두개골 임플란트가 미국 FDA 시판 허가를 획득했다. 이는 국내 기술로 개발된 의료기기가 미국 시장에 진출하는 중요한 성과다.",
+      "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pN1B0dlJFcHRyQ3N6d21LeHJjWk9GWW9PYTBDek9uZ3lyMUl3VTJLblhqSU90NVdjVDY0QnJDdXpSeDhZa2tjNEF3UzdUOEhYSVZUbjhhZ3ZTdG9iY1J5RG4zNUZCTHo3bVNZclRDNVBDV0NhdW800gF8QVVfeXFMUDlxZDctRHZCVUptM0hYVGJNOWJ6THI5QnZwNGFXS1A2T1Nodk9mc1dFV0xrSHdoaTVLeUh6NUt1WTBmRTNqY00wYWxRZU5zQVFaanhjMy1sZUcyMjd2Y09feFZiTE9fR1F0alptNk1KS0NRTDgzdnBjN19fNA?oc=5",
+      "source_name": "머니투데이",
+      "published_at": "2026-11-28T06:59:14+00:00",
+      "tag": "허가·규제",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "식약처, AI·멀티오믹스로 의약품 부작용 예측한다 - 데일리팜",
+      "summary": "(제목 기준·원문 미검증) 식품의약품안전처가 인공지능과 멀티오믹스 기술을 활용해 의약품 부작용을 사전에 예측하는 시스템 개발에 나섰다. 이번 기술 도입은 약물 안전성 확보와 신약 심사 혁신에 기여할 것으로 기대된다.",
+      "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2SDhhZ2pHVlBVdE5PclBZNjBaX2tJVWRhME10dURrZUNCUERRQ0xRc2pTUWhwSHd2TUlPRjBRYVB5X2VoTzZLS0FxRjVlTlZ6d1FfNlNB?oc=5",
+      "source_name": "데일리팜",
+      "published_at": "2026-11-28T03:06:32+00:00",
+      "tag": "허가·규제",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    }
+  ],
+  "global": [],
+  "patent": [],
+  "telegram": false,
+  "publish_allowed": false,
+  "selected_count": {
+    "domestic": 5,
+    "global": 0
+  },
+  "note": "원문 확인이 완료되지 않은 기사는 별도 표시. 이 파일은 공개 데스크 보존용이며 텔레그램 자동발송을 의미하지 않는다."
+}
