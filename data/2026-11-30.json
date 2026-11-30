@@ -1,0 +1,218 @@
+{
+  "schema_version": "briefing-editorial-v1",
+  "date": "2026-11-30",
+  "timezone": "Asia/Seoul",
+  "status": "editorial-selected",
+  "generated_by": "daily-editorial-snapshot-v3",
+  "editorial_scope": "중요 기사만 선별한 자동 브리핑. 주말도 최소 건수 없음",
+  "test_run": false,
+  "domestic": [
+    {
+      "title": "메지온, 폰탄 이어 2조 신장질환 시장 정조준…美 임상 3상 직행 추진 - 팜이데일리",
+      "summary": "(제목 기준·원문 미검증) 메지온이 2조 원 시장으로 예상되는 신장질환 치료제 개발을 위해 미국 임상 3상에 바로 진입하는 절차를 추진하고 있다. 폰탄 수술 환자군에 이어 신장질환 시장을 정조준하는 전략이다.",
+      "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UMmlRb3dEbktiNVRVVThVY29iZk96ZWdsQ3RFV2Rfdm9BOEp3dzdoRm5Bc0VRbGVGX29ha0JTNGxpQ1FIWUthMTVTS1F0bTBuVlFOTTJkVGxfTVA4azZzSmRyYUp0aVRYeHByN1V3?oc=5",
+      "source_name": "이데일리",
+      "published_at": "2026-11-29T22:00:06+00:00",
+      "tag": "신약·임상",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "일동제약, 3Q 영업현금 228억·전년比 777%↑…유노비아 합병 후 신약 집중",
+      "summary": "일동제약이 유노비아 합병 이후 영업활동현금흐름이 776.9% 증가하며 신약 R&D에 집중할 자금을 확보했다. 주요 신약 후보물질의 임상 및 사업화 예산을 본사에서 통합 관리하며, 파도프라잔의 국내 임상 3상 주요 결과도 확보된 상황이다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=30794",
+      "source_name": "더바이오",
+      "published_at": "2026-11-29T21:40:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "간병 급여화 모형 '판갈이'…고도환자군 확대 등 평가기준 대폭 개선되나",
+      "summary": "보건복지부가 요양병원 간병 급여화 시범사업 모형을 현장 반영을 대폭 강화해 손질 중이다. 의료중심 요양병원 용어는 삭제하고, 고도장애 환자군 범위를 넓혀 참여 요양병원 확대를 모색한다. 12월 열리는 온라인 설명회에서 구체 개선안을 공개할 예정이다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48238",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-11-29T21:08:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "‘아일리아’ 정조준한 MSD, 인제니아 신약 5천명 3상 베팅…‘마일스톤 잭팟’ 구조 뜯어보니 - 팜이데일리",
+      "summary": "(제목 기준·원문 미검증) MSD가 인제니아의 신약으로 아일리아를 경쟁 대상으로 삼아 5천명 규모의 3상 임상시험에 도전하며 마일스톤 기반 계약 구조가 주목받고 있다.",
+      "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44aVhxbHlwS1pKRFN3bUh5Z3lscC1MdzUzelBQLTJlZy1CZDh1dVFxeXllRGhyYTdrcGhrb2RHRTFROXJQdUZXQjkxbFBKaHJfOWlUdGRRa3VYTnh6c0ROVXZ0REw4Yjh3Uk1sZHd3?oc=5",
+      "source_name": "팜이데일리",
+      "published_at": "2026-11-29T22:15:03+00:00",
+      "tag": "신약·임상",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "알지노믹스 “임상서 RNA 기술력 검증…비만·암백신도 적용 가능” - 서울경제",
+      "summary": "(제목 기준·원문 미검증) 알지노믹스가 임상시험에서 RNA 기술력을 검증했으며 비만과 암 백신에도 해당 기술을 적용할 수 있음을 밝혔다.",
+      "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oaWlnaUlBTHhrcFlQTDJTc3dvVVp4ZDBCMHV3SE5XWVJOazgtLUN6Uk1uQ1lzT0tzZmxiRFZZb2xpZW9GaV9za3JCbC1BRlFmWFHSAVNBVV95cUxQZDMtNENXUVhfQ1JMWVJOOHRVVjIwQjI0M25nTTlreUttQktLbG82NkkyQnV0eXFCRE9OZ0J2cnEzM2J0b1NuN1IyZC00dHczanl0bw?oc=5",
+      "source_name": "서울경제",
+      "published_at": "2026-11-29T22:00:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "‘기능적 완치’ 시대 열린 B형 간염…국내외 제약바이오, 신약 개발 잰걸음",
+      "summary": "만성 B형 간염 치료의 목표가 기능적 완치로 확대되면서, 다국적 제약사 GSK는 RNA 기반 치료제 힙사고의 중국 허가를 받았다. 힙사고는 글로벌 임상 3상에서 기능적 완치율을 확인했고, GSK는 siRNA 후보물질과 병용 임상 2b상도 진행 중이다. 오스퍼바이오는 ASO 치료제 AHB-137 임상 3상을 실시하며 장기 추적 관찰에서 기능적 완치 유지가 확인됐다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=30795",
+      "source_name": "더바이오",
+      "published_at": "2026-11-29T21:20:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "종근당 '텔미누보' 조기 약가인하 일단 모면… 내년이 변수",
+      "summary": "종근당의 텔미누보가 후발약 진입으로 인한 조기 약가인하 위기를 특허 분쟁을 통해 내년으로 유예했다. 지엘팜텍은 특허 소송으로 제품 발매를 잠정 연기하고 무효심판도 청구해 분쟁 중이다. 특허 결과에 따라 내년 다시 약가인하 가능성은 남아 있다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81201",
+      "source_name": "히트뉴스",
+      "published_at": "2026-11-29T21:07:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "\"아리바이오가 단독요법서 확인한 유효성, 다음은 장기 투약 가치\"",
+      "summary": "아리바이오 알츠하이머병 경구 치료제 후보 AR1001이 글로벌 임상 3상에서 기존 증상완화제를 복용하지 않은 단독요법군에서 1차 평가지표를 충족하며 약 3.5개월 질병 진행 지연 효과를 보였다. 전체 환자군에서는 통계적 유의성 미확보다. 연장시험 데이터 분석으로 장기 투약 시 약 7.2개월까지 연장 가능성도 제시됐다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81177",
+      "source_name": "히트뉴스",
+      "published_at": "2026-11-29T21:06:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "약은 급여인데 검사는 비급여… 정밀암 환자 울리는 '진단 장벽'",
+      "summary": "암 치료에 중요한 유전체 분석 검사가 비급여로 인해 환자의 검사 부담이 크고 진입 장벽이 높다는 지적이 제기됐다. 특히 난소암의 HRD 검사 등은 비급여로 환자 부담이 수백만원에 달해 정밀진단 미실시 및 조기 치료 기회 손실 우려가 크다. 검사 급여화 및 약제와 검사 연계 급여 정책 개선이 필요하다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81088",
+      "source_name": "히트뉴스",
+      "published_at": "2026-11-29T21:05:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "보령, 항암신약 개발 속도···기술도입·자체 개발 병행 - 메디칼업저버",
+      "summary": "(제목 기준·원문 미검증) 보령제약이 항암신약 개발을 가속화하기 위해 기술도입과 자체 신약 개발 작업을 동시에 진행하고 있다.",
+      "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zZC1XSUJUZnR1TTUzSXF2Mzd3OFBIMlc2NDNadzhXa3JfQmpCcjl6MHpWTnJRY2c4bjhzWlI5dzdRbUNiejlEQmtiUDM5akU3NkxFcW1EY3EzTlJKV3RLMkVVbmJheHhqZF9J?oc=5",
+      "source_name": "메디컬옵저버",
+      "published_at": "2026-11-29T21:03:43+00:00",
+      "tag": "신약·임상",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "[데스크 시선] 약가협상 연장, 어디까지 '비밀'인가 - 데일리팜",
+      "summary": "(제목 기준·원문 미검증) 최근 약가협상 연장 과정에서 정보 비공개 문제가 심화되면서 제약업계에서 투명성 강화 요구가 커지고 있다.",
+      "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGelRTdGItTjdWa0ZDb3NGUDZwSDZOUEkyT2pjMnJ5TFFCLW1qUUhxdEl3TjRkbFJGcEcyZzZadU5NSnBsQ0ZNV1FyM2xDVlVTZnZ6NUVn?oc=5",
+      "source_name": "데일리팜",
+      "published_at": "2026-11-29T21:00:33+00:00",
+      "tag": "약가·급여",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "기술수출 늘어도 제약주 급락…2027년엔 ‘계약 이후’가 관건",
+      "summary": "올해 국내 제약바이오 기업의 기술수출 선급금은 연평균의 2배 이상 증가했으나 코스닥 제약지수는 61% 하락했다. 키움증권은 내년 투자심리 변화를 좌우할 변수로 해외 후속 임상 진전과 미국에서 제품 판매 성과를 꼽았다. 중국 기업과 경쟁 심화, 국내 기업 간 공동개발도 증가 추세다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48243",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-11-29T21:02:00+00:00",
+      "tag": "기술수출·계약",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "스페인 알미랄, 中심시어 ‘IL-2’ 아토피 2상 \"1차 충족\" - 바이오스펙테이터",
+      "summary": "(제목 기준·원문 미검증) 스페인 제약사 알미랄이 중국 심시어와 공동으로 개발 중인 아토피 치료제 ‘IL-2’가 임상 2상에서 1차 목표를 충족시켰다.",
+      "source": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBla2tmc2hxZFdpSjF6VUJDT2NDOUd6a2xzSloxM3RnV3oxcFFNekt6bW51S0pfdkNmLWdWQWdsaVp5alR3VnJrVUlFRXdfT0hRQkpSZG5xMA?oc=5",
+      "source_name": "바이오스펙테이터",
+      "published_at": "2026-11-29T21:34:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "\"바이오헬스 싱크탱크 연구소 추진…정책과 보건산업 선도\"",
+      "summary": "한국보건산업진흥원은 보건의료·제약바이오·화장품 산업 변화를 선도할 연구소 신설을 목표로 하고 있다. 고상백 원장은 의사과학자 지원과 현장형 전문인재 양성, 재생의료·화장품 통합 조직 확대 준비 계획을 밝혔다. 12월 연구소 설립 관련 조직개편 논의 예정이며 산학연병과 긴밀 소통을 강조한다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48239",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-11-29T21:12:00+00:00",
+      "tag": "산업·정책",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "제일약품 子 온코닉테라퓨틱스, R&D 조직 재편…AI·중개연구 기능 강화",
+      "summary": "제일약품의 신약 개발 자회사 온코닉테라퓨틱스가 AI 전담 조직 신설과 중개연구개발 기능을 강화하며 R&D 조직을 재편했다. 연구개발비가 전년 대비 3.4배 증가했고, 췌장암·난소암 등 대상 PARP 이중 표적 신약 후보물질과 경구용 근육대사 질환 치료제 개발에 집중하고 있다. 글로벌 임상 준비와 기술이전도 추진 중이다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=30792",
+      "source_name": "더바이오",
+      "published_at": "2026-11-29T21:10:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "제약회사 투자부동산 1조원 돌파… 2년 새 30% 늘었다",
+      "summary": "국내 44개 상장 제약사의 투자부동산 장부금액이 1조1677억원으로 2년 동안 30% 증가했다. 증가액 대부분은 일부 제약사에 집중됐으며, 진양제약·종근당·광동제약 등이 큰 폭으로 늘렸다. 투자부동산은 임대수익 또는 자본 차익 목적의 부동산으로, 유형자산 증가율보다 크게 상승했다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81197",
+      "source_name": "히트뉴스",
+      "published_at": "2026-11-29T21:08:00+00:00",
+      "tag": "기업·경영",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "콜레라로 '최대 실적' 유바이오로직스, 공공백신 '3각 편대' 시동",
+      "summary": "유바이오로직스가 경구용 콜레라 백신으로 최대 분기 실적을 기록하고, 장티푸스 및 5가 수막구균 백신을 WHO PQ 획득 등으로 국제 공공조달 시장 진입을 준비 중이다. 1115억원 규모 제3공장 건립도 추진하며 생산 능력 확충에 나선다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81198",
+      "source_name": "히트뉴스",
+      "published_at": "2026-11-29T21:04:00+00:00",
+      "tag": "기업·경영",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "의료현안, 6개월간 104건…숫자로 본 의협의 대응 전략 - 메디파나뉴스",
+      "summary": "(제목 기준·원문 미검증) 대한의사협회가 최근 6개월간 104건의 의료현안에 대응하며 체계적인 대응 전략을 구축했음을 공개했다.",
+      "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81LWdHU1k0ZUVPeHhyZkVXOGlaVklURERheTRvX1BONUNQamxrQXg1QU4zdWZzVUxOcGxMcy1Jdi01MWp4TkJhZWdWelNmcjdvT21KVG1kSnoxRk84NGhwV2hJeEhZRjRUTTJJ?oc=5",
+      "source_name": "메디파나뉴스",
+      "published_at": "2026-11-29T21:00:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    }
+  ],
+  "global": [],
+  "patent": [],
+  "telegram": false,
+  "publish_allowed": false,
+  "selected_count": {
+    "domestic": 18,
+    "global": 0
+  },
+  "note": "원문 확인이 완료되지 않은 기사는 별도 표시. 이 파일은 공개 데스크 보존용이며 텔레그램 자동발송을 의미하지 않는다."
+}
