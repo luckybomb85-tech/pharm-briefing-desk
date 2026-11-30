@@ -1,43 +1,72 @@
 {
-  "total_input": 117,
-  "ranked_count": 3,
+  "total_input": 130,
+  "ranked_count": 5,
   "shortlist": [
     {
-      "title": "Big Pharma's Biotech Shopping Spree Tops $444 Billion as Patent Cliff Looms - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vSjZJMWJNS0tBc0wxQnFWbEhiUkpGc2VNajJxbW5udzdlWDJhQk5NczdCRTh4TklEeTY5NUI4Nm1lVldRNTNtcl9rTk9EQnNEV0hYdDUwdHplb3VBZEw0bU51Q1RSZUM3dVA2U0NVeEpzMjhFRnc?oc=5",
-      "published_at": "Sat, 28 Nov 2026 22:05:00 GMT",
-      "source": "Global gap recovery",
+      "title": "Ascentage Pharma Completes Enrollment of All Planned Patients in Global Registrational Phase III Study of Lisaftoclax for AML - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOY0ZvdlJEQWYwc1VuNXRTUjN6MjFWdnVuN1pwZ3otM0VEb1RFdUJCbEtGSVk3dVZlaXplTk5WaG83Y0p3cXZBeDRrcHN2UDNrYkplTEd0VXBBc2s4VUVWWmttTVVZS0VXZEE4aXdFVkRzb0kwZFdvdkpibFZSMjdieUNURXJpY0JIakhuN0ZDdWU5S29LQnpZQXZuR3N3MGhjQVlnR3ZoOUhjVm1PcUFRQ0hWZUpvMmhWeVJJbkFBVjJaVnJvMkZlUHRnNzdlZGl2QklqNGRxVWE1bDVSR1Jpb2pTcUZnRkZPZXhUS0h2WDZ2NVhwaVV2Tg?oc=5",
+      "published_at": "Mon, 30 Nov 2026 01:31:07 GMT",
+      "source": "BioSpace",
       "group": "GLOBAL",
       "verified_original": false,
       "timestamp_origin": "feed_or_index",
-      "score": 6,
+      "score": 4,
       "signals": [
-        "DEAL",
-        "IP"
+        "CLINICAL"
       ],
       "editorial_status": "DISCOVERY_READY",
       "original_url_verified": false
     },
     {
-      "title": "Class 2 Device Recall Chirp Halo Menstrual Relief Muscle Stimulator Pads - U.S. Food and Drug Administration (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXb2dMb3JWX2FUVk1yMWhfX21MMnAxaGxtZTVtak9CS0JDNzIyVEUxdDRZY1RhNFdBY2xvT0RQdHR5VFc2TzNXbzVPYThXM09iaXBnRmxLTHExaWcxWlBLWjZZTTVLZ0Rzc20zbENwUER4SUwyR2Q4RXFIQUdKSGM?oc=5",
-      "published_at": "Sat, 28 Nov 2026 08:21:31 GMT",
-      "source": "FDA Drugs",
+      "title": "Lupin Announces U.S. FDA Approval and Launch of Sitagliptin Tablets, USP in the United States - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTnhvMWcxZXYzSGhjeEJ6MHlPMlNITldISWxTem9ndWRodFFSTUQxOGo2bEtkNmwzNnRRdUlhc1VuOGc5aVRUbXFWbnhZY1RJTHJ3SkVxemtZY1JUejFDRl9EbDVzc3lQWmgtMDJlY29rWGIyOWI5ZXB2bmVQRXh2V09RaWRYTlRSRG5PNHlRU0pqRk9fMDM4YWZMRXc5NWdLS3VEQ21oczJoWFdaLVhidWpZRi1TeVl2U3pSUXI5MWlTekdnbk1lZFZqdw?oc=5",
+      "published_at": "Mon, 30 Nov 2026 00:57:16 GMT",
+      "source": "BioSpace",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 4,
+      "signals": [
+        "REGULATORY"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Sol-Gel Technologies to Host Conference Call to Discuss Top-Line Results from Pivotal Phase 3 Clinical Trial of SGT-610 in Gorlin Syndrome - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNU0dWakpNbmd2bEtjZUMtdWZURHRhZUd2TUgyaHJVRWlJd3pEUVh5a2k5LWY2V0d6NGlEQWlqWERHdHBNRDY4VXRLZ3NkUE15NEM0cWNhY2c1X2pFME5aMTFuVmx0Q211SkVFMFltRTNka0dPbDhsSHZLcTItdFZPMGNJNU9zeGxoVzBOYURuWXllNGhFNGZSZTFnb3FjTkJKNE5KMzFEZGRjY2pNUjRDMUxQcDNRZm44WjdsekdSS19yS2w1Z0hjdDFvZ1pKYmhKc0xDbU53MWdJemxMUGxUS25TNnVxX0JOdGJ1aWlhZkRITnJXRVpsSXRDWWk3VnVsblcxRTNKdVhZUQ?oc=5",
+      "published_at": "Mon, 30 Nov 2026 00:57:16 GMT",
+      "source": "BioSpace",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 4,
+      "signals": [
+        "CLINICAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Eli Lilly Expands Cancer Pipeline With $20 Billion in Deals - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41Wkp5MldZMnBJX0RkQnFza29mb2dMUjI0eUVaQ1RiYlh1eVlvczlmckZSOVFlX2FZQUROUmZUc01PTkM4TjUyeVg2QVhFU1M3dHp6Zm9EUkRIWWtnUVJDZDFpSGRVeVBJVnc?oc=5",
+      "published_at": "Sun, 29 Nov 2026 09:17:55 GMT",
+      "source": "Global gap recovery",
       "group": "GLOBAL",
       "verified_original": false,
       "timestamp_origin": "feed_or_index",
       "score": 3,
       "signals": [
-        "SAFETY"
+        "DEAL"
       ],
       "editorial_status": "DISCOVERY_READY",
       "original_url_verified": false
     },
     {
-      "title": "US Black Friday online spend rises 11% to a new high of $13.1 billion - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNTJIWUpidWRfdHdlYTBGRHFseHBGSm9rQnVTNzBfSGhZQnBnUFJFRVE2TDlCM3JSNEpieHJISnBhNDVsODZxYTktRjRrLVc1OFB1VnhWd0h4UktMa0JwSzBQdGlsUFU1RnRJWFdXMVJUWnBxcVdkdjltS1kyajFpSHE3RkhCZFM4aVlIQkJBVGFWWU9jblFFUXB1bGg3UlZ6SU85VTh2R09KWGNKWnBfZ3BjdnZXZ0FXdWx5UUZsSVBwUzNvSVFGaTZvZURqTnVIWGow?oc=5",
-      "published_at": "Sat, 28 Nov 2026 15:52:00 GMT",
-      "source": "Reuters",
+      "title": "Fulcrum Therapeutics Declares Special Cash Dividend in Connection with the Proposed Merger with Slate Medicines - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaTIyQ2NmdmVrNjVfeXJnV2VaSnI5WGtmYjRLdEVsM0c3QmIwYVVMOE1IWHF2VlVHRDFsSHBkVTAtRTNPVHVTZ2xBdUdFSnA0cm9sUDBSVERSb3VDU3kwWlg5MjU2VFVmdlphOWpVQkY1QWtZZ1V2eUgtaGl6QUpnVEYwbThTbV96X3diWVBWNC14YXFfNFJrc0pXSlBEQ3BuNGVVX3NleWtkMnhMSG5faDVuZGV6U2pKUzlaTG9xeG1sYW5NOE9LaER6cFpuR1F2ZFBaeXYyVDVBc2paQXFyS3lzS3JYQQ?oc=5",
+      "published_at": "Mon, 30 Nov 2026 01:06:22 GMT",
+      "source": "BioSpace",
       "group": "GLOBAL",
       "verified_original": false,
       "timestamp_origin": "feed_or_index",
