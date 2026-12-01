@@ -1,0 +1,130 @@
+{
+  "schema_version": "briefing-editorial-v1",
+  "date": "2026-12-01",
+  "timezone": "Asia/Seoul",
+  "status": "editorial-selected",
+  "generated_by": "daily-editorial-snapshot-v3",
+  "editorial_scope": "중요 기사만 선별한 자동 브리핑. 주말도 최소 건수 없음",
+  "test_run": false,
+  "domestic": [
+    {
+      "title": "리브스메드, 수술로봇 ‘스타크’ 日 인허가 작업 착수…韓 이어 해외 영토 확장",
+      "summary": "리브스메드가 차세대 복강경 수술로봇 ‘스타크’의 일본 의료기기 허가 절차에 돌입했다. 국내 허가를 연내 목표로 하며, 일본도 기존 수술기구 판매망을 활용해 로봇 시장 진입을 추진한다. 스타크는 다관절 수술기구 기술과 유연한 ‘2카트 4암’ 구조를 특징으로 하고 있다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=30851",
+      "source_name": "더바이오",
+      "published_at": "2026-11-30T22:25:00+00:00",
+      "tag": "허가·규제",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "화농성 한선염 신약개발 잰걸음…빅파마 각축, 아이엠바이오도 이중항체 도전",
+      "summary": "글로벌 제약사들이 만성 염증성 피부질환 화농성 한선염 치료제 개발에 속도를 내고 있다. 노바티스의 경구용 BTK 억제제 ‘랩시도’ 임상 3상 결과가 엇갈린 가운데, 애브비는 이중 인터루킨 억제 항체 ‘루티키주맙’의 임상 3상에서 유효성을 입증했다. 국내 아이엠바이오로직스와 사노피도 이중 표적 신약으로 임상에 나서고 있다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=30855",
+      "source_name": "더바이오",
+      "published_at": "2026-11-30T22:10:14+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "美 FDA, ‘장기지속형 주사제’ 허가 효율화 논의…K바이오 진입장벽 낮아질까",
+      "summary": "미국 FDA가 장기지속형 주사제 제네릭 복제약의 개발과 허가 심사 효율화를 위한 워크숍을 개최한다. 체외 약물방출시험과 약동학 모델링 활용 방안을 논의해 임상 기간과 시험 규모 축소를 모색 중이다. 국내 기업들도 비만 등 장기지속형 주사제 개발을 본격화하고 있어 허가 전략 수립에 중요한 계기가 될 전망이다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=30853",
+      "source_name": "더바이오",
+      "published_at": "2026-11-30T21:55:00+00:00",
+      "tag": "허가·규제",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "‘K바이오’ R&D 판 키운다…신약 발굴·임상 개발 전담 조직 신설 잇따라",
+      "summary": "신라젠, 유바이오로직스 등 국내 바이오기업들이 신약 후보물질 발굴과 임상 개발 기능 강화를 위해 전담 조직을 신설하거나 재편하고 있다. 항암신약 ‘BAL0891’ 임상과 백신 임상 개발체계를 개선하는 등 전문 인력 확충과 임상 데이터 분석, 중개연구 기능도 강화 중이다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=30852",
+      "source_name": "더바이오",
+      "published_at": "2026-11-30T21:45:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "식약처 신속심사 4년, 62품목 허가…35품목은 기존 치료제 없던 질환에",
+      "summary": "식품의약품안전처는 2022년 9월부터 4년간 중증·희귀질환 치료제에 대해 신속심사 제도를 운영하며 77개 성분 지정, 62개 품목을 허가했다. 허가 품목 중 35개는 기존 치료제가 없는 질환을 대상으로 하며, 평균 심사 기간은 법정 처리기한 대비 약 25% 단축된 66근무일이었다. 빌베이캡슐과 핀테플라액 등 일부 품목은 허가와 건강보험 평가·협상을 연계해 환자 치료 접근성을 개선한 사례로 꼽힌다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48261",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-11-30T21:12:00+00:00",
+      "tag": "허가·규제",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "혈우병 예방약 ‘하임파지’ 12월 1일 급여…허가 10개월 만",
+      "summary": "한국화이자제약의 혈우병 예방약 ‘하임파지프리필드펜주 150mg/mL’가 지난 2월 식약처 허가 후 10개월 만인 12월 1일부터 건강보험 급여가 적용된다. 주 1회 피하주사 투여되는 이 약은 기존 치료제 대비 출혈 횟수를 줄이는 효과가 입증됐고, 복지부는 대체약제 가중평균가를 기준으로 약가를 협상해 재정 소요 부담을 완화했다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48259",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-11-30T21:08:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "마운자로 급여 재도전…가격 분리에 위험분담제 활용 타당한가",
+      "summary": "한국릴리는 당뇨병 치료제 ‘마운자로’의 급여 등재를 재추진하며 적응증별 가격 분리를 위해 위험분담제 활용 방안을 모색 중이다. 다만 위험분담제는 희귀질환·항암제 중심인 점과 당뇨병 환자 규모를 고려할 때 현실적 어려움이 지적된다. 제약업계 내에서는 기존 약가유연계약제가 현실적 해결책이라는 의견이 우세하다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81225",
+      "source_name": "히트뉴스",
+      "published_at": "2026-11-30T21:07:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "GLP-1 오남용 지정 한 달째 제자리… 후속 일정 감감무소식",
+      "summary": "GLP-1 계열 비만치료제의 오남용 우려 의약품 지정 심사가 대통령 직속 규제합리화위원회에서 내부 문제 제기로 인해 지난달 회의 연기 후 후속 일정이 잡히지 않고 있다. 의료계와 환자단체는 오남용 규제와 환자 치료권 보호 간 균형 필요성을 강조하며 추가 의견 수렴 절차가 진행 중이다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81236",
+      "source_name": "히트뉴스",
+      "published_at": "2026-11-30T21:05:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "임강섭 복지부 첫 제약바이오산업과장, 퇴직 4개월 만 김앤장 합류",
+      "summary": "임강섭 전 보건복지부 제약바이오산업과장이 명예퇴직 4개월 만인 12월 1일 김앤장 법률사무소 고문위원으로 합류했다. 임 전 과장은 복지부에서 제약바이오 산업 육성 정책과 투자유치, 혁신 전략 수립을 총괄했으며, 앞으로 김앤장에서 제약바이오 규제·보험·보건의료 전반에 관한 자문 역할을 맡을 예정이다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81223",
+      "source_name": "히트뉴스",
+      "published_at": "2026-11-30T21:03:00+00:00",
+      "tag": "산업·정책",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "식약처, 온라인 의료기기 불법광고에 ‘위반 사실 게시’ 요청한다",
+      "summary": "식품의약품안전처는 의료기기법 시행령 개정안을 입법예고하며 내년 3월 16일부터 온라인 의료기기 불법광고에 대해 위반 사실을 게재한 홈페이지에 ‘위반 사실 게시’를 요청할 수 있도록 하고, 광고주 확인 자료 제출을 거부할 경우 과태료 부과 기준도 마련했다. 또한 의료기기 표시·광고 모니터링 업무 위탁 근거를 구체화해 불법광고 감시의 전문성과 효율성을 높일 계획이다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48265",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-11-30T21:01:00+00:00",
+      "tag": "허가·규제",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    }
+  ],
+  "global": [],
+  "patent": [],
+  "telegram": false,
+  "publish_allowed": false,
+  "selected_count": {
+    "domestic": 10,
+    "global": 0
+  },
+  "note": "원문 확인이 완료되지 않은 기사는 별도 표시. 이 파일은 공개 데스크 보존용이며 텔레그램 자동발송을 의미하지 않는다."
+}
