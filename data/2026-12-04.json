@@ -1,0 +1,152 @@
+{
+  "schema_version": "briefing-editorial-v1",
+  "date": "2026-12-04",
+  "timezone": "Asia/Seoul",
+  "status": "editorial-selected",
+  "generated_by": "daily-editorial-snapshot-v3",
+  "editorial_scope": "중요 기사만 선별한 자동 브리핑. 주말도 최소 건수 없음",
+  "test_run": false,
+  "domestic": [],
+  "global": [
+    {
+      "title": "Moleculin, FLT3 변이 급성 골수성 백혈병 환자 38% 완전 관해 보고",
+      "summary": "Moleculin이 주요 MIRACLE 임상시험에서 FLT3 변이 급성 골수성 백혈병 환자 중 38%가 단일 치료주기 후 완전 관해를 달성했다고 보고했다.",
+      "source": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOR3gyQ0huWEhBcWdrbjdDLWRtN3psbDFfaGlWcTZITER4TFdVcUhYR09ZZncxbE40SjRDWENMQk84Q3JvTGZyUkRyNFlXd3hOdjlKM0hWVmRUZDBKYUV6VXM4ejU0UVVxaWZaUVVjUjlnc2IwNXdXcFlOa3B5VlM4UGpzZkt5ZjFkX01EcGxjeHZPRjl4V2JkNVZZRG5SNEVQb25MalVNZEVEZFRydUNQc2toWUpOUS14S0xYQmZXa3FwSmpUV21LRzJTQ0RQdXA3MVJ2OHR6Tmxsc1l2MHMxSnNjWUlPYlNndktRV2hGMTk?oc=5",
+      "source_name": "BioSpace",
+      "published_at": "2026-12-03T14:30:21+00:00",
+      "tag": "신약·임상",
+      "verification_status": "headline_only",
+      "selection_status": "selected",
+      "original_title": "Moleculin Reports Complete Remissions of 38% (n=8) FLT3-Mutated AML Subjects After a Single Cycle in Pivotal MIRACLE Trial - BioSpace"
+    },
+    {
+      "title": "Novo, FDA서 고용량 오젬픽 경구제 승인 획득 및 신약개발 연구소 개설",
+      "summary": "Novo가 고용량 오젬픽(당뇨병 치료제) 경구제를 FDA로부터 승인받았으며, 신약 개발을 위한 연구소를 새롭게 개설했다.",
+      "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTUhVT1lBVEZwTVpqel9maThQU3I0Xy1qa0tuZHVsWU1QTTcwSHVMUFZaRC1XRG1ZS3VaaVdxVVFfNnMxanY2UFNOQ1JJZVJXVkRBZ1B0VDNvVjVPVUI5bm55d05TaXBnMWdNOHd4cWU0d210MHpiMGlwZGRpTXBuZzdPcTBqd1EweHA4ei1QYTUxZGNOcExYTF9DUm14eXp6SUllNA?oc=5",
+      "source_name": "Pharmaceutical Technology",
+      "published_at": "2026-12-03T12:12:59+00:00",
+      "tag": "허가·규제",
+      "verification_status": "headline_only",
+      "selection_status": "selected",
+      "original_title": "Novo nabs FDA approval for higher-dose Ozempic pill, opens R&D lab - Pharmaceutical Technology"
+    },
+    {
+      "title": "Novocure, 신규 진단 교모세포종 대상 종양 치료장치 및 키트루다 병용 3상 환자 등록 완료",
+      "summary": "Novocure가 신규 진단 교모세포종 환자를 대상으로 KEYTRUDA®와 병용하는 3상 KEYNOTE D58 시험의 환자 등록을 완료했다.",
+      "source": "https://news.google.com/rss/articles/CBMikAJBVV95cUxObzhpeE1WaGpYZVZGTnU1SUlhYnE4U3pVbjYwZ3JGejQ1RDVPclFSSHJ4eUNCR2dwM3NxYXpTaWlnMDFUSHJ4MElrZERpSlEtY2VLVUFocEJOTkFRaGlvaFpWbWd0ZWh2cHJzTGdEV0duT1dUN20tdmI5bDZHRGQySVN6Y0dya0hOTEtQUFphVkI3ZVFmSklYWFAtTVFaY0VWakllV0x2YUUyclU0QkJ3ZHZTczRaX2hDWFJiVTdkV3JWdFktc0NGV1dhT2dXMDdfUVZwVk81eWUwY1BFdWJqdFFhQl80d1paMjN1Rk5wR3JZNUlPMVF4TlBCZ1ZnY2lMRy1LVVFFNGI1M2hEMmk3RA?oc=5",
+      "source_name": "BioSpace",
+      "published_at": "2026-12-03T14:24:20+00:00",
+      "tag": "신약·임상",
+      "verification_status": "headline_only",
+      "selection_status": "selected",
+      "original_title": "Novocure Completes Enrollment in Phase 3 KEYNOTE D58 Trial of Tumor Treating Fields and KEYTRUDA® (Pembrolizumab) for Newly Diagnosed Glioblastoma - BioSpace"
+    },
+    {
+      "title": "J&J, 방광암 3상에서 발베르사 방광 내 투여제 화학요법 대비 우위 입증",
+      "summary": "J&J의 방광 내 투여제 Balversa가 3상 임상시험에서 기존 화학요법 대비 우수한 효과를 보였다.",
+      "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNm82TktPU1BGMi0zZHpWVjh1ZGU2UGRLdWx5dlRPelJ6OFhuUHB3NzRWR3I1V1ZEMnR1SDkweHc3VVZkZHRITkhnRnNVT2k0cjgxZ2J1a0s4OGpIZ3RhRTVpV1YxU1ROMlFKSFpISnUxMHgtcktNbzBjMDZ5bGZCX1R1LTB3c1U5d1V6REw1LVQ5dWpHOGVneV9ZZ254MTh6RHZWQg?oc=5",
+      "source_name": "Fierce Pharma",
+      "published_at": "2026-12-03T19:58:57+00:00",
+      "tag": "신약·임상",
+      "verification_status": "headline_only",
+      "selection_status": "selected",
+      "original_title": "J&J’s intravesical Balversa beats chemo in phase 3 bladder cancer trial - Fierce Pharma"
+    },
+    {
+      "title": "FDA, 희귀 뇌암 성인 환자 위한 신약 승인",
+      "summary": "FDA가 희귀 뇌암을 앓는 성인 환자를 위한 새로운 치료제를 승인해 치료 옵션을 확장했다.",
+      "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yeVVwa2RJZE1VWThsNktuS2xnUVBoR0E1OXAzUWpLOTN1U3RJVlhiQkNzUll5SVlrNmdlZ1A1aWNibkVfSTRqd3JzdDJUTjFGdFhn?oc=5",
+      "source_name": "FirstWord Pharma",
+      "published_at": "2026-12-03T18:54:56+00:00",
+      "tag": "허가·규제",
+      "verification_status": "headline_only",
+      "selection_status": "selected",
+      "original_title": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer - FirstWord Pharma"
+    },
+    {
+      "title": "Incyte, 소양성 결절성 피부염 대상 포복시티닙 3상 긍정적 톱라인 결과 발표",
+      "summary": "Incyte가 소양성 결절성 피부염 환자를 대상으로 한 포복시티닙 경구제의 3상 임상에서 긍정적인 톱라인 결과를 발표했다.",
+      "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQlRxQUUtb3p6UjhZLXVyRHdZcDFGNmk1MGl6M0szQ2lLc0NhWHZwbHJBZFpJN1hTeXNQblpZRjZsb090YWtSOEROOGU1Tl92emVzNnZBbFYyLTR0SDNHR1ZwbnE5TGJuaTZ3cm8yU3ZJRHNNdUJfT0pBMWJSRVhVTXVjM0g0X0dmLUpYUUpxR2RLX3FlYVo5ZkYzd1ljcGllTS0teVZ5cXlOTk1HOWVFVkNCT3ZkVEVVd2IybEV5SUhURExzeUlwQ05MSW5jNi1q?oc=5",
+      "source_name": "BioSpace",
+      "published_at": "2026-12-03T14:32:06+00:00",
+      "tag": "신약·임상",
+      "verification_status": "headline_only",
+      "selection_status": "selected",
+      "original_title": "Incyte Announces Positive Topline Results from Phase 3 Povorcitinib Trials in Prurigo Nodularis - BioSpace"
+    },
+    {
+      "title": "Annovis, 알츠하이머 병리 동반 파킨슨병 환자 대상 번타네탑 인지 개선 3상 데이터 발표",
+      "summary": "Annovis가 파킨슨병 환자 중 알츠하이머 병리 동반군을 대상으로 한 Buntanetap의 3상 시험에서 인지 기능이 개선된 결과를 발표했다.",
+      "source": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYkRXOHJPY3EwLXMyV1FHd2R2UmhWbkFrOG5xemFjR1JZaDVCM0NnMXpRVUNRcldiS2N3WWM5Y0NmaEpzY0dkY2JDTDVsSDhfSnVEQlh6UEp1bVl3UTVDNjJlOFNrbTNPMHBfWklkN3lBT1NSNllRcjR5VmcxOU9rOEVGOXNBQloxa29FNll4SHluX3VHX3poTm04XzBQWGg1Y0tEMDBUZVI4T0pELWlHd1V5VTVmR3RPTjlPX2x1a2tDOVZSYTl4NjIzNjdxOTljOFViZWJyNmJQSkN6dmdWMHV1RWpVb21yNFZsdlV3?oc=5",
+      "source_name": "BioSpace",
+      "published_at": "2026-12-03T14:30:22+00:00",
+      "tag": "신약·임상",
+      "verification_status": "headline_only",
+      "selection_status": "selected",
+      "original_title": "Annovis Published Phase 3 Data Showing Buntanetap Improved Cognition in Parkinson’s Patients with Alzheimer’s Pathology - BioSpace"
+    },
+    {
+      "title": "카마다, 미국 시장용 FDA 승인 MYHIBBIN® 경구 현탁액 인수",
+      "summary": "카마다가 장기 이식 거부반응 예방용 FDA 승인된 사용 준비 완료 경구 현탁액 MYHIBBIN®을 미국 시장에 인수했다.",
+      "source": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOcHNHb0NRdThDMmRhTFhYMnd2Q2ZjSzBGdmZfUXZJQ0I3S1A4NVBidUY1M2lqTzR3VkxBSGR2cEhKZHN4Xy15Q1g3aWtzeXVwVmRwMVRjY3lxTXhUc0lVT3AtNHQ3alhJU1JaQUdCVEc1WlFqQWduM0d5S2tHeHlqamlBMUZfVmFBNXJMWm1qWEtVNTNUTEV1ZHJ3OU5odUE3TEtEeFZFSUxJTHowV09FdzBVdnhOdFFNc3JCd25tNjNOLTU4TFkwdkRwTVB5NWhGQnZ4VlBKM3NyTGR2X3Buc3ZCS3FXY2lnRzVrLTk4WW50RzhTYU1DeGFDa0t4Tks5dWVMWUlnQno?oc=5",
+      "source_name": "BioSpace",
+      "published_at": "2026-12-03T13:44:13+00:00",
+      "tag": "허가·규제",
+      "verification_status": "headline_only",
+      "selection_status": "selected",
+      "original_title": "Kamada Acquires MYHIBBIN® for the U.S Market, an FDA-Approved Ready-To-Use Oral Suspension for the Prevention of Organ Transplant Rejection - BioSpace"
+    },
+    {
+      "title": "BriaCell, 전이성 유방암 대상 3상 백신 면역치료제 연구 목표 환자 등록 달성",
+      "summary": "BriaCell이 전이성 유방암 환자 대상 3상 백신 면역치료제 임상시험에서 목표 환자 등록을 완료했다.",
+      "source": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxON1FuaG9JVUVrUzlFVmJIVTE2U0J1SXhqYzF5VVk1VTQzVVh5YllrVm1XQVJMelp6UHQ4THN1YVA3dUZucTZSVlNKaWFERlFrQUZ4cWRQTjBMRS1ZNV9INl9GU1R4RmdWVE1PcnM0WWphUldYd0swQ3hsN2xtZk5lMXI1enpJa21MV0ZiZWpuVVJfbHVOSG5sbWZuX3k3VkJFazUwSHNKcG1aYjlCazlfQllRNC1uVnFvM2o1dXVQRjZmRXFmRTBLbmk5VUVaRlhDNFo4aTIyRTdJQlJpZHdILWpkQ2x6NVk?oc=5",
+      "source_name": "BioSpace",
+      "published_at": "2026-12-03T13:54:17+00:00",
+      "tag": "신약·임상",
+      "verification_status": "headline_only",
+      "selection_status": "selected",
+      "original_title": "BriaCell Achieves Target Enrollment Milestone in Phase 3 Vaccine Immunotherapy Study in Metastatic Breast Cancer - BioSpace"
+    },
+    {
+      "title": "바이오젠, 피부 및 전신 루푸스에서 리티필리맙 3상 톱라인 결과 발표",
+      "summary": "바이오젠이 피부 루푸스 및 전신 루푸스에 대한 리티필리맙 임상 3상 시험에서 주요 결과를 공개했으며, 결과는 상이하게 나타났다.",
+      "source": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQSjljdHNjV2J4N3hta0h2RmFVeHAySkF4Z3lHMFNmRUxrVVlkZ2dtakpuMFdFM3FVT2NhNXNVTDlYODBsNnNxY2ZWV1c5dEVfa1pnZS1rV080a1hHSE9uSXE3WXdEYXlmZTFaQUpza2FPd1pzZ1hDVzBIbzFBbEItR1kyUUZKYWl6aGIxSTh3c1lGRzYyR3M3MmF1blFsNWlrT2NGN0tPbWhsUlVzbTFJeFduQUJCLXZJWkg3TjllWEJDNHZuTXkzYzI4QXpDZGpBNDRpb29mNzJheG8wdXlpZXVCMTdUY2EzdC1UMlBVQnBYRkJxMjAwQXNDS3Y5RHFZWlFpbjN6bTZKQzRS?oc=5",
+      "source_name": "BioSpace",
+      "published_at": "2026-12-03T13:26:09+00:00",
+      "tag": "신약·임상",
+      "verification_status": "headline_only",
+      "selection_status": "selected",
+      "original_title": "Biogen Announces Topline Phase 3 Results from the Litifilimab Program in Both Cutaneous Lupus Erythematosus and Systemic Lupus Erythematosus - BioSpace"
+    },
+    {
+      "title": "오노파마, 알츠하이머병 대상 ONO-2020 2상서 효능 신호 확인",
+      "summary": "오노파마가 알츠하이머병 치료 후보물질 ONO-2020의 2상 임상시험에서 유의한 효능 신호를 확인했다.",
+      "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWHUzSm1FanlQbmpsaC1Eb0JPb1Y0ZHh1cEZCeVRjWXBicU5BaDF4WndYbXhXakNuenh0RzZmVVhKbzhxMFFqYzBKZ1ZRVU5YdUVCTGhsYnFfS2tmTy1ZV0sxakVJaTRqSkF4alJtWVlhVjBlWEVaQmRpZHRKVEp6cFR1NUNhSnVnOWNiV3JBSnlacDRucHQwM2VnWllmOTlGeTZGSGlfaTkzOGlKLVFCa25HU1cycmw0Smc3QkJsNnhqNnpkWkVLQnJqUnRSb05CMEp2RmJpUQ?oc=5",
+      "source_name": "BioSpace",
+      "published_at": "2026-12-03T11:29:53+00:00",
+      "tag": "신약·임상",
+      "verification_status": "headline_only",
+      "selection_status": "selected",
+      "original_title": "Ono Pharma Announces Efficacy Signals for ONO-2020 in a Phase 2 Clinical Study in Alzheimer’s Disease - BioSpace"
+    },
+    {
+      "title": "룬드벡, 편두통 예방용 보쿠네바트 3상 진행 소식",
+      "summary": "룬드벡이 편두통 예방을 위해 개발 중인 보쿠네바트의 임상 3상 시험이 진행되고 있음을 밝혔다.",
+      "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DaVBvQWk1Q01FN1B0Zl9LZGZQMzBxZlVGVmRuZnpfLU9jWXZ4eFp6TVdWTFVaQXVQN0dVd3htbmt0TnRhbWVXN1JYRW1GSU41eDlv?oc=5",
+      "source_name": "FirstWord Pharma",
+      "published_at": "2026-12-03T12:13:09+00:00",
+      "tag": "신약·임상",
+      "verification_status": "headline_only",
+      "selection_status": "selected",
+      "original_title": "Lundbeck's bocunebart progresses to Phase III for migraine prevention - FirstWord Pharma"
+    }
+  ],
+  "patent": [],
+  "telegram": false,
+  "publish_allowed": false,
+  "selected_count": {
+    "domestic": 0,
+    "global": 12
+  },
+  "note": "원문 확인이 완료되지 않은 기사는 별도 표시. 이 파일은 공개 데스크 보존용이며 텔레그램 자동발송을 의미하지 않는다."
+}
