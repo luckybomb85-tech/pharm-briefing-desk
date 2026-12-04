@@ -6,7 +6,217 @@
   "generated_by": "daily-editorial-snapshot-v3",
   "editorial_scope": "중요 기사만 선별한 자동 브리핑. 주말도 최소 건수 없음",
   "test_run": false,
-  "domestic": [],
+  "domestic": [
+    {
+      "title": "“채산성 불투명, 생동시험·국산 원료 늘리겠나”…약가 재평가 앞둔 업계 ‘우려’",
+      "summary": "내년 4월 예정된 제네릭 및 특허만료 의약품 약가 재평가를 앞두고 중소 제약사들이 생동성 시험 및 국산 원료 사용 비용 부담으로 제네릭 개발 및 생산을 포기할 우려가 커지고 있다. 정부는 국산 원료 사용에 대한 약가 가산을 마련했으나 비용 보전에는 한계가 있다는 평가다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31030",
+      "source_name": "더바이오",
+      "published_at": "2026-12-03T22:20:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "[단독]한미약품 비만치료제 ‘에페’ 후속 특허 거절…재심으로 수익성 하락 막을까 - 팜이데일리",
+      "summary": "(제목 기준·원문 미검증) 한미약품의 비만 치료제 ‘에페’ 후속 특허가 거절된 것으로 알려졌다. 회사는 재심을 통해 특허 취득과 수익성 저하 방지를 도모할 계획이다.",
+      "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84M0Q4RXM1bGE4Z19xQXItVWFJZm83RVEwSTVvVkxvdzRnZ0szUVAxTURaMFFtNGJVTEZqQTdWQ3hqOUpicGRidUV6MndORFJJVnFLM2Uydm9IUHJpR3lZdjdrV0R3QW5maXNYdVp3?oc=5",
+      "source_name": "팜이데일리",
+      "published_at": "2026-12-03T22:05:04+00:00",
+      "tag": "특허·소송",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "암환자 체중·근육 감소 억제…화이자·LG화학·토르테라퓨틱스 신약 개발 각축",
+      "summary": "암 환자 체중 및 근육 감소를 억제하는 ‘암 악액질’ 치료제 개발이 활발하다. 화이자는 ‘폰세그로맙’ 임상 2b·3상을 진행 중이며, LG화학은 ‘릴로그로투그’ 임상 1b상 안전성 결과를 공개했다. 독일 바이오기업 카탈림은 2000억 원 규모 투자 유치 후 임상 2·3상에 착수했다. 국내 토르테라퓨틱스도 관련 신약을 개발 중이다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31035",
+      "source_name": "더바이오",
+      "published_at": "2026-12-03T22:00:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "'양자컴퓨팅∙AI 신약개발' 큐비트, 설립 6년만에 “폐업” - 바이오스펙테이터",
+      "summary": "(제목 기준·원문 미검증) 양자컴퓨팅과 인공지능을 활용한 신약 개발을 목표로 6년간 운영된 바이오 스타트업 큐비트가 폐업한다. 구체적 사업 실패 원인은 공개되지 않았다.",
+      "source": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE50Q2FwRHpreFVJRXVsZE42STRGeFZJcTZFV29IeDRPTFZRVllQWnVrU1JQVjhobFl5SGVIcFVLb2JwY1pNV3AzTlpVRG5ZcmhEb01PU2kyZw?oc=5",
+      "source_name": "바이오스펙테이터",
+      "published_at": "2026-12-03T21:43:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "‘GMP 원스트라이크’ 첫 대법원 결론 나왔다 … 한국휴텍스제약 화성공장 가동 중단 불가피",
+      "summary": "한국휴텍스제약이 식약처의 GMP 적합판정 취소 처분에 대해 대법원에서 최종 패소했다. 이에 따라 향남공장의 GMP 적합판정 취소 처분이 효력을 되찾아 별도 유예 없이 생산 중단이 불가피해졌다. 법원은 GMP 적합판정은 제조소 단위로 판단하며, 반복된 제조 기록 조작 행위는 적합판정 취소 사유임을 확정했다.",
+      "source": "https://www.hkn24.com/news/articleView.html?idxno=351865",
+      "source_name": "헬스코리아뉴스",
+      "published_at": "2026-12-03T21:32:11+00:00",
+      "tag": "특허·소송",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "美 소송 중인데 독일까지…삼성 압박 높이는 ‘특허 괴물’ - 서울경제",
+      "summary": "(제목 기준·원문 미검증) 삼성이 미국에서 진행 중인 소송 외에 독일로 특허괴물의 공격이 확대되며 압박 강도가 높아지고 있다. 구체 소송 내용과 영향은 상세 언급되지 않았다.",
+      "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuaVQ3NF9UeC1FSUxPSmdNdXFwQnQ0ZEprd3d4TUI1R0ZVQnNzemhfNi1HX0xoMG42dVZJcFZoTWJXWHROSHFsN1YtejJTUldOTmfSAVNBVV95cUxQX09zMEdaTVFXbUpOMGFfazEwN1ZmX1NwMDZBWmdmeGJ1TldpTk9oRmtmRGZVeXY2dHJpczFkdDBJRTU5RDhQMVdmWjVFd2hMbXF3MA?oc=5",
+      "source_name": "서울경제",
+      "published_at": "2026-12-03T21:19:00+00:00",
+      "tag": "특허·소송",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "약가협상의 위력...2007년 도입 이래 건보재정 9조972억원 절감 추산",
+      "summary": "2007년 도입된 약가협상 제도를 통해 2026년까지 건강보험 재정 절감액이 누적 9조972억 원에 달하는 것으로 추산됐다. 2026년 절감액은 1조4068억 원이며, 연간 절감액은 2024년 처음 1조원을 돌파했다. 절감 효과는 연간 약가 인하분과 청구량에 따라 지속 발생한다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48312",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-03T21:06:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "이번엔 차세대 신약 임상... IPF 주도권 노리는 베링거",
+      "summary": "베링거인겔하임이 특발성폐섬유증 치료제 차세대 후보물질 BI 3810477에 대해 식약처에서 임상 2a상 시험을 승인받았다. 단일클론항체로 결합조직성장인자(CTGF)를 표적으로 하며, 70명 환자를 대상으로 안전성과 유효성을 평가한다. 기존 IPF 치료제 오페브, 자스케이드에 이어 포트폴리오 확대를 추진 중이다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81360",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-03T21:05:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "[숏폼] 식약처 '심비' 도입…AI로 의약품 허가·심사 업무 지원",
+      "summary": "식약처가 의약품 AI 심사 보조시스템 ‘심비’를 가동하며 AI를 활용한 허가 및 심사 업무 지원을 확대한다. 허가자료 요약, 번역, 비교 및 검토서 초안 작성이 가능하며, 제약사에선 신청자료 자가검증, 규제 검색 기능도 제공된다. 2028년까지 의약품 허가·심사 전 과정에 AI 지원 적용을 확대할 계획이다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81308",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-03T21:04:00+00:00",
+      "tag": "허가·규제",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "허가 3년 만에 약평위 넘은 ‘스카이리치’…환자단체 “신속한 약가협상을”",
+      "summary": "크론병 치료제 스카이리치(리산키주맙)가 국내 허가 3년 만에 약제급여평가위원회를 통과했다. 환자단체는 신속한 건강보험 급여 등재의 필요성을 강조하며, 궤양성 대장염 치료제 옴보의 국내 무산 사례가 반복되지 않도록 제약사와 건보당국에 합리적 약가 협상을 요구했다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48328",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-03T21:03:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "K-바이오, 중국 향하는데… '임상데이터'가 발목 잡을 수도",
+      "summary": "삼성바이오에피스와 셀트리온이 중국 내 바이오 클러스터에서 오픈이노베이션을 활성화 중이다. 중국은 초기 임상 환자 모집이 빠른 장점이 있으나, FDA 등 해외 허가에 필요한 신뢰성 있는 임상 데이터 확보가 과제로 지적된다. 중국 주도 임상 대부분이 단일국가 진행되어 글로벌 허가 확대에 제한이 존재한다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81343",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-03T21:03:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "GSK 폐암약 '넬카르미' FDA 허가…'로비큐아'에 도전장",
+      "summary": "GSK의 ALK 양성 비소세포폐암 치료제 넬카르미(네라달킵)가 미국 FDA 승인을 받았다. 이전 ALK 억제제 치료 경험 환자를 대상으로 하며, 뇌전이 환자에서도 유효성이 확인됐다. 3세대 ALK 억제제 시장에서 화이자의 로비큐아와 경쟁을 예고하며, GSK는 1차 치료제 시장 진입을 위한 임상 3상도 진행 중이다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81353",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-03T21:02:00+00:00",
+      "tag": "허가·규제",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "혁신형 인증에 걸린 '연 885억 약가 방패'…제약사들 총력전 - 데일리팜",
+      "summary": "(제목 기준·원문 미검증) 혁신형 제약기업 인증과 관련해 연간 약 885억 원 규모의 약가 방패를 확보하기 위한 제약사들의 대응이 이어지고 있다. 세부 전략과 진행 상황은 구체적 설명이 부족하다.",
+      "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yNXB4M3dKRmdRUjdiaWhxZkM3andoamhtTkJ2UDQ3TFJCdWR0S2Nqb2VBdnplREV6eXpLNTZNZ0s2OUszNFNjQ1U0aXQ4cE1FQmU1LW13?oc=5",
+      "source_name": "데일리팜",
+      "published_at": "2026-12-03T21:00:56+00:00",
+      "tag": "약가·급여",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "메타바이오메드, 피인수 소식에 上…경영권 분쟁 시나리오는[바이오맥짚기] - 팜이데일리",
+      "summary": "(제목 기준·원문 미검증) 메타바이오메드가 피인수 소식에 주가가 상승하며 경영권 분쟁 가능성이 제기되고 있다. 해당 사안은 제약업계 내 중요한 경영권 변화로 주목받고 있다.",
+      "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yYUNKLUc0MlUzb1FsVjhjYS1xYWlxeTBhNm8wQl9ueEh5WFZ4bDNJQ3NwWlJDbWcybjJDSXFMcDJzWFlIWkZOek1pUHV6TDc5elN2cU1sVTI5UTZWNlFsN2NoaWhDUVJaZDBoY3Z3?oc=5",
+      "source_name": "팜이데일리",
+      "published_at": "2026-12-03T22:00:07+00:00",
+      "tag": "기업·경영",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "유유제약, 제천공장 스마트팩토리 전환 가속화 - 데일리팜",
+      "summary": "(제목 기준·원문 미검증) 유유제약은 제천공장에 스마트팩토리 시스템 도입을 가속화하고 있다. 이는 생산 효율성 증대와 품질 관리 개선을 목표로 하는 전략적 움직임이다.",
+      "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GeW1xajRFV0hGSFQxUDM5ZjljajROUHJVaEFmTmZaRWdnYVZBYkxrM191ZkhrUFpWNHlhYXJNMG5lWE1COVg0NEJKWkJsU3VmMUdZTWR3?oc=5",
+      "source_name": "데일리팜",
+      "published_at": "2026-12-03T22:30:20+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "DUR 떠도 외면? 편법으로 얼룩진 제약사 위장약 영업",
+      "summary": "의약품안전사용서비스(DUR) 경고가 적용돼도 일부 제약사들이 위장약의 병용 처방을 유도하는 편법 영업을 하고 있는 것으로 드러났다. 이는 허가사항과 진료지침 범위를 벗어난 처방 방법으로 고용량 대비 낮은 약가에도 불구하고 복용 횟수를 늘려 매출을 높이는 배수처방 전략이 포함된다. 정부는 의료계 자율규제 강화로 대응 중이다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81358",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-03T21:15:00+00:00",
+      "tag": "기업·경영",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "제약 혁신 3개월 논의 '끝'… 연말 정부가 내놓을 해법은?",
+      "summary": "보건복지부 주도의 제약산업 혁신 민·관협의체가 3개월간 약가 제도 개편, CSO 관리 강화, 제네릭 산업 구조 개편, 신약 개발 지원, AI 신약개발 촉진 등 5개 안건 논의를 완료했다. 정부는 12월 중 종합적인 산업구조 개편 및 육성 대책을 발표할 예정으로, 제약기업 성장 지원책과 산업 경쟁력 강화가 관건이다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81348",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-03T21:09:00+00:00",
+      "tag": "산업·정책",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "두차례 파업에도 임금안 '요지부동'… 삼성바이오 노조 어쩌나",
+      "summary": "삼성바이오로직스 노조가 2차 부분파업을 진행 중이나 회사는 임금 인상률 6.2%안을 고수하며 협상이 교착 상태에 빠졌다. 노조는 한국노총 가입 후 외부 연대를 모색했으나 실질적 교섭 진전은 불투명하다. 연내 임단협 타결 실패시 성과급 소급 적용 문제와 임금 보전금 재원 확보도 쟁점이다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81356",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-03T21:08:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "신속등재 선정 치료제 후속조치 잰걸음...\"5개사 이행약정서 제출 완료\"",
+      "summary": "복지부가 전신 농포성 건선, 뒤쉔 근디스트로피 등 5개 희귀질환 치료제를 신속등재 대상으로 선정하고 해당 제약사들로부터 이행약정서를 제출받았다. 내년 1월 말까지 사후평가 계획서 보완과 급여 신청을 주문했으며, 식약처도 신속심사 절차를 진행 중이다. 복지부는 100일 이내 급여 절차를 마무리할 계획이다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48319",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-03T21:04:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    }
+  ],
   "global": [
     {
       "title": "Moleculin, FLT3 변이 급성 골수성 백혈병 환자 38% 완전 관해 보고",
@@ -145,7 +355,7 @@
   "telegram": false,
   "publish_allowed": false,
   "selected_count": {
-    "domestic": 0,
+    "domestic": 19,
     "global": 12
   },
   "note": "원문 확인이 완료되지 않은 기사는 별도 표시. 이 파일은 공개 데스크 보존용이며 텔레그램 자동발송을 의미하지 않는다."
