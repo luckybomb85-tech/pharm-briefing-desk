@@ -1,0 +1,97 @@
+{
+  "schema_version": "briefing-editorial-v1",
+  "date": "2026-12-05",
+  "timezone": "Asia/Seoul",
+  "status": "editorial-selected",
+  "generated_by": "daily-editorial-snapshot-v3",
+  "editorial_scope": "중요 기사만 선별한 자동 브리핑. 주말도 최소 건수 없음",
+  "test_run": false,
+  "domestic": [
+    {
+      "title": "[임상 업데이트] 올릭스, 탈모치료제 2a상 첫 환자 투여 완료 - 팜이데일리",
+      "summary": "(제목 기준·원문 미검증) 올릭스가 탈모치료제에 대한 임상 2상a 시험에서 첫 환자 투여를 완료했다. 이번 임상 진행은 중대한 신약 개발 단계로 평가된다.",
+      "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZN3pxZWU1a3pCMnJJMVlJMEt3ZTV6aE1HYkxGeTRUTGlCMnJuUmpxMG5SSVZ3cElGT1FGeTRqYTZ4OTdIdnpGTjNDZ3lGcUJQWXFWNnhYR3lHS1Z2NGJIaDBiQ3V1VkpWNUtmdFhn?oc=5",
+      "source_name": "팜이데일리",
+      "published_at": "2026-12-04T22:00:05+00:00",
+      "tag": "신약·임상",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "[뉴스픽처] 고가 신약 급여 확대…중증환자 의료비 부담도 낮춘다 - 메디파나뉴스",
+      "summary": "(제목 기준·원문 미검증) 정부가 고가 신약의 건강보험 급여 범위를 확대해 중증환자의 의료비 부담 완화를 모색하고 있다. 해당 조치는 주요 신약 접근성 개선에 중요한 정책으로 평가된다.",
+      "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PaDdLMzhWOUtHLXlFYmpaV0RGMUhmZ3F1RjMwRlFGa2g4RHBWLUdKd2dRN3Fwd0l3R0xpRW9LangtNmt1dURMbERXcHc1cmRES1hHdkRYcVpIaVp5VmRCS3Y2b21IUjllUElV?oc=5",
+      "source_name": "메디파나뉴스",
+      "published_at": "2026-12-04T21:00:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "메타바이오메드, 피인수 소식에 上…경영권 분쟁 시나리오는[바이오맥짚기] - m2.edaily.co.kr",
+      "summary": "(제목 기준·원문 미검증) 메타바이오메드가 인수 소식으로 주가가 급등했으나 동시에 경영권 분쟁 가능성이 제기되고 있다. 이번 사건은 바이오기업 M&A 및 지배구조 관련 주요 이슈다.",
+      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12TkxIVEdiOXZwTEZhblVBLTBXOURzSUVOc1NrT2RaLXpENklKZkRzNjVHN1RTM1p6bldNbFRsOUZQRGlQYlc2TUNCYXg0Q25Jb2FaWlJjUmVobkFHeG52TjFhNUtLSDlqUlljYzRYT0t3R1NqWXZxUHdUNnZ5ZGM?oc=5",
+      "source_name": "이데일리",
+      "published_at": "2026-12-04T22:01:03+00:00",
+      "tag": "기업·경영",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "단일제 지킨 SK·유유, 240억 은행엽 복합제 방어 주목",
+      "summary": "건강보험심사평가원은 은행엽엑스 단일제의 주요 적응증 급여를 유지했으나, 복합제는 급여 적용이 축소되어 SK케미칼과 유유제약이 이의신청을 검토 중이다. 두 회사 복합제 원외처방액은 연간 240억 원 규모로, 복합제 급여 유지 여부가 관심사다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81395",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-04T21:10:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "90년대생 오너가 자녀들 속속 등판... 중국 바이오 굴기 활용법은?",
+      "summary": "국내 90년대생 제약 오너가 2~3세들이 경영 전면에 나서고 있는 가운데, 중국의 빠른 신약 후보 물질 발굴과 ‘바이오 신냉전’ 상황이 부각되고 있다. 미국과 중국 간 기술 및 임상 데이터 경계가 강화되면서 국내 K-바이오는 다국가 임상을 통한 대담한 전략이 필요해지고 있다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81391",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-04T21:05:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "아델 이어 이노보도 공모 철회…바이오 IPO 냉기 확산 - 데일리팜",
+      "summary": "(제목 기준·원문 미검증) 아델과 이노보 등 바이오 기업들이 잇따라 기업공개(IPO)를 철회하며 바이오 IPO 시장에 냉기가 자리잡았다. 이는 제약·바이오 기업의 자금 조달 환경 변화와 밀접한 관련이 있다.",
+      "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOSUw2OEZ3bmdaZVBJQUp4cC00cEMwbVdGWTBRVVVoaC0tNmlURldaVlZOazlEZnJtVktNNnFsN25ySDBxY19wSk01NGZWSTVPMzFSUjZR?oc=5",
+      "source_name": "데일리팜",
+      "published_at": "2026-12-04T21:00:52+00:00",
+      "tag": "기업·경영",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "‘80% 벽’에 막힌 창업주 장남…김성연 오스코텍 최대주주[화제의 바이오人] - 팜이데일리",
+      "summary": "(제목 기준·원문 미검증) 오스코텍 최대주주인 창업주 장남 김성연이 ‘80% 지분’ 벽에 막혀 경영권 확보에 어려움을 겪고 있다. 이는 제약기업 내부 지배구조 및 경영권 승계와 관련된 주요 현안이다.",
+      "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKb3BHa0V6V3VwVm0zNU44cDQyWE96R1dma2k1OWs3cVdkcjRFRXNibzdMR1ZiV3UzUzNQd0RVRFpvNFlrVHYydS1GR0hlVHI2cklaMFdiSzkybXI1Qk43UXVsTzdRbEgwazJkc1Jn?oc=5",
+      "source_name": "팜이데일리",
+      "published_at": "2026-12-04T21:00:06+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    }
+  ],
+  "global": [],
+  "patent": [],
+  "telegram": false,
+  "publish_allowed": false,
+  "selected_count": {
+    "domestic": 7,
+    "global": 0
+  },
+  "note": "원문 확인이 완료되지 않은 기사는 별도 표시. 이 파일은 공개 데스크 보존용이며 텔레그램 자동발송을 의미하지 않는다."
+}
