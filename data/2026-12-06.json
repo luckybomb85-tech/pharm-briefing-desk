@@ -1,0 +1,75 @@
+{
+  "schema_version": "briefing-editorial-v1",
+  "date": "2026-12-06",
+  "timezone": "Asia/Seoul",
+  "status": "editorial-selected",
+  "generated_by": "daily-editorial-snapshot-v3",
+  "editorial_scope": "중요 기사만 선별한 자동 브리핑. 주말도 최소 건수 없음",
+  "test_run": false,
+  "domestic": [
+    {
+      "title": "허남구 에임드바이오 대표 “글로벌 빅파마 연락 쇄도”…후속 기술수출 기대 - 이데일리",
+      "summary": "(제목 기준·원문 미검증) 에임드바이오 허남구 대표가 글로벌 빅파마로부터 다수의 기술수출 문의가 이어지고 있다고 밝혔다. 회사는 후속 기술수출 성과에 대한 기대감을 나타냈다.",
+      "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdUhiVGJkQjI5R05VMnFwVGx5V3RRa1hXZ0NXWlNTM0oyRHZsbjJnZWhKVkFSaW5xeUw0U2puczU4Vy1TTEdVWm03ZXd4RkUybGhEU3pCNFRIU2xJaE05UkpqV2NMb2RCbkRDVEp2MEE3YWdzVF9lWTRyWHBMOVU5Vg?oc=5",
+      "source_name": "이데일리",
+      "published_at": "2026-12-05T22:11:02+00:00",
+      "tag": "기술수출·계약",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "“장부 마감 시점에 3510억 조달”···한화투자證, 신종자본증권 발행 배경은 - 시사저널e",
+      "summary": "(제목 기준·원문 미검증) 한화투자증권이 장부 마감 시점에 3,510억원 규모의 신종자본증권을 발행했다. 자본 확충을 통한 재무 안정성 확보 목적이다.",
+      "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YN1lmN0tpZE1uakFmYlVjQUxDa1VLeWUwa2NZRVQ0VWR5R01LaFlTZ0FKRW9DeFp6Q3o0S2xSa195OTZZX0dpUEItUV9QcWVkUjVjOHJ0U3VVYUJkRHdBYlozS1I3NWNSeXBqMXEybkRHQdIBdkFVX3lxTE1Sbk55cUNkNWJidXB6Q2ZxeHVLZnhZS2V6YjhtMlpqdUVBMmxNakt1TVhMTi11RVJfcnBPN2dnaVA5cXlRSm1xS1BxLTFaaWNwQWRsWVJKUDM3Um5WOUlnS0FYSVh5M2k0d3ZwbGJKNEs5OS1tR2c?oc=5",
+      "source_name": "시사저널e",
+      "published_at": "2026-12-05T21:10:00+00:00",
+      "tag": "기업·경영",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "기술수출 다음은 임상…K-ADC 하반기 - 이투데이",
+      "summary": "(제목 기준·원문 미검증) 국내 K-ADC(항체약물접합체) 관련 기술수출 이후 하반기에 임상단계 진입을 준비하는 소식이 전해졌다. 이는 임상 2~3상 진입 전 단계여서 국내 바이오산업에 중요한 이슈다.",
+      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84NXBMS2U2R0pRODlHWk5telJua1NINUVzNXNnMmZBWWxJTTFHSkxpN2pMNmdIS25OOGRFV0Q5WTNWQjRRcUluQm81Z1VVZ0NLU1p5MF9faDRKUHp6WmdaV1k0VmdyXzhH?oc=5",
+      "source_name": "이투데이",
+      "published_at": "2026-12-05T14:17:49+00:00",
+      "tag": "기술수출·계약",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "\"6347억 기술수출·44호 신약\"…제약사 손잡으니 통했다 - 데일리팜",
+      "summary": "(제목 기준·원문 미검증) 국내 제약사들이 협력해 총 6347억 원 규모의 기술수출과 44번째 신약을 개발하는 성과를 이루었다. 이는 국내 바이오 기술력과 글로벌 협력의 긍정적 결과로 평가된다.",
+      "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0teXUyUHdpbzZCVUVyWGRpeTlOcVRlaUdzcUZkY3NuVE0zZktmVHB3b3l5WU9BTmRXY2lNeVFYcTlxMEYwOHJqbDBVU0VOLUtRUnRV?oc=5",
+      "source_name": "데일리팜",
+      "published_at": "2026-12-05T12:50:07+00:00",
+      "tag": "기술수출·계약",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "대원제약, 국산신약 ‘펠루비’ 20년 - 이투데이",
+      "summary": "(제목 기준·원문 미검증) 대원제약의 국산신약 ‘펠루비’가 출시 20년을 맞아 국내 신약의 장기 시장 생명력을 입증했다. 이는 국산 신약 개발 및 지속적 시장 관리 성공 사례다.",
+      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PZ1Y1S2dIY0pmbkxsc0Q4RmJHckFHOXR6bHhKVmhINVAwOUo0S2MtU3hoQS1wblRYY0UteDk3RG45clNNanpLekI0eUdvcFoxQVUtNEtpbW51MFJYSmI1bEVPbUNLeWtv?oc=5",
+      "source_name": "이투데이",
+      "published_at": "2026-12-05T09:08:19+00:00",
+      "tag": "신약·임상",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    }
+  ],
+  "global": [],
+  "patent": [],
+  "telegram": false,
+  "publish_allowed": false,
+  "selected_count": {
+    "domestic": 5,
+    "global": 0
+  },
+  "note": "원문 확인이 완료되지 않은 기사는 별도 표시. 이 파일은 공개 데스크 보존용이며 텔레그램 자동발송을 의미하지 않는다."
+}
