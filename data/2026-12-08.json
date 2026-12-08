@@ -1,0 +1,108 @@
+{
+  "schema_version": "briefing-editorial-v1",
+  "date": "2026-12-08",
+  "timezone": "Asia/Seoul",
+  "status": "editorial-selected",
+  "generated_by": "daily-editorial-snapshot-v3",
+  "editorial_scope": "중요 기사만 선별한 자동 브리핑. 주말도 최소 건수 없음",
+  "test_run": false,
+  "domestic": [
+    {
+      "title": "제네릭 출시 막는 담합에 약가 인하·급여정지 근거 마련",
+      "summary": "국회 보건복지위원회가 오리지널 의약품의 약가 인상을 목적으로 제네릭 출시를 방해하는 담합이나 불공정거래 행위를 제재하는 국민건강보험법 개정안을 의결했다. 이에 따라 담합 적발 시 해당 약제의 건강보험 상한금액 감액과 반복 위반 시 급여 적용 정지가 가능해진다. 관련 조항은 법 공포 후 6개월 뒤부터 시행된다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48351",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-07T21:24:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "제약사·政, 의약품 허가·품질관리 ‘AI 도입’ 속도…“허가 대응·심사시간 단축”",
+      "summary": "국내 제약사와 식품의약품안전처가 의약품 허가자료 준비와 검토 시간을 단축하기 위해 AI 도입에 박차를 가하고 있다. 보령제약은 미국 AI 플랫폼 '케이론'을 활용해 글로벌 허가 변경 업무에 적용하고, SK바이오팜은 생성형 AI 신약 개발사 인실리코메디슨과 공동 연구를 진행 중이다. 식약처는 AI 심사 보조시스템 '심비(SIMBI)'를 운영해 전문 심사자의 과학적 검증 업무 집중을 지원한다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31143",
+      "source_name": "더바이오",
+      "published_at": "2026-12-07T21:50:00+00:00",
+      "tag": "허가·규제",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "\"췌장암 환자·가족들, 기적 아닌 이미 나온 신약 치료 기회 달라는 것\"",
+      "summary": "췌장암 4기 환자 가족과 환자단체가 췌장암 생존기간을 2배 늘리는 항암 신약 라손큐(성분명 다락손라십)의 한국 조기 도입을 호소했다. 현재 이 신약은 미국과 유럽에서만 허가됐으며 국내 허가가 지연돼 환자 접근성이 떨어지는 상황이다. 가족은 신속한 허가와 보험 등재, 치료 기회 확대를 정부 및 국회에 요청했다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48350",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-07T21:32:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "췌장암 신약 월 5500만원 청구서…보장성-건보 재정 '딜레마'",
+      "summary": "췌장암 환자 치료를 혁신할 신약 다락손라십이 미국 등에서 승인됐으나, 국내 허가와 보험 등재가 지연되고 있어 환자 접근성이 낮다. 한 달 약값 5500만원 상당으로 환자가 직접 감당하기 어려운 수준이다. 신약은 전이성 췌장암에서 생존기간을 2배 가까이 연장했으나, 보장성 강화와 건강보험 재정 부담 사이에서 딜레마가 발생하고 있다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81460",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-07T21:07:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "바이오벤처에 제약사 곳간 열어야 신약강국 열린다",
+      "summary": "국내 신약개발 생태계 활성화를 위해 제약기업 연구개발 투자가 바이오벤처로 효율적으로 연결될 수 있도록 정책과 제도 개선이 필요하다는 지적이다. 초기·중기 바이오벤처가 임상 진행에 필요한 안정적 자금 조달에 어려움이 있으며, 투자금 회수 구조 개선과 M&A 등 다양한 출구 전략이 요구된다. 혁신형 제약기업 인증제도를 통한 R&D 투자 유인책도 소개됐다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81346",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-07T21:01:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "수입에 의존한 대마 성분 의약품, 국내 제조 길 열린다",
+      "summary": "희귀·난치질환 치료에 쓰이는 대마 성분 의약품을 해외가 아닌 국내에서 제조할 길이 열렸다. 의약품 원료용 대마 재배 허가 신설 및 재배부터 제조까지 전 이력을 관리하는 내용의 마약류관리법 개정안이 국회 보건복지위원회를 통과했다. 관련 조항은 법 공포 후 6개월에서 1년 뒤부터 시행된다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48354",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-07T21:22:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "‘왕의 귀환’ 김용주 회장, 리가켐바이오 지휘봉 다시 잡다…R&D 속도 낸다",
+      "summary": "리가켐바이오 창업자 김용주 회장이 7개월 만에 대표이사로 복귀한다. 최근 공동 창업자 박세진 사장이 사의를 밝히며 경영진 교체가 이뤄졌고, 신약 개발 전문가 영입과 함께 자체 임상개발 강화에 집중할 계획이다. 김 회장은 중국 바이오텍의 공세 속 차세대 ADC 원천기술 확보와 기술수출 확대가 시급한 과제로 보고 있다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31142",
+      "source_name": "더바이오",
+      "published_at": "2026-12-07T21:20:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "얼어붙은 IPO 시장에 제약바이오 잇단 고배... 내년 봄엔 해빙?",
+      "summary": "최근 증시 불황으로 제약바이오 기업들의 IPO가 잇달아 철회되고 있다. 마더스제약은 공모 철회 신고서를 제출하며 내년 봄 재도전을 예고했다. 매출과 수익성을 갖춘 중견 제약사도 상장 시장 진입에 어려움을 겪는 실정이다. 업계는 이번 흐름이 투자심리 악화와 함께 제네릭 약가 개편, 지배구조 개선 노력에도 영향을 받고 있다고 평가했다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81445",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-07T21:10:00+00:00",
+      "tag": "기업·경영",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    }
+  ],
+  "global": [],
+  "patent": [],
+  "telegram": false,
+  "publish_allowed": false,
+  "selected_count": {
+    "domestic": 8,
+    "global": 0
+  },
+  "note": "원문 확인이 완료되지 않은 기사는 별도 표시. 이 파일은 공개 데스크 보존용이며 텔레그램 자동발송을 의미하지 않는다."
+}
