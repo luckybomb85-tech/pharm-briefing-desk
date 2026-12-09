@@ -1,0 +1,163 @@
+{
+  "schema_version": "briefing-editorial-v1",
+  "date": "2026-12-09",
+  "timezone": "Asia/Seoul",
+  "status": "editorial-selected",
+  "generated_by": "daily-editorial-snapshot-v3",
+  "editorial_scope": "중요 기사만 선별한 자동 브리핑. 주말도 최소 건수 없음",
+  "test_run": false,
+  "domestic": [
+    {
+      "title": "[특허 대해부]올릭스, 9100억 신약 지키기 전략…특허 장벽+비만약 병용까지 - 팜이데일리",
+      "summary": "(제목 기준·원문 미검증) 올릭스가 9100억 원 규모 신약에 대해 강력한 특허 장벽을 구축하고 비만약과의 병용 개발까지 추진하는 전략을 발표했다. 이는 신약의 시장 보호와 신사업 확장에 중점을 둔 조치다.",
+      "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSRzJ4amVwd0RCRUVQLTQ3dzZaMDJrODZxaGN6YVFXMmE0OWNvb1FIVmVTeUZEVEVtWWxka3VmTmRlQld6RS1JVGozUDF3LW9wck9sdzNBSDZqcl95ak5fbXpjWHgyQjk3WUxMQU9R?oc=5",
+      "source_name": "이데일리",
+      "published_at": "2026-12-08T22:20:04+00:00",
+      "tag": "특허·소송",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "에자이, 알츠하이머병 치료제 '레켐비' 獨 보험급여 약가 합의…\"3월 소급 적용\"",
+      "summary": "에자이와 바이오젠은 알츠하이머병 치료제 '레켐비'의 독일 공적 건강보험 급여 가격에 대해 합의했으며, 이 가격은 2026년 3월 1일부터 소급 적용된다. 레켐비는 조기 알츠하이머병 환자 치료제로 유럽연합 집행위원회 승인을 받았으며, 독일에서는 지난해 9월 출시 후 급여 평가와 가격 협상 절차를 거쳤다. 이로써 독일 환자의 치료 접근성이 개선될 전망이다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31183",
+      "source_name": "더바이오",
+      "published_at": "2026-12-08T21:20:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "제약사들, 위험분담제→약가유연계약제로 환승 움직임",
+      "summary": "위험분담계약(RSA)을 종료하고 약가유연계약제로 전환하려는 국내 제약사들이 늘고 있다. 약가유연계약제는 표시가격과 실제 가격을 분리해 환급 절차 없이 유통이 가능해 단순환급형 위험분담제 약제에 적합하며, 비용 및 운영 부담을 줄일 수 있다는 점에서 선호된다. 일부 글로벌 제약사는 복합유형 위험분담제 약제에 대해서도 약가유연계약제 적용 확대를 요구하고 있다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81485",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-08T21:10:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "식약처에 던진 원희목의 쓴소리 \"규제는 권력 아닌 서비스\"",
+      "summary": "원희목 부위원장이 식품의약품안전처 직원들에게 기업 입장에서 심사하고 규제는 권력 행사가 아닌 서비스라는 관점에서 접근할 것을 강조했다. 심사 과정에서 과학적 근거 기반의 소신 심사를 보호하고, 기업이 선택할 대안을 제시하는 조력자 역할이 필요하다고 주문했다. 식약처 직원들도 이 강연을 계기로 규제 서비스 제공자로서 변화 필요성을 공감하고 있다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81505",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-08T21:09:00+00:00",
+      "tag": "허가·규제",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "바이오의약품 시험법 이름만 바뀌면 연차보고로…허가·심사 규정 개정 추진",
+      "summary": "식약처가 바이오의약품 허가·심사 규정을 개정해 일반시험법 명칭 변경만 있을 경우 경미한 변경사항으로 보고 연차보고 처리할 수 있도록 했다. 위해성 관리 계획 제출 근거도 약사법령에 맞춰 정비하고 혈액제제 제조방법 작성 예시 중 중복 검사항목을 정리했다. 같은 날 동물대체시험 근거를 신설한 생물학적제제 기준 및 시험방법 개정 고시도 시행했다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48366",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-08T21:08:00+00:00",
+      "tag": "허가·규제",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "대법원 패소 휴텍스제약, 시장 복귀 채비…GMP 재취득 도전",
+      "summary": "한국휴텍스제약이 대법원의 GMP 적합판정 취소처분 확정 후 시장 복귀를 위해 GMP 재취득 절차를 추진하고 있다. 이미 유통 중인 제품은 판매에 문제가 없으며, 회사는 최대한 빠르게 GMP를 다시 받아 생산 재개를 목표로 한다. 소송 진행 중에도 GMP 관리체계 강화와 시설 개선을 해왔고, 2026년 상반기 내 재취득 가능할 것으로 전망된다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81479",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-08T21:07:00+00:00",
+      "tag": "특허·소송",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "미국 FDA, 신약 허가 심사자료 해외 공유…내년 1월 대상 확대",
+      "summary": "미국 FDA가 신약 허가에 활용한 과학적 평가자료를 제약사를 통해 해외 규제당국에 제공하는 '글로벌 심사정보 공유 프로그램'을 발표했다. 내년 1월부터 신규 분자물질 신약과 바이오의약품으로 확대하며 승인 후 10일 이내에 제약사가 참여 신청 가능하다. 이를 통해 해외 심사 중복을 줄여 환자 치료제 접근성을 높일 계획이다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48361",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-08T21:06:00+00:00",
+      "tag": "허가·규제",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "\"약가 지키려면 큰 돈 써야\"…혁신형제약 인증의 역설 - 데일리팜",
+      "summary": "(제목 기준·원문 미검증) 혁신형제약 인증 기업들이 약가를 유지하려면 상당한 자금 투입이 필요하다는 문제점을 지적하는 기사가 나왔다. 이는 제약사 경영 및 신약 개발 전략에 중요한 영향을 줄 전망이다.",
+      "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUWXpjX1JCZFZVbFgtSXdvSVd1NGk4Q2t1NzZTemhjaUhZR0RhUFQ1cVlSazRJTWE2eG55OWZXaE1JSmtyWmg1UEs4dlNCVV9VUkplS0FB?oc=5",
+      "source_name": "데일리팜",
+      "published_at": "2026-12-08T21:00:55+00:00",
+      "tag": "약가·급여",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "CG인바이츠, 개인맞춤 mRNA 암백신 핵심 기술 日 특허 등록 결정 - 머니투데이",
+      "summary": "(제목 기준·원문 미검증) CG인바이츠가 개인맞춤형 mRNA 암백신 기술에 대해 일본에서 특허 등록을 최종 결정받았다. 이번 특허 등록으로 회사는 일본 시장에서 핵심 기술에 대한 독점적 권리를 확보하게 돼 유망 바이오 신약 개발에 중요한 기반을 마련했다.",
+      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BcmdYR0ZDZ0pvUWo0cGQ1emVUaFA4WkpGMjN4OC1PblhrQkx4eHk0RGRDdnpvVjRBbmdTTTcxeVNCZFdtVTZjZkl3eG1ianFZMGUxSFloTXMydVF0WlB3X1NHeTIxNTZQ0gFuQVVfeXFMT0h4X2JhU0x4dmlYWnpqd1llOFZBY1JQZFRrNE90UmV4MEhULXpaOHJRcVJIendsZkZ4UkVWdGRtYktNSm9yN1MyQjdaMjMzeWJVMEN4ZWZaN25zekR5S3FHMVd3dDI4cGgyZGF3TFE?oc=5",
+      "source_name": "머니투데이",
+      "published_at": "2026-12-08T21:00:31+00:00",
+      "tag": "특허·소송",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "소바젠, 뇌전증 신약 후보 ‘SVG103’ 국내 첫 환자 투여…韓·濠 임상 본격화",
+      "summary": "소바젠은 뇌전증 치료 후보물질 ‘SVG103’의 임상1b/2a상에서 국내 첫 환자 투여를 완료했다고 발표했다. 이번 임상은 국내 4개 병원과 호주 3개 기관에서 진행되며, 기존 치료에 반응하지 않는 결절성경화증, 국소피질이형성증 2형, 편측거대뇌증 환자를 대상으로 한다. SVG103은 PI3K와 mTOR를 동시에 억제하는 저분자 화합물로, 높은 뇌 투과성을 지녀 기존 치료제 한계를 극복할 것으로 기대된다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31169",
+      "source_name": "더바이오",
+      "published_at": "2026-12-08T21:00:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "‘자큐보’가 바꾼 제일약품…‘제품매출’ 비중 52.6%로 ‘상품매출’ 첫 추월",
+      "summary": "제일약품은 위식도 역류질환 신약 ‘자큐보’의 매출 증가에 힘입어 올해 3분기 누적 기준 자체 생산 제품매출 비중이 52.6%로 도입 상품매출(45.9%)을 처음으로 앞섰다. 자큐보는 칼륨 경쟁적 위산 분비 억제제(P-CAB) 계열 신약으로 국내 뿐만 아니라 인도와 중국에서도 품목허가를 받았다. 회사는 자큐보의 적응증 확대와 생산 시설 증축을 통해 시장 점유율을 높이고 있다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31185",
+      "source_name": "더바이오",
+      "published_at": "2026-12-08T21:50:00+00:00",
+      "tag": "기업·경영",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "국내 제약바이오 기업, 연말 CEO 인선 변화…내년 핵심 사업에 힘 싣는다",
+      "summary": "리가켐바이오, HK이노엔, 유한양행 등 국내 주요 제약바이오 기업들이 연말 인사를 통해 R&D와 생산, 영업 전문가를 중용하며 대표이사 교체에 나섰다. 리가켐바이오는 창업주 김용주 회장이 대표이사로 복귀하고, HK이노엔은 신약 개발 전문가 송근석 사장이 대표로 선임됐다. 유한양행도 R&D와 생산본부장 출신을 공동부대표로 임명하며 신약 개발 및 사업화 역량 강화에 힘쓰고 있다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31182",
+      "source_name": "더바이오",
+      "published_at": "2026-12-08T22:20:00+00:00",
+      "tag": "기업·경영",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "해외엔 '펑펑', 국내엔 '찔끔'…K제약바이오 기술도입의 이중잣대",
+      "summary": "국내 제약사들이 해외에서 임상 후기 단계 후보물질을 도입할 때는 계약규모의 절반 가량을 선급금으로 지급하지만, 국내 바이오텍 후보물질 도입 시에는 전체 계약 중 1% 미만 수준으로 선급금을 지급하는 형태가 고착화되고 있다. 이는 국내 후보물질의 개발 단계가 초기여서 실패 위험을 줄이려는 전략과 국내 바이오텍의 개발 자금난 등 복합적 요인에 따른 것이다.",
+      "source": "https://www.ebn.co.kr/news/articleView.html?idxno=1734179",
+      "source_name": "EBN",
+      "published_at": "2026-12-08T21:05:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    }
+  ],
+  "global": [],
+  "patent": [],
+  "telegram": false,
+  "publish_allowed": false,
+  "selected_count": {
+    "domestic": 13,
+    "global": 0
+  },
+  "note": "원문 확인이 완료되지 않은 기사는 별도 표시. 이 파일은 공개 데스크 보존용이며 텔레그램 자동발송을 의미하지 않는다."
+}
