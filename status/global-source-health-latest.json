@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T13:39:38+09:00",
+  "checked_at": "2026-12-10T17:47:01+09:00",
   "status": "PARTIAL",
   "request_budget": {
     "official_feeds": 2,
@@ -8,12 +8,12 @@
     "pooled_queries": 1,
     "total_max": 18
   },
-  "candidate_count": 405,
+  "candidate_count": 395,
   "routes": [
     {
       "source": "FDA Press Releases",
       "status": "PARTIAL",
-      "hits": 8,
+      "hits": 7,
       "in_window_index_hits": 4,
       "error": null
     },
@@ -21,7 +21,7 @@
       "source": "FDA Drugs",
       "status": "PARTIAL",
       "hits": 9,
-      "in_window_index_hits": 4,
+      "in_window_index_hits": 6,
       "error": null
     },
     {
@@ -42,7 +42,7 @@
       "source": "Reuters",
       "status": "PARTIAL",
       "hits": 100,
-      "in_window_index_hits": 100,
+      "in_window_index_hits": 99,
       "error": null
     },
     {
@@ -62,78 +62,78 @@
     {
       "source": "BioPharma Dive",
       "status": "PARTIAL",
-      "hits": 4,
-      "in_window_index_hits": 4,
+      "hits": 5,
+      "in_window_index_hits": 5,
       "error": null
     },
     {
       "source": "Fierce Pharma",
       "status": "PARTIAL",
-      "hits": 8,
-      "in_window_index_hits": 7,
+      "hits": 6,
+      "in_window_index_hits": 6,
       "error": null
     },
     {
       "source": "Fierce Biotech",
       "status": "PARTIAL",
-      "hits": 8,
-      "in_window_index_hits": 7,
+      "hits": 9,
+      "in_window_index_hits": 8,
       "error": null
     },
     {
       "source": "BioSpace",
       "status": "PARTIAL",
       "hits": 100,
-      "in_window_index_hits": 96,
+      "in_window_index_hits": 94,
       "error": null
     },
     {
       "source": "FirstWord Pharma",
       "status": "PARTIAL",
-      "hits": 100,
-      "in_window_index_hits": 100,
+      "hits": 99,
+      "in_window_index_hits": 98,
       "error": null
     },
     {
       "source": "Scrip/Pink Sheet",
       "status": "PARTIAL",
-      "hits": 53,
-      "in_window_index_hits": 49,
+      "hits": 35,
+      "in_window_index_hits": 27,
       "error": null
     },
     {
       "source": "Evaluate",
       "status": "PARTIAL",
-      "hits": 0,
-      "in_window_index_hits": 0,
+      "hits": 2,
+      "in_window_index_hits": 2,
       "error": null
     },
     {
       "source": "Pharmaceutical Technology",
       "status": "PARTIAL",
-      "hits": 5,
-      "in_window_index_hits": 5,
+      "hits": 10,
+      "in_window_index_hits": 10,
       "error": null
     },
     {
       "source": "Labiotech",
       "status": "PARTIAL",
       "hits": 2,
-      "in_window_index_hits": 0,
+      "in_window_index_hits": 1,
       "error": null
     },
     {
       "source": "GEN",
       "status": "PARTIAL",
-      "hits": 5,
-      "in_window_index_hits": 5,
+      "hits": 8,
+      "in_window_index_hits": 8,
       "error": null
     },
     {
       "source": "Global gap recovery",
       "status": "PARTIAL",
-      "hits": 9,
-      "in_window_index_hits": 9,
+      "hits": 12,
+      "in_window_index_hits": 11,
       "error": null
     }
   ],
