@@ -1,0 +1,174 @@
+{
+  "schema_version": "briefing-editorial-v1",
+  "date": "2026-12-10",
+  "timezone": "Asia/Seoul",
+  "status": "editorial-selected",
+  "generated_by": "daily-editorial-snapshot-v3",
+  "editorial_scope": "중요 기사만 선별한 자동 브리핑. 주말도 최소 건수 없음",
+  "test_run": false,
+  "domestic": [
+    {
+      "title": "베링거가 넓히는 '오페브' 급여시장…제네릭도 올라탄다",
+      "summary": "한국베링거인겔하임이 특발성 폐섬유증(IPF) 치료제 '오페브'(닌테다닙)의 건강보험 급여 확대 협상을 진행 중이다. 내년 1월부터 적용되면 국내 허가 10년 만에 모든 적응증에 급여가 적용되어 처방 확대가 예상되며, 제네릭 품목들도 별도 신청 없이 급여를 적용받아 시장 확대에 동반 성장할 전망이다. 베링거는 후속 신약 '자스케이드'(네란도밀라스트) 급여 진입 기반 마련 차원에서 이번 급여 확대를 추진 중이다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81545",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-09T21:03:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "코오롱티슈진, TG-C '임상3상 재도전'···1차 평가변수 검토 - 메디칼업저버",
+      "summary": "(제목 기준·원문 미검증) 코오롱티슈진이 골관절염 세포유전자치료제 TG-C의 임상3상을 재도전하기 위해 1차 평가변수 등을 재검토하고 있다. 이는 임상 실패 극복 및 유효성 입증을 위한 전략적 조치다.",
+      "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JS2pvOVM1TGJ4N2FKSFB3dlFaR2lqc2ZkemdUaUt5a2FTR2tMbW9CNzFYbU9hQzhIWENORmVONkt4dU1rNTJGV0MwRHFubG5RRzRyTkdWZmZTaDdJVzN0eUxyMm5kMEVDMkxn?oc=5",
+      "source_name": "메디컬옵저버",
+      "published_at": "2026-12-09T21:01:41+00:00",
+      "tag": "신약·임상",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "[단독] 삼성·서울대에 성모·세브란스까지…英 GSK '차세대 항암제' 검증에 힘 보탠다",
+      "summary": "글락소스미스클라인(GSK)이 개발 중인 전립선암 치료 후보물질 '리스부타턱 레제테칸(GSK5764227)'의 임상 3상이 국내에서 식약처 승인을 받았다. 960명 규모 글로벌 시험으로 기존 항암제 '도세탁셀'과 직접 비교하는 후속 임상이다. 서울대·삼성서울·세브란스·성모병원 등 주요 의료기관 11곳이 참여하며, ADC가 전립선암의 새로운 치료옵션이 될지 검증한다.",
+      "source": "https://www.ebn.co.kr/news/articleView.html?idxno=1734258",
+      "source_name": "EBN",
+      "published_at": "2026-12-09T21:15:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "마운자로 급여, 적응증별 약가제도의 서막인가",
+      "summary": "당뇨병 치료제 마운자로가 건강보험 급여에 재도전하면서 적응증별 약가제도 도입 논의가 활발해지고 있다. 정부는 마운자로 급여를 계기로 적응증별 치료 가치에 따른 합리적 약가 체계 마련과 건강보험 재정, 형평성 문제 등을 종합적으로 검토하고 있다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81550",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-09T21:07:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "바이오오케스트라, 뇌전증 신약 1회 투여로 12주 약효 유지 확인…“연 2회 투여 개발”",
+      "summary": "바이오오케스트라의 뇌전증 치료제 후보물질 'BMD-002'가 단회 정맥 투여 후 12주 간 치료 효과가 유지됨을 전임상 동물모델에서 확인했다. 자체 뇌 약물전달 플랫폼 BDDS를 적용한 안티센스올리고뉴클레오타이드(ASO)로, 기존 항발작제와 병용 시 발작 억제 효과가 2~3배 증가했다. 연 2회 투여 가능한 후보물질 최적화를 목표로 하고 있으며, 유전성 뇌전증 등 적응증 확대도 추진 중이다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31236",
+      "source_name": "더바이오",
+      "published_at": "2026-12-09T21:00:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "[컨콜]한올바이오 美 파트너 로이반트 “‘IMVT-1402’, 2028년 말~2029년 초 첫 출시”",
+      "summary": "한올바이오파마가 기술이전한 자가면역질환 치료제 'IMVT-1402'의 첫 출시 시점이 2028년 말에서 2029년 초로 전망된다. 로이반트는 난치성 류머티즘 관절염 임상 3상 추진 계획과 FDA와의 임상 디자인 협의 내용을 공개했다. 또한 그레이브스병 대상 임상 3상이 환자 모집을 완료하며 연내 결과 발표를 앞두고 있다. 해당 약물은 FcRn 억제제로 기존 치료제 미충족 수요를 겨냥한다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31239",
+      "source_name": "더바이오",
+      "published_at": "2026-12-09T21:30:00+00:00",
+      "tag": "기업·경영",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "“루카스바이오, 2년 내 기술특례상장 목표…BK 바이러스 치료제 적응증 확대”",
+      "summary": "루카스바이오는 기억 T세포 기반 면역세포 치료제 개발 플랫폼 'DTK'를 활용해 다기관 임상을 진행 중이며, 내년 신장이식 환자를 대상으로 BK 바이러스 치료제 임상시험계획(IND)을 제출하는 등 적응증 확대에 나선다. 이 회사는 2년 내 기술특례상장을 목표로 하고 있으며, BK 바이러스 관련 질환에서 계열 내 최초 신약 개발을 추진 중이다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31235",
+      "source_name": "더바이오",
+      "published_at": "2026-12-09T21:20:00+00:00",
+      "tag": "기업·경영",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "베링거 CMO 사업부, 바이오의약품 위탁생산 6건 계약…최대 1.7조원 규모",
+      "summary": "베링거인겔하임의 바이오엑셀런스(CMO 사업부)가 아시아, 유럽, 미국의 신규 고객 6곳과 후기 및 상업 단계 바이오의약품 생산 장기 계약을 체결했다. 누적 계약 규모는 10억 유로(약 1조7000억원)를 넘어섰다. 계약들은 항암 및 면역 분야 바이오의약품을 대상으로 하며, 내년부터 글로벌 생산 네트워크를 통해 고객사에 서비스를 제공할 예정이다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31238",
+      "source_name": "더바이오",
+      "published_at": "2026-12-09T21:10:00+00:00",
+      "tag": "기술수출·계약",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "“환자에겐 치료제와 같은 특수식”… 공급 끊기기 전 보고 의무화 추진",
+      "summary": "희귀 및 난치성질환 환자를 위한 특수식 공급이 중단되기 전에 보고하도록 하는 방안이 추진 중이다. 최근 국회와 정부 부처는 특수식 공급망 안정화와 비용 지원 방안을 모색하고 있으며, 특히 크론병 환아에 대한 특수식 지원 기간 연장도 검토 중이다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48378",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-09T21:10:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "EU, 의약품 부족 땐 공급량 요구…5개국 이상 공동조달 길 열어",
+      "summary": "유럽의회가 의약품 법률 개편안을 승인했다. 회원국은 의약품 부족시 제약사에 충분한 공급을 요구할 수 있고, 5개국 이상이 핵심·희귀의약품 공동 구매를 진행할 수 있다. 또한 신약 데이터 보호 기간은 최장 11년으로 확대되고, 제네릭 조기 시장 진입을 지원하는 조치도 포함됐다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48377",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-09T21:06:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "일동제약, 당뇨약 3종 빠진 자리 뭘로 채울까",
+      "summary": "일동제약은 한국아스트라제네카와 공동 판매 중인 당뇨병 치료제 3종의 계약이 종료되면서 연간 약 220억원 규모 매출 공백이 예상된다. 그러나 올해 확보한 4개 제품의 판매 및 최근 체결한 한국화이자제약과 편두통 치료제 공동판매 계약으로 보완할 계획이다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81529",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-09T21:05:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "저용량 고지혈증약 '피타바 복합제' 시장 판도 '흔들'",
+      "summary": "저용량(1/10mg) 피타바스타틴·에제티미브 복합제 시장에서 대웅제약, 일동제약, 일성아이에스가 초기 시장을 주도하였으나, JW중외제약과 안국약품이 후발주자로 4분기부터 3위권에 진입하며 판도가 변하고 있다. 고용량 라인업 유무가 시장 경쟁력에 영향을 미치는 상황이다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81543",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-09T21:04:00+00:00",
+      "tag": "기업·경영",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "주요 제약사 리더십 변화 예고…내년 3월 CEO 교체 폭 커지나",
+      "summary": "내년 3월 임기 만료를 앞둔 국내 상장 제약사 CEO가 19명에 달하며, 유한양행, 종근당, 대웅제약 등 주요사의 대표 교체가 예상된다. 최근에는 임기 3년 연임 6년 형태의 CEO 임기 관행이 확산되고 있으며, 한미약품 황상연 대표가 9개월 만에 사임하는 등 예기치 못한 교체 사례도 보고되고 있다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81525",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-09T21:01:00+00:00",
+      "tag": "기업·경영",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "M&A 청사진 빗나간 크래프톤, AI에 또 5270억 베팅 - 딜사이트",
+      "summary": "(제목 기준·원문 미검증) 당뇨병 치료제 '마운자로'(터제파타이드)의 건강보험 급여 진입 과정에서 적응증별 약가제도(IBP) 도입 논의가 본격화되고 있다. 정부가 당뇨병 적응증만 급여 적용하고 비만 적응증은 비급여로 차별화 관리할 가능성이 제기되며, 제약사들의 급여 신청 전략 변화 및 건강보험 형평성 문제 등에 관심이 집중된다. 정부는 적응증별 약가제도 도입 여부를 재정 영향과 환자 접근성을 고려해 검토 중이다.",
+      "source": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0TXROajhZQUZPaWFkNlo5MC1GZ2wtdVpWbWFpRk1Wbm5sQ253SHJpcnI5bFlyTjNRYlJJT2s2eGlpT2RlcGZ1dlBCUW91WWs?oc=5",
+      "source_name": "딜사이트",
+      "published_at": "2026-12-09T21:00:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    }
+  ],
+  "global": [],
+  "patent": [],
+  "telegram": false,
+  "publish_allowed": false,
+  "selected_count": {
+    "domestic": 14,
+    "global": 0
+  },
+  "note": "원문 확인이 완료되지 않은 기사는 별도 표시. 이 파일은 공개 데스크 보존용이며 텔레그램 자동발송을 의미하지 않는다."
+}
