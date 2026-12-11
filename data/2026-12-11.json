@@ -1,0 +1,163 @@
+{
+  "schema_version": "briefing-editorial-v1",
+  "date": "2026-12-11",
+  "timezone": "Asia/Seoul",
+  "status": "editorial-selected",
+  "generated_by": "daily-editorial-snapshot-v3",
+  "editorial_scope": "중요 기사만 선별한 자동 브리핑. 주말도 최소 건수 없음",
+  "test_run": false,
+  "domestic": [
+    {
+      "title": "양도·양수 의약품 약가 기준 손질…상한금액 재평가 대상서 예외 인정",
+      "summary": "보건복지부는 제조업자 지위가 변경되는 의약품의 건강보험 약가 산정 기준을 손질하는 일부개정고시안을 행정예고했다. 재평가 대상 의약품 양도 시 기존 경과규정 적용 제외 및 일정 조건 충족 시 재평가 종료 전까지 종전 기준을 적용하는 내용이 포함됐다. 개정안에 대한 의견은 21일까지 받는다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48404",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-10T21:08:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "재평가 대상 의약품 양도양수 때 45% 아닌 단계적 약가 인하",
+      "summary": "보건복지부가 재평가 대상 기등재 의약품의 양도양수 시 신약 등재 산정률 45%를 즉시 적용하지 않고, 기존 일정에 따른 단계적 약가 인하를 적용하도록 약가 결정 기준을 개정했다. 이는 이미 체결된 계약 건의 사업성 영향 등을 고려한 유예 조치로, 재평가 대상 외 품목은 신규 산정률로 즉시 등재된다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81595",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-10T21:07:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "'신약개발 공장화' 내건 프로티나, 잇단 계약에 수익화 탄력",
+      "summary": "프로티나는 AI와 대규모 실험 검증을 결합한 신약개발 '공장화' 전략에 힘입어 유럽 글로벌 제약사, 국내 기관, 지아이이노베이션과 잇단 계약을 체결했다. AI 바이오파운드리와 바이오마커 분석서비스 매출 확대를 기대하며, 자체 신약 파이프라인 기술이전과 공동개발 성과도 내년 초부터 공개할 계획이다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81581",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-10T21:05:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "급여 날개 다는 바르는 습진약 '앤줍고'…먹는약 넘본다",
+      "summary": "'앤줍고크림'(델고시티닙)은 중증 만성 손 습진의 새로운 치료 옵션으로, 기존 스테로이드제와 경구용 알리트레티노인 대비 부작용과 복약 부담을 줄였다. 최근 건강보험 급여 협상을 마치고 내년 1월 급여목록 등재가 예상되며, 국소 도포제이면서 임상시험에서 알리트레티노인 대비 우월한 치료 효과를 확인했다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81574",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-10T21:02:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "다트로웨이, 급여 도전·적응증 확대 '투트랙'···트로델비 추격 - 메디칼업저버",
+      "summary": "(제목 기준·원문 미검증) 다트로웨이는 급여 등재 도전과 적응증 확대를 동시에 추진하며 주요 경쟁약 트로델비를 추격하고 있다. 이러한 전략이 시장 내 입지 강화에 중요한 역할을 할 것으로 전망된다.",
+      "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pc004Qk0wNklfU0o0N3Jzd3ZfYkZsc1VxYWtETDY4Mk50MHE1a0pXUlFVdnFwUWp4SFpaWGhPdGNuREtpWHk3aHZacFN5NnRoUnNyU0diQXJMZng0X1lLMWdyZlFXVkZ3UzNZ?oc=5",
+      "source_name": "메디컬옵저버",
+      "published_at": "2026-12-10T21:01:46+00:00",
+      "tag": "약가·급여",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "바이오의약품 허가에 3명 보강… 식약처 본부 10명 늘린다",
+      "summary": "식품의약품안전처가 바이오의약품허가과에 3명을 배정하는 등 의료제품 허가·심사 분야 인원을 총 10명 증원하는 내용의 직제 개정안을 입법예고했다. 의료AI 소프트웨어 심사 조직의 평가기간도 1년 연장하며, 관련 분야별 허가·심사·재평가 업무 범위도 상세히 명시했다. 의견 수렴은 17일까지 진행된다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48405",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-10T21:00:00+00:00",
+      "tag": "허가·규제",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "에스디바이오센서, 美 메리디안에 올해만 3000억 투입…인수 시너지 언제쯤 - 팜이데일리",
+      "summary": "(제목 기준·원문 미검증) 에스디바이오센서가 미국 메리디안 바이오사이언스에 올해만 3000억 원을 투자하며 인수 이후 시너지 효과 창출에 주력하고 있다. 공개매수를 통해 지분을 확보 중이며, 향후 체외진단 제품 개발과 글로벌 사업 확대에 박차를 가할 계획이다.",
+      "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZQWZrRkk2UHhaVjc2dGhHVy1nWWJ0OXlwWldBMWxOcGZIam9qT3Z2MDJnVjF2VHBTTy1vZ1RvVVZBeHIwLWVOaElXMnBicVllcjdSa2JCNTE1dEJKUGdpOE1fMlMxTGxqZE9OeUxR?oc=5",
+      "source_name": "팜이데일리",
+      "published_at": "2026-12-10T22:30:04+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "오리지널 소염진통제 펠루비정, 쏟아져나온 제네릭에 '통증'",
+      "summary": "대원제약의 소염진통제 '펠루비정'은 특허 소송 종료와 제네릭 후발대의 시장 진입으로 처방량 점유율이 62%에서 57.2%로 감소했다. 후발 10개 제네릭이 7.1%를 점유하며 경쟁이 본격화했고, 선발 제네릭 3개도 처방량을 확대했다. 약가 인하 및 여러 품목 간 경쟁 심화로 오리지널 매출 방어에 부담이 커졌다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81577",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-10T21:07:00+00:00",
+      "tag": "산업·정책",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "삼중음성유방암 1차 치료 ‘TROP2 ADC’ 경쟁 격화…MSD·AZ·길리어드 3파전",
+      "summary": "글로벌 제약사 아스트라제네카, 다이이찌산쿄, 길리어드가 삼중음성유방암(TNBC) 1차 치료제 시장에서 TROP2 항체약물접합체(ADC)로 경쟁 중이다. MSD와 중국 켈룬바이오텍도 임상3상에서 무진행 생존기간(PFS) 개선을 입증하며 추격하고 있으며, 국내 기업들도 차별화된 TROP2 ADC 개발에 나서고 있다. 다트로웨이, 트로델비 등 기존 치료제들은 화학요법 대비 PFS 및 전체 생존기간(OS) 개선 효과를 나타내 1차 치료 시장 경쟁이 확대되고 있다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31289",
+      "source_name": "더바이오",
+      "published_at": "2026-12-10T22:30:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "국내 제약바이오 5곳 ‘JP모건’ 무대에…로슈·MSD 등 韓 L/O 후속 전략 주목",
+      "summary": "내년 1월 열리는 JP모건 헬스케어 콘퍼런스에 국내 제약바이오 기업 5곳이 참여한다. 삼성바이오로직스와 셀트리온은 메인 트랙 발표, 한미약품, 롯데바이오로직스, SK바이오팜은 아시아·태평양 트랙에 나설 예정이다. 로슈는 한미약품에서 도입한 비만·대사 치료 신약 후보의 임상2상 개발 계획을 발표할 전망이며, MSD는 알테오젠 품목을 포함한 면역항암제 제형 확대와 국내 기업과의 항암·대사·안과 치료 협업 전략을 공개할 예정이다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31286",
+      "source_name": "더바이오",
+      "published_at": "2026-12-10T22:10:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "“경구 비만약 5개 권리 되찾는다”…디앤디파마텍 애프터마켓 ‘급락’ [바이오 맥짚기] - 이데일리",
+      "summary": "(제목 기준·원문 미검증) 디앤디파마텍은 경구용 비만약 5개의 권리 회복 가능성이 부각되며 관련 애프터마켓 주가가 급락하는 등 시장 변화가 감지되고 있다. 이는 비만약 시장에서 권리 확보의 중요성을 보여준다.",
+      "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMUxUMzJMOGw4QlVCU0hxZE1pMlNEcFhkaTZnbU1wYnlhUjlsWk51c1VGWDdlV3l4Y3U1eGJPREFVanN0TmJBbjdXNnJncHlSMXNKQ2VYQzQ2VF93eWh6Nm5qUS1CaVloVUN6X3dTaERhUXR1bGFXM29iN184MGpPcw?oc=5",
+      "source_name": "이데일리",
+      "published_at": "2026-12-10T22:02:03+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "“치매약 투약 끝날 때도 PET 검사”…듀켐바이오, 키순라 수혜 기대에 급등[바이오맥짚기] - 팜이데일리",
+      "summary": "(제목 기준·원문 미검증) 듀켐바이오가 치매 치료제 투약 완료 시 PET 검사를 적용하는 방안이 제시되면서 키순라 제품에 대한 수혜 기대감이 높아지고 있다. 이로 인해 주가가 급등하는 등 긍정적인 시장 반응을 보이고 있다.",
+      "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rOEM0UTVJcDIwcTUtNHNzMlJoMURId1J4RFpaVlJaR3pUd0RDWmNjRDVMR2doR2Flb0tuLUgyLUszNG03R1A4UVQ0bjFVODlyTVo3aW5DVzFGdTctRTZIaERPRWhVN1NGSS1welV3?oc=5",
+      "source_name": "팜이데일리",
+      "published_at": "2026-12-10T22:00:04+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "외래 항암주사 안전 높인 서울성모병원…처방 확인부터 이송까지 손봐",
+      "summary": "서울성모병원 약제부는 외래 항암주사제 조제 시 특정 시간대에 처방이 집중되는 문제를 해결하기 위해 처방 검토, 약병 확인, 이송 단계 등 업무 절차를 개선했다. QR코드 대조, 인력 보강, 교육 영상 제작 등을 통해 조제 오류와 위해사건이 전년 대비 크게 감소했다. 2025년 조제오류율은 0.057%까지 개선됐다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48406",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-10T21:02:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    }
+  ],
+  "global": [],
+  "patent": [],
+  "telegram": false,
+  "publish_allowed": false,
+  "selected_count": {
+    "domestic": 13,
+    "global": 0
+  },
+  "note": "원문 확인이 완료되지 않은 기사는 별도 표시. 이 파일은 공개 데스크 보존용이며 텔레그램 자동발송을 의미하지 않는다."
+}
