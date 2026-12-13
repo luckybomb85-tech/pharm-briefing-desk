@@ -1,0 +1,75 @@
+{
+  "schema_version": "briefing-editorial-v1",
+  "date": "2026-12-13",
+  "timezone": "Asia/Seoul",
+  "status": "editorial-selected",
+  "generated_by": "daily-editorial-snapshot-v3",
+  "editorial_scope": "중요 기사만 선별한 자동 브리핑. 주말도 최소 건수 없음",
+  "test_run": false,
+  "domestic": [
+    {
+      "title": "김정민 다임바이오 대표 “뇌전이암에 승부수…치매 신약은 빅파마와 개발 협력” - 팜이데일리",
+      "summary": "(제목 기준·원문 미검증) 김정민 다임바이오 대표가 뇌전이암 치료제 개발에 승부수를 던졌으며, 치매 신약은 글로벌 제약사와 협력해 개발할 계획이라고 밝혔다. 이는 중대 치료제 개발과 차별화된 협력 전략으로 주목된다.",
+      "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zQnN5c2hjYmNNdWNnVFU1cVVUcFFBd2VQS0lzRVMyTGE5OHA2T0F3RWxSN2EydVFuSi1tWHdDc0dLU0ljUjZfOXZxcGo1Q2ExSlRWTFF6M2hhUEtkLWE4MFZmSlMxNlgtRUdNeVVB?oc=5",
+      "source_name": "팜이데일리",
+      "published_at": "2026-12-12T22:30:03+00:00",
+      "tag": "신약·임상",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "中은 임상 세계 1위 도약했는데…의료 강국 한국은 2·3상 10위권 밖 - Chosunbiz",
+      "summary": "(제목 기준·원문 미검증) 중국은 임상시험 수에서 세계 1위로 올라섰지만, 의료 강국인 한국은 임상 2상과 3상 시험에서 10위권 밖에 머무르고 있어 차별화된 전략이 필요한 것으로 분석된다.",
+      "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMDVZamhtb2hZN0s3TC1uWmZmLW1Mb1YzWFJwTXJyOTYxOFV3WFVFZzBEVjZ1Mmk3cTNESmFyU211eGhiSFd2WTVEMWI2dkJYWDlfUmMtcVptUm9aTldxSWtESEkwa3RWdDZfTXd5dkEtM3licVp3VDdOMk9FTUpibUlyUjE3ZFVaaUtJbdIBoAFBVV95cUxNMmJoeGI1VWdYRVhkQXpiYWpKLUhtbWpQT1p6S3FFdTJ4TC1iWTY2cXdJYUhqYXl6bG5lYWFISGNTa09Eb2hhQXlZa3JvbDVocF9CNGxabkdoaDhDWnIwcFZ0dU0zSmctMzlfeWdJbi1hTTR0emVialdrVmdMa21RaTZ1QktwakdkM05sUXlES0hlM1lwSi1JVVRNTGxiMjhT?oc=5",
+      "source_name": "조선비즈",
+      "published_at": "2026-12-12T21:03:22+00:00",
+      "tag": "신약·임상",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "[스타트UP] 사이렌커넥트, 환자 문진부터 임상시험까지 연결…의료 AI 플랫폼 확장 - Chosunbiz",
+      "summary": "(제목 기준·원문 미검증) 사이렌커넥트가 환자 문진과 임상시험을 연결하는 의료 인공지능(AI) 플랫폼을 확장하며 임상시험 과정 혁신을 시도하고 있다. 이는 임상 2~3상 진행과정에 중요한 기여를 할 수 있는 기술로 평가받는다.",
+      "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUk52dGoxYlpfeG83LVpBajRabHpPeDJYYVdZS1dpSHFlZ1JZTnpCajQwUTZBSWk3XzJWYWpMRkROR3ppY19EaUtoSnBrZ2picHBOUmF3NEhyQ1NUbU1WUmFJVzJESVF4SG0zNU5rMVk1VXNaOXVTeDVOdmo3VnJvSnBMZC1mdzZENkJBQUVVQnBDc2x4NkpN0gGrAUFVX3lxTE10ai1TUy1JaWV6Xzh0ZFBUSENiZThiYkQtQjdXSGtZdFo0VXEtWHlXTm41WHBORmNsNFROWjdRbkdMMTlER0FQOWlZNjFCUFl3em51WnQ5VDlUN29VeG1XcHRhSmpEb3lVR3F1N09vYlBKeHl4dUpJOUhYa0J5M3c5Z2l3TzY0eUxMVm0yM2prTERBVTF2LWZ0VkdCc1pnYUMxcFdXRmFTOVNoYw?oc=5",
+      "source_name": "조선비즈",
+      "published_at": "2026-12-12T21:00:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "수입 여드름 치료제 독점 깨졌다…K제약사 아젤라산 시장 격돌 - Chosunbiz",
+      "summary": "(제목 기준·원문 미검증) 기존 수입 품목이 독점했던 여드름 치료제 시장에 국내 제약사들이 아젤라산 제품을 출시하며 본격적인 시장 경쟁에 나섰다.",
+      "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWVdqaUctYXh0VWZNN0FmZ1ZUU3I5aVRKY1pveXFZUEJfaWU3T3NSVENDOV9zdmxCVDEyWktkX2VxUWVPazZEaS1hZDdlZTVJeXQwSVZpYVpWdmdpOE12LW0wSmJ6S1Q3bzNLaGpidFRLYVFHZDc5VF9uckluWlpQeHEtZXJmdjjSAZsBQVVfeXFMT3ZvWHhnXzdkZ0dPVFEzVFVHeUowUW9LNG5lQklHeUg1cXowMUY1Z1p2SVhpaUVTd2hEZkUwbGJzUmtmQjExeGRZSXFsendwQ1dvYWQ3cldPMmt2WWktaXZBNW1maHVxVlMzQ0lIanVRS0toYmctX3J0dDBKV204ZkViazFKMW11dVNEVGdkeGF0XzRoZ1pfejE1c2s?oc=5",
+      "source_name": "조선비즈",
+      "published_at": "2026-12-12T21:00:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "제이엘케이, 알츠하이머 치료제 부작용 분석 특허 획득 - 머니투데이",
+      "summary": "(제목 기준·원문 미검증) 제이엘케이가 알츠하이머 치료제의 부작용 분석에 관한 특허를 취득하며 신약 개발 및 안전성 평가 역량을 강화했다.",
+      "source": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CMWRFMjJyQnFVYmE2ejlMM2pQdXpZX3Zwbm1tSGVCRkN1YjRNX3hmTldjRmZ6WU1EQl9zd0dqU2N1RmI1Y2FFdWJKZlBVTEg1bnRONWpJOEc2cVM0LWhNTlBrc1E5WVo1S3fSAW9BVV95cUxQRXdEUWhtRWJiby1jNzljNGhsakdRT2QtN1lDX3ZzaUEtTlc5V1NmbHppZXg2UGVsenlqcXBBaVpZTThRN0tZc2FqeVQwR1B2bU9ydkVhWVhCNXBCTi16X1VETGU1WlBNOW4yNW9PbVk?oc=5",
+      "source_name": "머니투데이",
+      "published_at": "2026-12-12T11:18:23+00:00",
+      "tag": "특허·소송",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    }
+  ],
+  "global": [],
+  "patent": [],
+  "telegram": false,
+  "publish_allowed": false,
+  "selected_count": {
+    "domestic": 5,
+    "global": 0
+  },
+  "note": "원문 확인이 완료되지 않은 기사는 별도 표시. 이 파일은 공개 데스크 보존용이며 텔레그램 자동발송을 의미하지 않는다."
+}
