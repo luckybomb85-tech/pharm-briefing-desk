@@ -1,0 +1,273 @@
+{
+  "schema_version": "briefing-editorial-v1",
+  "date": "2026-12-14",
+  "timezone": "Asia/Seoul",
+  "status": "editorial-selected",
+  "generated_by": "daily-editorial-snapshot-v3",
+  "editorial_scope": "중요 기사만 선별한 자동 브리핑. 주말도 최소 건수 없음",
+  "test_run": false,
+  "domestic": [
+    {
+      "title": "디티앤씨알오·오리엔트제니아, 영장류·설치류 비임상시험·분석 협력 MOU",
+      "summary": "디티앤씨알오와 오리엔트제니아가 영장류와 설치류 비임상시험 및 분석 분야 협력을 위해 업무협약을 맺었다. 양사는 비임상시험 경험과 인프라를 결합해 용량설정시험, 독성시험, 약물동태 등 다양한 비임상 과제 공동 진행을 확대할 계획이다. 이번 협력은 국내 제약바이오 산업의 비임상시험 및 분석 서비스 경쟁력 강화를 목표로 한다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31325",
+      "source_name": "더바이오",
+      "published_at": "2026-12-13T22:00:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "‘엑스코프리’, 美 약가협상 후보 사정권… 국산 신약 처방 확대 방증",
+      "summary": "SK바이오팜의 뇌전증 치료제 엑스코프리가 미국 식품의약국(FDA) 허가 7년을 넘기면서 향후 미국 정부의 메디케어 약가 인하 협상 대상에 포함될 가능성이 커지고 있다. 특히 엑스코프리의 메디케어 지출액은 지난 4년간 약 7배 증가해 협상 대상 진입 가능성을 높이고 있다.",
+      "source": "https://www.hkn24.com/news/articleView.html?idxno=351916",
+      "source_name": "헬스코리아뉴스",
+      "published_at": "2026-12-13T21:48:41+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "에스엠티바이오 “담도암 치료 후보물질 개발 내년 완료…2028년 허가 목표”",
+      "summary": "에스엠티바이오가 자가 NK세포 기반 항암신약 후보물질 'SMT-NK'의 개발을 진행 중이며, 임상2b상에서 ‘키트루다’와의 병용요법 효과를 평가하고 있다. 임상 중간 결과 병용군의 객관적 반응률과 질병통제율이 단독군보다 높게 나타났다. 회사는 내년 상반기 임상 종료 후 식약처에 조건부 허가를 신청할 계획이다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31331",
+      "source_name": "더바이오",
+      "published_at": "2026-12-13T21:40:00+00:00",
+      "tag": "허가·규제",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "AI가 직접 약 만든다…앤스로픽 2028년 임상 목표, 韓도 실험 성과 - 이데일리",
+      "summary": "(제목 기준·원문 미검증) 앤스로픽이 인공지능 기술로 신약 후보물질을 개발해 2028년 임상 진입을 목표로 하고 있으며, 국내에서도 실험적 성과가 보고됐다. AI 기반 신약개발이 가속화되는 가운데, 향후 임상 성과가 주목된다.",
+      "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQkFJcnhKaWFHSVB3Wkw2dG1PTFF3WWg5RHhJdlNEZy1xdHlTMDVHTUpla25rNkJwWTN0Z1RpWTJaZm5lbi1RUGpLcHE4NnozWWRJRGlxQk40QVZMektyTk1zV1FBbW1oeW5hM0xBS1lkdWNTbDdHYUxuZWNHUEdiWA?oc=5",
+      "source_name": "이데일리",
+      "published_at": "2026-12-13T21:33:56+00:00",
+      "tag": "신약·임상",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "상반기 약가 합의가, 기준가의 95.4%…2007년 이후 최고",
+      "summary": "2026년 상반기 국민건강보험공단과 제약사가 약가협상에서 합의한 가격이 기준가격 대비 평균 95.4%를 기록해 2007년 약가협상 제도 도입 이후 최고 수준을 나타냈다. 신약·신규 약제도 통과가 대비 95.8%로 최고치를 기록했으며, 전체 협상 품목 중 85.6%가 합의하는 성과를 보였다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48401",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-13T21:20:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "온코닉 ‘자큐보’, 中 허가 보름여만에 헬리코박터 제균 승인 신청 … 후발주자 약점 속도로 메운다",
+      "summary": "제일약품과 온코닉테라퓨틱스의 중국 파트너사 리브존제약이 위식도역류질환 치료 신약 ‘자큐보’의 헬리코박터 파일로리 제균요법 적응증 승인을 중국 국가약품감독관리국(NMPA)에 신청했다. 이는 후발주자로서 빠른 적응증 확대 전략의 일환으로, 임상 3상에서 제균율 90.7%를 입증했다.",
+      "source": "https://www.hkn24.com/news/articleView.html?idxno=351918",
+      "source_name": "헬스코리아뉴스",
+      "published_at": "2026-12-13T21:19:20+00:00",
+      "tag": "허가·규제",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "에볼로쿠맙 1년 지속률, 급여군 약 80%·비급여군 20% 미만",
+      "summary": "분당서울대병원 연구에서 이상지질혈증 치료제 에볼로쿠맙 1년 치료 지속률이 급여 적용 환자는 약 80%인 반면 비급여 환자는 20% 미만으로 나타났다. 급여 처방군이 LDL 콜레스테롤 목표 도달률도 단회 처방군 대비 높게 나타나 건강보험 급여 적용의 중요성을 시사한다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48416",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-13T21:10:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "급여재평가로 '반쪽 급여' 위기 실리마린… \"동네 의원선 사실상 끝장\"",
+      "summary": "실리마린 성분 의약품의 건강보험 급여 범위 축소가 추진되면서 주로 의원급 의료기관에서 처방 위축이 예상되고 있다. 만성 간염과 간경변 적응증은 급여 제외될 가능성이 커 환자들의 약제비 부담이 커지고 처방량 감소가 불가피할 전망이다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81624",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-13T21:06:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "JW중외 ‘분만 필수약’ 공급중단 위기는 넘겼다...낮은 약가에 생산 부담 여전 - Chosunbiz",
+      "summary": "(제목 기준·원문 미검증) JW중외제약이 분만 필수약 공급중단 위기를 넘겼으나, 낮은 약가로 인한 생산 부담 문제는 여전한 것으로 확인됐다. 이는 필수의약품 안정적 공급을 위한 정책적 개선 필요성을 시사한다.",
+      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQXBBd3ZpMWJTSDZNaVBqMGhld1BXMDhkb0VzWlR1cV9WNjYtTGtaT0ZQUFZTSFh3RkpIN3ZLbDNiV0tTdVlNZVRhOXpGMjNMeWplYjhNamxfVlhvaGhod2ttUXRNdlRBQTJXMnZpWFZWVlpRbXl6VkVVTXlzNjNSLWlIUVlYV3A2dVY2a0d3cWVyUWVzcTNPdFBWTdIBmwFBVV95cUxOQXBBd3ZpMWJTSDZNaVBqMGhld1BXMDhkb0VzWlR1cV9WNjYtTGtaT0ZQUFZTSFh3RkpIN3ZLbDNiV0tTdVlNZVRhOXpGMjNMeWplYjhNamxfVlhvaGhod2ttUXRNdlRBQTJXMnZpWFZWVlpRbXl6VkVVTXlzNjNSLWlIUVlYV3A2dVY2a0d3cWVyUWVzcTNPdFBWTQ?oc=5",
+      "source_name": "조선비즈",
+      "published_at": "2026-12-13T21:03:07+00:00",
+      "tag": "약가·급여",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "'듀피젠트' 특허만료 앞둔 사노피 \"면역학·희귀질환·백신 집중 투자\"",
+      "summary": "사노피가 ‘듀피젠트’ 특허 만료를 앞두고 면역학, 희귀질환, 백신 분야에 인재와 자본을 집중 투자한다. 이를 위해 미국 희귀질환 바이오기업 인스메드를 410억달러에 인수하며 포트폴리오를 강화하고, 리제네론과 80억달러 규모 계약을 체결해 면역학 프로그램을 확장한다. R&D 파이프라인을 축소하며 핵심 분야에 자원을 집중하는 중장기 성장 전략이다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81642",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-13T21:03:00+00:00",
+      "tag": "특허·소송",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "국회 예산 삭감 불구 '임상-예방의학' 융합수련 이상무 \"3월 시범사업 착수\"",
+      "summary": "보건복지부가 임상-예방의학 융합수련 시범사업을 내년 3월 시작할 계획이다. 국회 예산 심의 과정에서 관련 예산 일부가 삭감됐으나 사업 추진에는 문제가 없으며, 8명 내외 임상 전문의를 선발해 수련기간 2년 단축 지원과 인건비 지원을 시행한다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48424",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-13T21:02:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "[채용 원픽] 휴온스, 비임상평가·제제·대외정책·QA(~12/27)",
+      "summary": "사노피가 블록버스터 ‘듀피젠트’ 특허 만료를 앞두고 면역학·희귀질환·백신 분야에 연구개발과 인수합병을 집중 투자하는 중장기 성장 전략을 발표했다. 인스메드 인수와 리제네론과 파트너십 확대를 통해 R&D 역량을 강화하며 듀피젠트 매출 공백 대응에 나선다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81638",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-13T21:00:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "함께 개발한 신약, 다른 대우…국내 제약바이오 ‘공동 개발 제도’ 개선 목소리",
+      "summary": "국내 제약바이오 산업에서 공동개발 신약의 신약 지위 인정에 대한 개선 필요성이 제기됐다. 현재 초기 R&D 기여도와 위험 분담에도 불구하고 공동개발 참여 기업별 신약 지위 인정이 상이해 협력 저해와 약가 산정 문제로 이어질 수 있다. 업계는 투명한 R&D 기여도 평가와 합리적 신약 지위 인정 기준 마련을 촉구한다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31333",
+      "source_name": "더바이오",
+      "published_at": "2026-12-13T21:00:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "“기술수출, 끝이 아닌 시작”…파트너 변수에 ‘K바이오’ 개발 주도권 시험대",
+      "summary": "국내 바이오기업들이 글로벌 대형 제약사들의 대규모 M&A와 R&D 투자 재편 흐름 속에서 기술수출 이후 개발 주도권 확보의 중요성이 부각되고 있다. 빅파마의 우선순위 변화와 파이프라인 전략이 국내 기업의 신약 개발 전략에 영향을 미치는 가운데, 계약 이후 후보물질 가치 극대화 및 유연한 대응 역량 강화를 모색 중이다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31301",
+      "source_name": "더바이오",
+      "published_at": "2026-12-13T21:20:00+00:00",
+      "tag": "기술수출·계약",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "11월 제약바이오 M&A ‘빅딜’ 주목…사노피·릴리, 미래 성장동력 확보 경쟁",
+      "summary": "중국 제약사 치아타이텐칭과 한소제약이 EGFR·MET 이중항체 피하주사(SC) 제형의 후기 임상3상을 각각 시작했다. 이는 다국적 제약사 J&J의 리브리반트 SC 제형 상용화 이후 투약 편의성 경쟁이 심화되고 있음을 보여준다. 치아타이텐칭은 TQB2922를, 한소제약은 HS-20117의 SC 제형 임상을 진행해 비소세포폐암 치료제로서 안전성과 유효성을 평가한다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31330",
+      "source_name": "더바이오",
+      "published_at": "2026-12-13T21:30:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "유독 긴 삼천당제약 '美 비밀계약'…15조 계약에도 파트너 2042년까지 '쉿'",
+      "summary": "삼천당제약이 체결한 미국 경구용 비만·당뇨 치료제 제네릭 라이선스 계약은 15조원 규모로 알려졌으나 계약 상대방과 세부 조건은 2042년까지 비공개로 유지된다. 유럽 등 다른 해외 계약 대비 비공개 기간이 월등히 길어 특이한 상황이며, 이는 계약서 조항에 따른 비밀유지 의무 때문이다.",
+      "source": "https://www.ebn.co.kr/news/articleView.html?idxno=1734403",
+      "source_name": "EBN",
+      "published_at": "2026-12-13T21:30:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "법제처 심의 일정 여전히 불투명…\"내년도 준혁신형 제약 선정 문제없다\"",
+      "summary": "복지부가 추진하는 준혁신형 제약기업 지원 관련 법안의 법제처 심의 일정이 지연되고 있으나, 내년 준혁신형 제약기업 선정에는 문제가 없을 전망이다. 복지부는 법제처와 협의를 지속하며 12월 내 개정안 절차 마무리를 목표로 하고 있다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48425",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-13T21:16:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "비만약 7종 비교했더니…두 복합제서 불안·우울·수면 이상 보고 두드러져",
+      "summary": "우석대학교 연구진이 FDA 이상사례 보고를 분석한 결과, 비만치료제 7종 중 펜터민·토피라메이트와 날트렉손·부프로피온 복합제에서 불안, 우울, 수면 이상 사례가 상대적으로 많이 보고됐다. 전체 7종 통합 분석에서는 신경정신계 이상 보고 증가 신호가 관찰되지 않았으며, 개별 복합제 분석에서만 특정 이상 사례가 통계적으로 유의한 수준으로 나타났다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48418",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-13T21:14:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "中 제약사, ‘EGFR·MET’ 이중항체 폐암약 SC 개발 속도…‘리브리반트’ 추격",
+      "summary": "중국 치아타이텐칭과 한소제약이 EGFR·MET 이중항체 피하주사(SC) 제형의 후기 임상3상을 중국에서 각기 개시했다. 이들 임상은 비소세포폐암 1·2차 치료제로서 유효성과 안전성을 평가하며, 글로벌 선도 제품인 존슨앤드존슨의 ‘리브리반트’ SC 제형에 대한 경쟁력을 강화하기 위한 전략이다. 치아타이텐칭은 항암화학요법과 병용, 한소제약은 3세대 EGFR-TKI와 병용 치료로 각각 시험한다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31328",
+      "source_name": "더바이오",
+      "published_at": "2026-12-13T21:10:00+00:00",
+      "tag": "기업·경영",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "파로스아이바이오 \"라스모티닙 기술이전 세부 조율… 이르면 연말 계약\"",
+      "summary": "파로스아이바이오가 급성골수성백혈병(AML) 치료제 라스모티닙의 글로벌 기술이전을 위해 주요 계약 조건을 조율하고 있다. 내년 초 계약 체결을 목표로 하고 있으며 자체 글로벌 임상 2상도 준비 중이다. 라스모티닙은 기존 FLT3 억제제 내성 변이 극복 효과를 보였다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81641",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-13T21:05:00+00:00",
+      "tag": "기술수출·계약",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "만성림프구백혈병, 지속치료 넘어 '고정기간 치료' 주목 - 메디칼업저버",
+      "summary": "(제목 기준·원문 미검증) 만성림프구백혈병(CLL) 치료에서 기존의 지속치료 방식 대비 부작용과 비용 절감 효과가 기대되는 고정기간 치료 전략이 주목받고 있다. 환자 삶의 질 향상과 의료 자원 효율화를 위한 치료 패러다임 변화 조짐이다.",
+      "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lMm9TUlYybDZ6RHpvMzFZSkVIV3JFZnM5bUVqOTN5NU5QWUVvS0RvTGt1T2tKeUxJUXJNbHYyWVZBVGx5bU8zS2VIQ3o3eUFoN2RsN01EcERDOW95UUFuaXN3ekFOeXl2M3dN?oc=5",
+      "source_name": "메디컬옵저버",
+      "published_at": "2026-12-13T21:04:20+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "빅파마, 환각제 기반 우울증 치료제 주목 - 메디칼업저버",
+      "summary": "(제목 기준·원문 미검증) 대형 제약사들이 환각제 계열의 신물질을 활용한 우울증 치료제 개발에 주목하고 있다. 기존 치료 옵션과 차별화된 기전의 신약 개발로 난치성 우울증 치료 가능성 확대를 모색 중이다.",
+      "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNZnBGWWdkekNKVXJma1BHUUoxV1Bkb0I0QzNWVTIwQm1VbURzczEzZVlBbzB5MlRSTENDcFFTTDJBOFVvTUJDdXNEbnRXUzB3QnFDRk5zeG84QUdJSGl4SjRhVzZRVzNfTmNr?oc=5",
+      "source_name": "메디컬옵저버",
+      "published_at": "2026-12-13T21:03:53+00:00",
+      "tag": "신약·임상",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "\"남성형 탈모 치료, 발모 효과만큼 가임력·전립선 건강 고려해야\" - 메디칼업저버",
+      "summary": "(제목 기준·원문 미검증) 남성형 탈모 치료제 사용 시 발모 효과뿐만 아니라 환자의 가임력과 전립선 건강에 대한 종합적인 고려가 필요하다는 전문가 의견이 제기됐다. 부작용 관리와 환자 맞춤 치료 방향 설정이 중요하다.",
+      "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tOFd2TDBudmtwQWJmV2JZSDYxSVAzalA5LWlKM0QzM3oyVVBrdVVldS1PcDhDV0ozWkFnNVU5ZnFtMmI1ZklsTGJSMWQxbWExb0RNM3J6OWhjMXNsVmpoR18tZGNqeVUxT2Jn?oc=5",
+      "source_name": "메디컬옵저버",
+      "published_at": "2026-12-13T21:00:01+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    }
+  ],
+  "global": [],
+  "patent": [],
+  "telegram": false,
+  "publish_allowed": false,
+  "selected_count": {
+    "domestic": 23,
+    "global": 0
+  },
+  "note": "원문 확인이 완료되지 않은 기사는 별도 표시. 이 파일은 공개 데스크 보존용이며 텔레그램 자동발송을 의미하지 않는다."
+}
