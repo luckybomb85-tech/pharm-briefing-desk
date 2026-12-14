@@ -1,12 +1,12 @@
 {
-  "total_input": 166,
-  "ranked_count": 13,
+  "total_input": 243,
+  "ranked_count": 30,
   "shortlist": [
     {
-      "title": "ASH: J&J’s trispecific combo notches 100% response rate in multiple myeloma phase 2 - Fierce Biotech",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM2hlTGt6djFhRHR2SGlPUVVvNURKWHhnekE4b1VuM2VmTURBMnJMdkNmeTB3N3ZoWm91R0g2SlNWM2NxM3Y1NXR5VG0tNldjSlhZZ2NYV1hvdjJFVzBaSmhmZGxhVHluSjc3Q1hiRGpZX2ZLbm5Vb1RiQjl1ZGRWUHBuTU5CVHNCd3dsR3RxRFdDOFJ2dEpXZXZnc3NEaFFVV0hBQ2VralFJLXNmd1N0YXQ3Ny12aW1wOG9kQUstT1RJQ2M?oc=5",
-      "published_at": "Sat, 12 Dec 2026 13:30:00 GMT",
-      "source": "Fierce Biotech",
+      "title": "Bavarian Nordic Reports Positive Topline Results from Pivotal Study Supporting a Next-Generation Manufacturing Process for Mpox/Smallpox Vaccine - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPX2k3UGR1c1RXM1BOYkdZaUFrVGVmZ1BNd0hSaG5BN0ZYa3AtMmY5M1VTbWR2YnVsLV9xdDF5em9CVDJMSlpFZG9EWmNrbGdLWjh4bjdsOXdoN3BpVXlob3RDaHJsVktQOFdaazVac1gwajVZdjJlakxqQlUxRTV4MEpHaFZMcEpaNlZpTWJhWFd4V2JJUTBxd0RpVi1kMC1HOGlRVFA4cnB1bmtqZTBJd00xcVRDZUhQNTFDMXZvVkZqSWIzX1h5cjAyTjNfV2ZoTjVfVXpVRVI1TGhiUEFqYUc3SFFwWUZMUHVyb0swUHN4SzctU0U4a1Z5UzZud2JOZkF6OFZZS084dEZaUUhZa0lR?oc=5",
+      "published_at": "Mon, 14 Dec 2026 00:57:55 GMT",
+      "source": "BioSpace",
       "group": "GLOBAL",
       "verified_original": false,
       "timestamp_origin": "feed_or_index",
@@ -18,9 +18,24 @@
       "original_url_verified": false
     },
     {
-      "title": "BeOne BRUKINSA Phase 3 MANGROVE Data at ASH Show Unprecedented Progression-Free Survival in Treatment-Naïve Mantle Cell Lymphoma - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VZ2tBdXI0cEF2eWNSRXZPVVR6NE1pN2hzejUzbm5meGlHSGNfNDNJTElCSVN6WWVnVW44d2UtaWJlVkFnMHoxa3Vac0xGeHktalhV?oc=5",
-      "published_at": "Sun, 13 Dec 2026 00:04:59 GMT",
+      "title": "BeOne BRUKINSA Phase 3 MANGROVE Data at ASH Show Unprecedented Progression-Free Survival in Treatment-Naïve Mantle Cell Lymphoma - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObHpJcFhyZmt3bUZwTkkyNGNUWXNYRTNudG5oeW1lRFRhNXRZdmtFNHA0T1RLZk5tM3JnNF9iOUZVSmNERDVOdG5mNkNKRG9NWXNsVzNjZHpnNG9XOE5iM2N0OGR6UU9jNUtxalUzaEFEcDZsa0dFcFgwaFczczBsTFNtM3pkYmFqXzNMbVh4Njg5MFZBTTlYZ29jMGVyQUg0WjNMX0J6Zm1ESWkxdEZhS3hoeHA0YlhnUmRVMDd5SnRUWGNyazJPR0lRd25EVHBmeDB3X1NuU1lvYjhfMmVUMzk2dGd6ZG4wT25JSVZSLWd3Qzh0RDV6OVh5a1U?oc=5",
+      "published_at": "Mon, 14 Dec 2026 02:12:28 GMT",
+      "source": "BioSpace",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 4,
+      "signals": [
+        "CLINICAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "CStone Announces Completion of End-of-Phase II Meeting with FDA, Reaching Alignment on Key Phase III Clinical Trial Elements for CS2009 in First-Line NSCLC - FirstWord Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZd1JLQnAxTUJRTkhKZVl1YVRHSDBFbXpRWGFiZmRMZmJ3RTZERW1uUjRjd3ExVHdWclAxSGNGYXc1SFZUU1MxVlFVYVJvT3Jyekpn?oc=5",
+      "published_at": "Mon, 14 Dec 2026 05:50:33 GMT",
       "source": "FirstWord Pharma",
       "group": "GLOBAL",
       "verified_original": false,
@@ -33,129 +48,264 @@
       "original_url_verified": false
     },
     {
-      "title": "BioVie targets two Phase 3 clinical trial launches in 2027 – ICYMI - Proactive financial news",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOVY1RVlTa3Q2WmVIdEdndmV6NFBwTVBObnQ2NUdYX3JZcHdhY1JTa2pCdFdFMWxzQ205V1BzZmRucFAyM1NWTGZMOXNLTVJaUzZCdmpGMEg3aHZtbmhUTXRlVUF0MHU0TThOQ2laWUlNN1gtZjJpZkNOOFhZam1EX2tTY0pKOThVaWh1ekdMeHNueUtCUkp1YXQtb3dzdGd2R2Y3dGRTYWJiVUVTTjRET0VYc3IwOGJSQ3NJU3lLSjhjSFUxeWJhaGhTTHRkUHRB?oc=5",
-      "published_at": "Sat, 12 Dec 2026 14:28:00 GMT",
+      "title": "Cogent Biosciences Announces Updated Clinical Results for Bezuclastinib from SUMMIT and APEX Clinical Trials at 2026 ASH Annual Meeting - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPU2tvQWRuRGoyMWduVnI3N0c2SElETVN6RFNjLUxYRFV1TFBZa2xhSXJEOHNmMHR4Z1A1MlpYQW5TQm5FT25HZDdkZXF1aVBrSVZKNGg3Y0gxOHl4d2Flakp1RkY2WFp2RVVIcnkyeG83YlMzRnRPWXZaTHk3VXVYcWdPZC1OSmF1LTRFQV9JUjh5TDhQRVYtb2NzTVp6c1NMVko5Y1o2VmtCNDQxcTJZdVFsaHVZOVpwQmJXY2VUTkwzTTlQVk9tVFpyR2lDM0VDZjE2aUVTWkNFcXNqeDY5dVd1OGU1Zm95YmIzWUJBa09iWC1jd2xTWnBvUC1iSDNvNkExTTRn?oc=5",
+      "published_at": "Mon, 14 Dec 2026 01:54:21 GMT",
+      "source": "BioSpace",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 4,
+      "signals": [
+        "CLINICAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Disc Medicine Presents Updated Positive Phase 2 RALLY-MF Data of Selcodebart in Anemia of Myelofibrosis at 68th American Society of Hematology (ASH) Annual Meeting, Demonstrating Robust Hematologic Responses Across Patient Subgroups - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNbGh1N2F0Y0NaRlEtZUduc3N5VnFmak1YbkNMaUQtTWZZRklnRERxLWNrb2FOLWJtVENwcUNLRllzSDJ3dmtERjB4MTFRaVY0VEJMMTUwS1M5ZHBkMEVXMm40YmZyMFVORVhjSkU5alEybHNCZDl2Q09sUW1oc2k5V0lqYi03YWZqalpQN29LSWF4cVpMamxlZkhRLUlVLW54Ymt6MVlyTmRpVlN0LVZfWGZTSlBodmYzTnR2N0V6R3dsWXUyb1gtQThNMTdLMlMwWEItN3lwZEVSbzBvV1laWUVHeGJPdzVZR2U1WUU1TzlLLV9TSXI1U2EzWnlZdmZEWWFRV21xY1A1c0dqRmpya0FKQjVOUXJweFZJZVN3ZUtoMXg5NjJnenhobXJoblBFNDlIdVhaT0JJUXlpQ3hjbUVrUFoxcU5jelhQbzJKWG1qc2N1RTNKNHRrNDVOX0lWakcwUlBPQVhBZmtkNjc5bzhhR2UxQjU3M3VEYm9NVnZYeTQ?oc=5",
+      "published_at": "Mon, 14 Dec 2026 02:56:14 GMT",
+      "source": "BioSpace",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 4,
+      "signals": [
+        "CLINICAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Epcoritamab Plus Lenalidomide Significantly Reduced the Risk of Disease Progression or Death Compared to Standard Chemotherapy for Relapsed/Refractory Diffuse Large B-Cell Lymphoma in Phase 3 Trial - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOUl9aNlNBaFBENGtad1ZmenZmUFJTNC1UZDBscllFbk5sRjhuaW42UDE0MklJWGV5QTBMTmJzMTBuelVwY2VzaDk1XzYzdEwySmttY0c3NUVlRWtzM2VGX1o0UXlRTFduaUNOZy1TNTYtTU9lc2R5cW4tTjl0eTdWczhNbFNqN0FWbFJBdF93V1ZZbXZQUkFHdFBqRVZLazI4TEVrUkNyOG9PSHdTNkM4TWk2WHRzUmI3TVE3Tmd3SW43b2VuMjlkYUlqdC1Kelo4WS1NcFJPWVBmQWN4ZXJsY3JyUzlfUEJ1UnpWWmNIYzhpTlpURDZ2dEY3Z3VBSzFOalhnZkNRakprNV9VNGZ1dENMR3FiamtRVEQwS2tITEhTOHdIZGkxMElYR29KSFVKMUx5c2taZDZGUHNYNlBfemo2amM4SmFFd3pfQzdnREk1UFdUUHlOZg?oc=5",
+      "published_at": "Mon, 14 Dec 2026 01:56:18 GMT",
+      "source": "BioSpace",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 4,
+      "signals": [
+        "CLINICAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "FDA approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill, for adults with type 2 diabetes - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQmVpQnd5QTZnSTl6eWtHNmNIa1JYSC15NkxQcy1qc25TOUtSMVNBc3Y2TlpFcjdzRnh1YnhoYktfNU5tWkFiZWRUSUo0WWp5b3BJelVSeUF6eTZCRWFQNFFFdGJnOVlrZDlmQjU1WTRPWFVaWlVRbVdtM0liYWd1OFNaNW55YXhVeWhSSm9RX1FDSUY1bnBtbTV3TkI2bjlXZWkySi1IcmNZSWJ6SnRFYUlTQWo0dHZFZGN5cm14dTVER2FveUpoZTBGLXctUFJnZWZj?oc=5",
+      "published_at": "Mon, 14 Dec 2026 01:26:22 GMT",
+      "source": "BioSpace",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 4,
+      "signals": [
+        "REGULATORY"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Novartis pelabresib shows sustained clinical benefit at nearly 3 years in Phase III MANIFEST-2 study of first-line myelofibrosis - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNckRDZU01V0pmUXBkby1BRGlxb296S01KYlNkZWVrcHdQQWZHVlVQNU9YRkJ1V0hwbWpYOVBHWFg1Q3lENVlyd0RWY2tYMVdUc053NWFQSDB1OVpFMGk3UVdjeTRnZXdQclMwcnhhUXlCZERVYm5CTjdMT1IzQm1oRTN1UkwyN2k1SkoxbHRualpPTFFDY0kwZ0RwX2VsQ0FYVjhDU1NhUDVESDloZDlFUkhHaXBuZDE4QWtEaks0ZXR6S0FDM3R2SXBNYlFpVlJmbHNrOFhPUWw3ZXpJeDdWekN1aWlxMTFaWEpxNVk2eXdmd2xrVlF3bXUwV0w?oc=5",
+      "published_at": "Mon, 14 Dec 2026 04:48:31 GMT",
+      "source": "BioSpace",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 4,
+      "signals": [
+        "CLINICAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Nuvation Bio Announces Positive CHMP Opinion for Taletrectinib for Patients with Advanced ROS1-Positive Non-Small Cell Lung Cancer - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQ1VPMFVzS0RGcnJ2dmNPVGxUdko4UnR6UmEyU3QyYzNTVFlZeU9iNklXakctZldXNHVWa0R6emsxc0N2YzJON09sZzFwT3R5VFJYUnFXUHRremhiS0JTM2RJbnJVQmpoVVZrR2I2YTRHSHhYcWZCOG11REY2bmVXbWlXSUFFMUFpcnhhbURTeEVhSExLRVJ5NW1DRHhtenlKRGVYSHgtTWRQRXcwV3RuWHB1ekJuSmtzR3NXNUNjdW9CTGVuRXU1VHlZaGRzdUF6bmkxY0VwbllnQjMtTVNEQjZKVnJxbkNVU1dnWlVlNUk1WUo4RnVYSEdZWG5seGM?oc=5",
+      "published_at": "Mon, 14 Dec 2026 00:57:00 GMT",
+      "source": "BioSpace",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 4,
+      "signals": [
+        "REGULATORY"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Octapharma announces Phase III results for Panzyga® as a primary infection prophylaxis in patients with chronic lymphocytic leukemia and secondary immunodeficiency at ASH 2026 - FirstWord Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pa3VtSVV4OTU3WFozRWZiWVRlMDdjc2hpZE5xRWdveDJtdXBNQng3Sk5jdjF3Sy12MXllQkEtMmJxZDBRaVR4aFFJUDVabmhwMHVR?oc=5",
+      "published_at": "Sun, 13 Dec 2026 20:20:03 GMT",
+      "source": "FirstWord Pharma",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 4,
+      "signals": [
+        "CLINICAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Pierre Fabre Pharmaceuticals announces updated Phase 3 tabelecleucel data at American Society of Hematology meeting in Epstein-Barr virus-positive post-transplant lymphoproliferative disease (EBV+ PTLD) - FirstWord Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9semhSNWVNLThlRmV0dzdDWno2QXp4TkdDSkF2S0tsVU9INTc3b3JRSnp5RDZHTlFYdlBCUHlma20xRW5qLTZNclA4alQzMDI5QVlB?oc=5",
+      "published_at": "Sun, 13 Dec 2026 14:24:59 GMT",
+      "source": "FirstWord Pharma",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 4,
+      "signals": [
+        "CLINICAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "StockWatch: Inventiva Shares Crater as Readability Setback Pushes Back Timing of Topline Data - Genetic Engineering and Biotechnology News",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNc3RmT21wYWdGV1BSM3RNVEhUcjNjdHdSZ25YSm85eGNfa1d0M1VUTFU0cHJZYUwtcDdhQWtRYnB1Y0UzVTJFTlIxS3gzQmJyeHZjTXlTalVJZmJwMU1tUTJRLUI5ZU5NV25FUVZUbXZLYXBlTkl6VEVpZ3pPLTBfQ1l2Q29GYV9NdlVfY1N0dnBVMG5rejVWUmNRVXpkWURVQ2xsaXlyZ1NSNHZxSGp6S09vdU1ZNWlwYWtPRFRDWDVkOUVUV1pfU3czSE1FdXRQeEdkWGJkVERrSm5TNGRYZThPQmY?oc=5",
+      "published_at": "Sun, 13 Dec 2026 21:22:19 GMT",
+      "source": "GEN",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 4,
+      "signals": [
+        "CLINICAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Vanda Pharmaceuticals Receives FDA Complete Response Letter for QUIMILZA™ Citing Third-Party Manufacturing Issues - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONXE1bVJVY1ZxdXRNZS1BaDRVbDgzTWp0ZThNaURUZmVLcDgwV1A2dVN4M2JuOE10N0IwU2VnZ3QtTlNfTmxIMF8tZnBxTXVPTDN0alhYMlU4WGNpZERJRWZJc1FkaDdPS2VxWEJ2eVcxVmQ5R1V5am81Wjh4RlVZbEpGRlVDdVhSUzJxVy03VGctaXhxb2oyWDlpZnZoOEplRHRsQjhrX3NzcWhoVmNzVGNnSG9EaVZQdmwxWlBjZ01SR1EtZk95VW1hWDBkTllEUEw1cWFoZVZ1dU9rMDNWeWdvdXRXU3M?oc=5",
+      "published_at": "Mon, 14 Dec 2026 01:58:01 GMT",
+      "source": "BioSpace",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 4,
+      "signals": [
+        "REGULATORY"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "ZENBEXUS™ (iberdomide) in Combination with Daratumumab and Dexamethasone (ZDd) More than Doubled Progression-Free Survival in Relapsed and Refractory Multiple Myeloma in Phase 3 EXCALIBER-RRMM Trial - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxORFhpU1Mta1N0NWcxRVAydVBtbDlGNHpHTWt2SXRua3VMVVA1MzF0TjBRLVE4X1lRb1BRN2VEYWtTaTJXcG1WekQ1MkJNZWYwUXp0NGMwcjRHWjFGaERjU2J2UHRzSjY2M25WVEpxYzhOaTR6M0pteFRLaE1RN0pqbS1RRHhON05OSDlfQkxfazJVMGhld0pZbVYybldhdmFrS0lUWkhOOFQyRnhYcVVEbDRXS1RpWEU2eGtZSUJoZW9YMjBPYmowTnhoUG5kc090T012ZExSR3Ita3FkdXpFYnZGdXZBelJsa3E0cUNKa2o3YTFaY1psd3RqRElkMUZkVlRJbnl6aVdPdjByUFZWMVVmaFZrRzVsTGh3cUtaQy1GNm9fVktISDgtQm9YVFAwMzRpZ0sybF9Ybm1QamFQRjdrM2NrSzcyTGdTVmpRVmdNOE0?oc=5",
+      "published_at": "Mon, 14 Dec 2026 02:56:14 GMT",
+      "source": "BioSpace",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 4,
+      "signals": [
+        "CLINICAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "ASH 2026 | Latest Data of InnoCare's Novel BCL2 Inhibitor Mesutoclax Demonstrates Outstanding Efficacy and Safety - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWkdFZjl1VExMcTZkSGRHZjVHNi1pdkI1QWFpTW1JRFRnMGFEeXYzTWE1TVpJdWxfZVhLeGRlcm1WZnE1TEJHMFlseVB5V09aTWNRZnR4SnE2TmJINWxPaUx3U3U3MDBfR09EWkVOYXJPNXFRSVJ4UjlVdjVNOXJMT09pUlVnMUVNTE5fWldubXJIM2E0MW9FbjBLYVVQOVA4NzJiNlBjczhTUmlKdmZEUEVUMDlCdTNFNEktVlo3NnA1MTRRX3B4OHh1Y1lkLUhqbXZXUDV4ODd1czV3OXhaS0lZQ2g?oc=5",
+      "published_at": "Mon, 14 Dec 2026 04:48:31 GMT",
+      "source": "BioSpace",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "SAFETY"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "ASH: Ahead Of FDA Ruling, Gilead Touts Anito-Cel’s Safety, Manufacturing Advantages - insights.citeline.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRXNoTGJ6LUY5UTJZZzJyam1VNHhMNV9uN3djMWZ1WjY3TUJ3SUZCbDFLc3A2R2pETW4xY0dhV2dabVRIZ01vOTBPdUVzMHJvb0h4SjRoelNnWlVpTTY4RFo2UzJuSWpuYVk5VFB2VEJZX000TGplVy15N095bk1NWm50MXZpR3MzVWppUGExaHJLT3pZZFZqdWlsM0IwNTZNZjBLeVU1bXpfc01UN3A3bUwzVkpUd3ZuaHpMZlNackxnWkRMbno1QmxuRm1wcmtmQi1JMzdrT21zdVNhbjJYaTR1d2FFaGNWOUY5azZCXzJtYm1nOER5aWJ1SXJkOUVLQVl0czk1cHA?oc=5",
+      "published_at": "Sun, 13 Dec 2026 16:44:38 GMT",
+      "source": "Scrip/Pink Sheet",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "SAFETY"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Allogene Therapeutics Presents New Research Highlighting the Potential for Allogeneic CAR T to Reshape LBCL Treatment and Unlock a Multibillion-Dollar Market - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxORXdmZktwT1VyZk9WOHByd1MxVmJYZzhfQ2VpWjFPNlc0ZFFYaEE3eGxBSjB1V1ZsSGxaZXpHbnBpcDVrNnJZZUotTU5TQ2g5Q05YUURpblJ4UnpiQ09HUzkzNVBRWDB1MExPVG8tRXZlVFYwV253bmVydWZReUtTaUZxQk11dlJUbTI0MVc0ejVtbGlCNmVNSERwNlZUQzdJZEZWYTdTSFVpY05XdWZVMXRKcmtURTVPcG1RaEpWM0dkVDBpMXJQQ1puRC1pd2RlWkJXUFZRZHA1UEtqc0MzR3lHMTZuN0NZdnFBNllkVW5qODY3WE1lUlNoSWlEVDhsUVl5bkpnN256a0U0OWpPNkRXQVktaml6cHo3cHBDdkZmNFU?oc=5",
+      "published_at": "Mon, 14 Dec 2026 03:54:23 GMT",
+      "source": "BioSpace",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "DEAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "AstraZeneca Advances 10 Billion Dollar Rhythm Acquisition - Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mLVBmMU9TNUVuZExwdjJ4VTNsNHEyRkRvVGRXcGRrVS1lWXdGemtZTG9obHFScjB6d0lGSjlUUkdPM19XdnJLTG90X0NxWXh5TzNZamVENHl5aEhkbE5PajZOajd5WXJvQmc?oc=5",
+      "published_at": "Sun, 13 Dec 2026 22:03:00 GMT",
       "source": "Global gap recovery",
       "group": "GLOBAL",
       "verified_original": false,
       "timestamp_origin": "feed_or_index",
-      "score": 4,
+      "score": 3,
       "signals": [
-        "CLINICAL"
+        "DEAL"
       ],
       "editorial_status": "DISCOVERY_READY",
       "original_url_verified": false
     },
     {
-      "title": "Cogent Biosciences Announces Updated Clinical Results for Bezuclastinib from SUMMIT and APEX Clinical Trials at 2026 ASH Annual Meeting - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Fc3NtSHU1d0lnWDR3MkJoQWZPdzR1aEpDOUZlVmVOUDlBcTBJdVdJTllGNzRvTnZPY0JBbHE1X2F4MTNCVWdmZWh2c3V5MFdsa1A4?oc=5",
-      "published_at": "Sun, 13 Dec 2026 00:14:59 GMT",
-      "source": "FirstWord Pharma",
+      "title": "AstraZeneca Nears Rhythm Deal That Could Top $10.5 Billion - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSzJQQnhZSV85YTFiQlhiNS1WeW1kSzVBZ0dyUS13R0l6T0VQNnZJVElKQlR1ZEkxTG95cC1tWEUtVkx4elBtTm01RlpRYU1maEZaaExoX3NjQTA4ODJNSWNTV2VnTTE4emJWWG1RNDdpeTBUMTRGVnpXM0tQaVBQRlhiOFVudGgxNGVqMGpLX2FiTTYzSmdRMmY0RkZHY09FakE?oc=5",
+      "published_at": "Sun, 13 Dec 2026 20:29:00 GMT",
+      "source": "Global gap recovery",
       "group": "GLOBAL",
       "verified_original": false,
       "timestamp_origin": "feed_or_index",
-      "score": 4,
+      "score": 3,
       "signals": [
-        "CLINICAL"
+        "DEAL"
       ],
       "editorial_status": "DISCOVERY_READY",
       "original_url_verified": false
     },
     {
-      "title": "Disc Medicine Presents Updated Positive Phase 2 RALLY-MF Data of Selcodebart in Anemia of Myelofibrosis at 68th American Society of Hematology (ASH) Annual Meeting, Demonstrating Robust Hematologic Responses Across Patient Subgroups - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43bEY2Q3luVElwVEY0TWhxSy1hdGotdkExNV9pcVZnQ0IyemZiMlpFbmk0aUVfUmk2cHFtQ3BKY2RmY1JSWURPZ0tiMG12cG5PUjhz?oc=5",
-      "published_at": "Sun, 13 Dec 2026 00:29:59 GMT",
-      "source": "FirstWord Pharma",
+      "title": "Avere Therapeutics Completes Closing of Merger with NextCure, Inc., and Previously Announced Private Placements Totaling $820 Million - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcWpHVVBHamRJU0ZWTUs0OGhucm1Ea0k5c0VXQVBFSTZoTXEwc3JtMTIxTlJWMkNTcFBXNDF4MU1BcTFlRkJ2cGZ4cGRmb05ramtjajV0d2JTSEh1ZmpWNExPQXdfcG5LQXRJazJDbkVVNE9xUVhvWEZ0UzAwOGNOT1YzdTdHeG96bFJOUUdrczlWamxDa0taQ0dVQmtHcVo5ZEN3MFZhQlFEUlJTVXZOZGpRZThuRXF2ZHZLXzNUdTVxM3hPT3hjWHNBUkRwTGU1MXZMX0I5TGdwUTZJaUliTkRETFFxMWtZNVFfWGctSU9yYzJEZ1hfU1lLaVRBQQ?oc=5",
+      "published_at": "Mon, 14 Dec 2026 01:10:20 GMT",
+      "source": "BioSpace",
       "group": "GLOBAL",
       "verified_original": false,
       "timestamp_origin": "feed_or_index",
-      "score": 4,
+      "score": 3,
       "signals": [
-        "CLINICAL"
+        "DEAL"
       ],
       "editorial_status": "DISCOVERY_READY",
       "original_url_verified": false
     },
     {
-      "title": "Epcoritamab Plus Lenalidomide Significantly Reduced the Risk of Disease Progression or Death Compared to Standard Chemotherapy for Relapsed/Refractory Diffuse Large B-Cell Lymphoma in Phase 3 Trial - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxRU9EbEtZanpRTmNjWTkwU19kTWNpZ2RaMkgtNHdueHFCTl9FbEJleHQ0eXNGbHZFY0xvSUZQeUFCT09IQjRfc2hoaFF2SWVCczJ3?oc=5",
-      "published_at": "Sat, 12 Dec 2026 23:59:59 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "CLINICAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56ZGZjY3VhN0FpYU1zQzlPbGFDX3V0amtOdFVKZ1VzbjdMbXJDQnNxNjZ3OGZhbWw4bUJzSjRmZHQzRUtTc1Y1WEFYRVpQMnN6WkQ4?oc=5",
-      "published_at": "Sat, 12 Dec 2026 23:21:42 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "REGULATORY"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Short-Course Immunotherapy Eliminates Detectable Multiple Myeloma in 92% of Patients in Phase 2 Study - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10MnNkeklKRmxDdXFwSWIxUHM4SjA1LUxTRGNoTE0yV2doTUh1bkFHYUp0S2d4dWV5b3NpdkptcWJyU2dwOUxmVFFqYzhrdVd5SVVZ?oc=5",
-      "published_at": "Sun, 13 Dec 2026 01:24:59 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "CLINICAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Vanda Pharmaceuticals Receives FDA Complete Response Letter for QUIMILZA™ Citing Third-Party Manufacturing Issues - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZWWpWT090OGRwclpmX19lc28zZTVpNllBVDJmbHEtQlA2ZnJsa243VmkzbU9YRFpRbUZFVjRsaUpGYVlxU21qWHFCSU5pNVN4eE5N?oc=5",
-      "published_at": "Sat, 12 Dec 2026 23:21:40 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "REGULATORY"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "ZENBEXUS™ (iberdomide) in Combination with Daratumumab and Dexamethasone (ZDd) More than Doubled Progression-Free Survival in Relapsed and Refractory Multiple Myeloma in Phase 3 EXCALIBER-RRMM Trial - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qRXItTFZhVFBfanBCNU9RWllESE0zYUdld2g5OUlZTkNPMUx3d2JjY1hrS3dGN0NCYXVDZVowNkM2YVJRLXBQYUlqS3hwak41YUpn?oc=5",
-      "published_at": "Sun, 13 Dec 2026 00:14:59 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "CLINICAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaGpTaDZNRXFhZmhoSmJxWkxZMngtSHM3a3UtR19XQkZmNGZ6dENRV0ZLVF9WdnhkODRVaWhUZlBwLUpIdWVUMExWcHJzVV9jMk0zTXNoYVBMdlJjUHp6SGo4VU81NGpaZmpNQXlKVW5NWnhndHJqZFFfWXFnc0lvc1VtbHhDVGpQYjFEVk1EOXNMQ2ZqaHdtUGZuQ0FrdjJmZ3ZfTVk3dXpPMUVCSDRXbjh5YVFjLVBCbENRb212TGdScnVNLWVON2ptSG8?oc=5",
-      "published_at": "Sun, 13 Dec 2026 06:05:08 GMT",
+      "title": "BP sells North Sea business to Serica Energy in deal worth up to $3.6 billion - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZTF2MUI4cmFDR01hWDJNVHJUcU9VejA0ZVpIMmM5cDZfSjVCX1JobzV0ZDVwcXBoTzU2X2FVUjRLRGg4Mkw4OGJsWjV0YW56bERXQkVhT1I0ZGRTM3JZYnhLVnN6ekNydG1mckpKdDBpUzlFU2xOYmtXS045TlVSeE9uTDR3bUV2U2tDTDgtT0lBM2lwWWJ4S2l6RVd2Sk5LWkd6WURRVVB0MkdVeXJRcDU1TWMzUEp1M0x3ZFJzLVRjM3BoN09CclNlMm0?oc=5",
+      "published_at": "Mon, 14 Dec 2026 04:19:50 GMT",
       "source": "Reuters",
       "group": "GLOBAL",
       "verified_original": false,
@@ -168,9 +318,39 @@
       "original_url_verified": false
     },
     {
-      "title": "Egypt gains access to $2.3 billion after IMF completes final reviews - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZUJSOWhubEFSdEw2d21uZWFsQm5VYjZUTnpFbThBZy1ZaVRpVm1zZXJFS21wWldwY1JaVXJ5Qm1SdkFjZXNJbmVBdWwyWmJXSE5KSmJ5RHJpNnV2WjJaOEhZUTFSdFRWQWp2aVpSZjFYWVp5cHluTXU3SmRGSlVDU0FybzVraUdmSkJ3UWJONVNHa19ldXZrU1J6clBGQXpHYmZRaDJIbS1qTnlZcEdEMWVB?oc=5",
-      "published_at": "Sat, 12 Dec 2026 15:26:16 GMT",
+      "title": "Baker Hughes agrees to sell subsea unit to Expro in $3.5 billion deal - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUVh6aDZPSXFib1ZWYmNBZDZULXdFemhJUjdCQU5VUjdiQkU0M25qYjVENGZhaDN2bjh5NjJoSGFMY3o1S2J6VGhuaVhjMFRmMTJHTUxGOFdGaEUzRzlqWTB6Z0N5Vjkzd1dWb1BLU0ExUE9oNk05anRMYmxULTlZZWI0WVA1Y3ktTGJ6aHNsTEdsOV80QmYxbnZ1Xy1zZ1o4VF9LenU2V3djbHVCbFJN?oc=5",
+      "published_at": "Mon, 14 Dec 2026 01:17:51 GMT",
+      "source": "Reuters",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "DEAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Carlsberg seeks $2.65 billion valuation in India's fast-growing beer market - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQlViYzB4RmMyUHZOaDhKcnVWMmJ1M24tM2RoUEFSMjhRUnF2NXVHTm5Fa3ZMYWtJakkxT0R0bGhEWkpjRmg0UVpHQTNjakhuQlRtVGFWeG1JbGJQT29TQU5XaTBwLU41MUh4VGRQMVJ0UHoxOE1wdkhQSGJ3QXhCbHNfaC1ZckRXWDVMVkIxT3psNXZWTTFSaU1sRXBnRVoxRUFLM3cxU1hqWlkx?oc=5",
+      "published_at": "Mon, 14 Dec 2026 05:46:00 GMT",
+      "source": "Reuters",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "DEAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Dubai ruler says he approved record $110 billion budget for 2027-2029 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYlpHRk92MUpDVEdwQlk1aU8xeDY5RmlIOEpva1Fab0VEQnY3MVBybW13QUFtaGJtTHo3RGgwemZiX19kYkdxSlhEOGVGSHp2SHo0U0sxZHVtVEpYYmhHcmpLTk1sYmZHUDc5ZXJibGVJOVpPOGVwUmRjMVdwZUlkdUljNTk5eVplcEFNSG1hMkc4NjhaWHIycTV5NEFNZGlINzFPMHM4TU8wbzR5WE9pNXhDTkVGTHMwWHc?oc=5",
+      "published_at": "Sun, 13 Dec 2026 09:01:28 GMT",
       "source": "Reuters",
       "group": "GLOBAL",
       "verified_original": false,
@@ -185,7 +365,7 @@
     {
       "title": "Haitians fleeing gang violence ferried to safety as fighting displaces thousands - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUdrby0wWi1CRW9vUUdwaDZKeGZNM21yVmx1MExNREtyanZnWnk0eTJBYXBGeGlGRUVXV3I3THlicjZvbUxrZlN0V2Znb2FzeWdQXzVEYlpab2g2SG9CSmgwX3NNblZkWHItelhfajl3T0FHX1FnenVnd1lTcVFSTzVvaUtlZ1pLaGZOYjNHVTZLUDBuNTVacjVuUENOekVZaEwtWjRjVFRNV3p2TzE4UkppNUp2bUh3WVBJUUNrclQwWjg?oc=5",
-      "published_at": "Sun, 13 Dec 2026 00:08:32 GMT",
+      "published_at": "Sun, 13 Dec 2026 17:05:58 GMT",
       "source": "Reuters",
       "group": "GLOBAL",
       "verified_original": false,
@@ -193,6 +373,81 @@
       "score": 3,
       "signals": [
         "SAFETY"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Merit Medical’s $750M Acquisition Leads as J&J Launches MONARCH Robotics and Medicare Proposes Broader CGM Coverage - MedReps",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSkR6ZE9uLURDRUNfc3R1Z21vbnl5N0VaYXduRExCcUsxMXBZUUstWmtWMm5kUndwNGxDdHNmbk1PVHMxSHFUblZOMzlJTU9hQzdVUXc1OGFHcC15ZXJLYk9aUm9wU1hNeW9zazZCYUszQjctZzlrUThkb1VXM192VA?oc=5",
+      "published_at": "Sun, 13 Dec 2026 16:29:46 GMT",
+      "source": "Global gap recovery",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "DEAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEQ4djFZaG1wbTE1YkxFT0NiWVVnMVpaZ0YtOXp5UkozZXB2NkJCTXA5bjZ5b1BZbzhlSTFZZ2x6VVVYRE93X3Q1Wl9Sdl9DZ1FrZkFoQVYwN3JCb2NQTVZVMVR2UzlNajNUX3RWVzBBa2ltQzFiOEtXU1lOSG5OZEhMc0Q0Sms1N0JWa0thMDE4V1hTNXpqVlBDYWxzRnE1NkVUT182alpmMUdjZXRkbHl4enh5R1BrWDdXWjJyQjh2bjJMRzlN?oc=5",
+      "published_at": "Mon, 14 Dec 2026 06:47:39 GMT",
+      "source": "Reuters",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "DEAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Solu Therapeutics Presents Initial Phase 1 Safety and Clinical Activity Data on STX-0712 Monotherapy in Refractory/Resistant Chronic Myelomonocytic Leukemia at the 2026 ASH Annual Meeting - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPb1NYSGdlZnRPU2xQd09HX1l2UzVTZDBURVpzZkx4TlNUSnRhQ3NCYXZDNTg0QmlqMmpvOWFVeC1Wb0pXb29yR2dtU2ZhV0Y0MnUwb3RMcjBNb25iWnRvVDA2NWdpbmQ1cGphRmkwak5Zdm5rYWFISVRtLXJVMWtucFVSWXBfZUlXaG1mQTdiaF9CRGxGY2VtV1ZVZExqQ2dkQ0tab1J6d2NaR2x2YkNmamNDWThnSHE0b3dSOTkxT25MMHJuOTVCUG8yN2hleG9YbUR6N2xpSEw1WFVBeWtMM1ZKdTFLT2hkb3BsSTlnc19GSnpEeWF0T1daa2xuanRNdWRKckNady1aS0FUSmZVZXpSSHVyMF9zWXdOOVhFTE00YUtiQmRPUTVDbFRWNmU4UWQtXy1WUW5LaDk5dGNucEVsX2FwdlE2ME1j?oc=5",
+      "published_at": "Mon, 14 Dec 2026 04:48:31 GMT",
+      "source": "BioSpace",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "SAFETY"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Volkswagen loses Indian court fight over record $1.2 billion tax bill - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMl9HNlJ1ZFF5MWk2SnNXSWFNbS1RNGRacmY3TmMyV0dmTkR1WHBBWjlYZ3dzbUF4bHFlVG5XclBVUWp6a3JDN1NmOXd3YTVLLTFURElLV3dFNkhNQ2E5SWhoVTdvNUhkc3ZXLWhwRUNjeDRwTDRuT09xc3FaU3pBS3RWNVFTaUtybFlrZnBCUWo3cWlZaXBRY0ZlR0MyekNEQUkyRVhSdGFzLXNGUHN0eFpjN3Z1UmI2?oc=5",
+      "published_at": "Mon, 14 Dec 2026 07:17:01 GMT",
+      "source": "Reuters",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "DEAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "uBriGene Announces Strategic Partnership with Miltenyi Biotec to Advance RNA-LNP-Based iPSC Reprogramming Technology - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNFY0eUZheGZjZXBkeG1jNDg4ZWgtMWlpRFViUHVVQlZvYlpSSWxrd0Q3Y1pkc0F2MHRuXzBwZUp2TEttX1MwN0UtdkJjSC1RSmZIUHRmWnpObHZSR2ZZVm02aFJpMVYwa1JYdWJ4UU9FMzh0MUVCYk01NXBFX1l4bE03VTVDUmNHX25fUTFDQ0xuQkdra1FmUUNZN2tUdHFQaFRDcGEyNDJXLXRzNjI4VER2ZWVNYkJJZjNfUE5VSndjR3c4cjVxLW1UelRvMjU2NzZwTE9XRUNISFR1cVBzRktkSlhsYnZsSmJoLQ?oc=5",
+      "published_at": "Mon, 14 Dec 2026 00:57:55 GMT",
+      "source": "BioSpace",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "DEAL"
       ],
       "editorial_status": "DISCOVERY_READY",
       "original_url_verified": false
