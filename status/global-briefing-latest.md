@@ -1,67 +1,67 @@
-# 글로벌 제약바이오 브리핑 | 2026-12-14
+# 글로벌 제약바이오 브리핑 | 2026-12-15
 
 > 자동 발견·선별된 취재 후보입니다. 원문 및 핵심 사실은 기사 작성 전 확인해야 합니다.
 
-### 1. Bavarian Nordic Reports Positive Topline Results from Pivotal Study Supporting a Next-Generation Manufacturing Process for Mpox/Smallpox Vaccine - BioSpace
-- 매체: BioSpace | 중요도 점수: 4
+### 1. AbbVie's Rinvoq scores in phase 3, cranking up pressure in growing HS market - Fierce Pharma
+- 매체: Fierce Pharma | 중요도 점수: 4
 - 분류: CLINICAL
-- 발견 링크: https://news.google.com/rss/articles/CBMikgJBVV95cUxPX2k3UGR1c1RXM1BOYkdZaUFrVGVmZ1BNd0hSaG5BN0ZYa3AtMmY5M1VTbWR2YnVsLV9xdDF5em9CVDJMSlpFZG9EWmNrbGdLWjh4bjdsOXdoN3BpVXlob3RDaHJsVktQOFdaazVac1gwajVZdjJlakxqQlUxRTV4MEpHaFZMcEpaNlZpTWJhWFd4V2JJUTBxd0RpVi1kMC1HOGlRVFA4cnB1bmtqZTBJd00xcVRDZUhQNTFDMXZvVkZqSWIzX1h5cjAyTjNfV2ZoTjVfVXpVRVI1TGhiUEFqYUc3SFFwWUZMUHVyb0swUHN4SzctU0U4a1Z5UzZud2JOZkF6OFZZS084dEZaUUhZa0lR?oc=5
+- 발견 링크: https://news.google.com/rss/articles/CBMingFBVV95cUxPazJWOVRVajBvbUxxZncwOVFxS3NFeW9YSXM0eVhyX19MTTJHRFVvZ2lEQW0tbUhINmVEUEJhYzRrYlJZZmU2dnRSeXZtRUxNYmk5cnhFSHZYSE1xT3BlOEFjVmRIUnBHVWFkNzZfUEV2LWRTNHpqQWZLSFZIZUZXaC15bUJGd0g4WXlzSmNKZ0xuMm9FczZ0M0pXSkd6QQ?oc=5
 - 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
 
-### 2. BeOne BRUKINSA Phase 3 MANGROVE Data at ASH Show Unprecedented Progression-Free Survival in Treatment-Naïve Mantle Cell Lymphoma - BioSpace
-- 매체: BioSpace | 중요도 점수: 4
-- 분류: CLINICAL
-- 발견 링크: https://news.google.com/rss/articles/CBMi_AFBVV95cUxObHpJcFhyZmt3bUZwTkkyNGNUWXNYRTNudG5oeW1lRFRhNXRZdmtFNHA0T1RLZk5tM3JnNF9iOUZVSmNERDVOdG5mNkNKRG9NWXNsVzNjZHpnNG9XOE5iM2N0OGR6UU9jNUtxalUzaEFEcDZsa0dFcFgwaFczczBsTFNtM3pkYmFqXzNMbVh4Njg5MFZBTTlYZ29jMGVyQUg0WjNMX0J6Zm1ESWkxdEZhS3hoeHA0YlhnUmRVMDd5SnRUWGNyazJPR0lRd25EVHBmeDB3X1NuU1lvYjhfMmVUMzk2dGd6ZG4wT25JSVZSLWd3Qzh0RDV6OVh5a1U?oc=5
+### 2. Capricor Therapeutics replaces CEO following FDA rejection - STAT
+- 매체: STAT | 중요도 점수: 4
+- 분류: REGULATORY
+- 발견 링크: https://news.google.com/rss/articles/CBMimwFBVV95cUxOT0d5WHJHMFBMSFlua3ljSnZxbDN4VTVTcFJ5VlV1NHVwaFhETEZvZ0hkUFMyTTByR081dnd2a29lNnpoQU9IbHJ0Um96NGRZeUhiSWZxZnlRMzB2Vmd2VjVORE1KSE02MklMRE9pTG9XcXc2Nmd2eDBiNWd1NU0wWjlTLS1EelBQdDAzM3RocnQtaTlnNXdlNDBTSQ?oc=5
 - 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
 
-### 3. CStone Announces Completion of End-of-Phase II Meeting with FDA, Reaching Alignment on Key Phase III Clinical Trial Elements for CS2009 in First-Line NSCLC - FirstWord Pharma
-- 매체: FirstWord Pharma | 중요도 점수: 4
-- 분류: CLINICAL
-- 발견 링크: https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZd1JLQnAxTUJRTkhKZVl1YVRHSDBFbXpRWGFiZmRMZmJ3RTZERW1uUjRjd3ExVHdWclAxSGNGYXc1SFZUU1MxVlFVYVJvT3Jyekpn?oc=5
+### 3. FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition - U.S. Food and Drug Administration (.gov)
+- 매체: FDA Press Releases | 중요도 점수: 4
+- 분류: REGULATORY
+- 발견 링크: https://news.google.com/rss/articles/CBMizgFBVV95cUxOekFfRlItOWhKTzFCRkNwbWVCTklsUkhTRnl2aFkwNW1aa3dWbkFISm1JZzZycFBHQkVBR3BlOGtjdUR0S0NKOGExYkRjdEFtNDBiUXU5N3NRTkg2ZG9mOFkxbEJMdkdnM05SeDhYZ0xTNUVEeFBYLUpZV2pGbjBHVHFLUG9hcGY5bWpyeTdGclh1bldOX21IQW82T0JYVFFmdjJHc3d4MDBkRk11bXlfaGlfYk1zdzZmTzQwY3hRc1FsWGlXdUx1UUVYRkNiQQ?oc=5
 - 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
 
-### 4. Cogent Biosciences Announces Updated Clinical Results for Bezuclastinib from SUMMIT and APEX Clinical Trials at 2026 ASH Annual Meeting - BioSpace
-- 매체: BioSpace | 중요도 점수: 4
-- 분류: CLINICAL
-- 발견 링크: https://news.google.com/rss/articles/CBMihgJBVV95cUxPU2tvQWRuRGoyMWduVnI3N0c2SElETVN6RFNjLUxYRFV1TFBZa2xhSXJEOHNmMHR4Z1A1MlpYQW5TQm5FT25HZDdkZXF1aVBrSVZKNGg3Y0gxOHl4d2Flakp1RkY2WFp2RVVIcnkyeG83YlMzRnRPWXZaTHk3VXVYcWdPZC1OSmF1LTRFQV9JUjh5TDhQRVYtb2NzTVp6c1NMVko5Y1o2VmtCNDQxcTJZdVFsaHVZOVpwQmJXY2VUTkwzTTlQVk9tVFpyR2lDM0VDZjE2aUVTWkNFcXNqeDY5dVd1OGU1Zm95YmIzWUJBa09iWC1jd2xTWnBvUC1iSDNvNkExTTRn?oc=5
+### 4. FDA Approves Rare Disease Drugs as Companies Target $1.9 Trillion Market - 조선일보
+- 매체: Global gap recovery | 중요도 점수: 4
+- 분류: REGULATORY
+- 발견 링크: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSHJ1M244Ny0wZExWVTNWMkcxMy00azdCSXFISWpFYzUwSm10ZTlGUi1BUUtvWDhLTUFZNVJqajlBQVNNLThJZFI3X3c2T01wVk92LWlja0FwZlRTRXVHMEo1UUk1bUsxdG1BdEdmZF9fNm43TXFadFNjc05sRnZ5STNvLWUtS2Rs?oc=5
 - 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
 
-### 5. Disc Medicine Presents Updated Positive Phase 2 RALLY-MF Data of Selcodebart in Anemia of Myelofibrosis at 68th American Society of Hematology (ASH) Annual Meeting, Demonstrating Robust Hematologic Responses Across Patient Subgroups - BioSpace
-- 매체: BioSpace | 중요도 점수: 4
-- 분류: CLINICAL
-- 발견 링크: https://news.google.com/rss/articles/CBMigwNBVV95cUxNbGh1N2F0Y0NaRlEtZUduc3N5VnFmak1YbkNMaUQtTWZZRklnRERxLWNrb2FOLWJtVENwcUNLRllzSDJ3dmtERjB4MTFRaVY0VEJMMTUwS1M5ZHBkMEVXMm40YmZyMFVORVhjSkU5alEybHNCZDl2Q09sUW1oc2k5V0lqYi03YWZqalpQN29LSWF4cVpMamxlZkhRLUlVLW54Ymt6MVlyTmRpVlN0LVZfWGZTSlBodmYzTnR2N0V6R3dsWXUyb1gtQThNMTdLMlMwWEItN3lwZEVSbzBvV1laWUVHeGJPdzVZR2U1WUU1TzlLLV9TSXI1U2EzWnlZdmZEWWFRV21xY1A1c0dqRmpya0FKQjVOUXJweFZJZVN3ZUtoMXg5NjJnenhobXJoblBFNDlIdVhaT0JJUXlpQ3hjbUVrUFoxcU5jelhQbzJKWG1qc2N1RTNKNHRrNDVOX0lWakcwUlBPQVhBZmtkNjc5bzhhR2UxQjU3M3VEYm9NVnZYeTQ?oc=5
-- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
-
-### 6. Epcoritamab Plus Lenalidomide Significantly Reduced the Risk of Disease Progression or Death Compared to Standard Chemotherapy for Relapsed/Refractory Diffuse Large B-Cell Lymphoma in Phase 3 Trial - BioSpace
-- 매체: BioSpace | 중요도 점수: 4
-- 분류: CLINICAL
-- 발견 링크: https://news.google.com/rss/articles/CBMi2AJBVV95cUxOUl9aNlNBaFBENGtad1ZmenZmUFJTNC1UZDBscllFbk5sRjhuaW42UDE0MklJWGV5QTBMTmJzMTBuelVwY2VzaDk1XzYzdEwySmttY0c3NUVlRWtzM2VGX1o0UXlRTFduaUNOZy1TNTYtTU9lc2R5cW4tTjl0eTdWczhNbFNqN0FWbFJBdF93V1ZZbXZQUkFHdFBqRVZLazI4TEVrUkNyOG9PSHdTNkM4TWk2WHRzUmI3TVE3Tmd3SW43b2VuMjlkYUlqdC1Kelo4WS1NcFJPWVBmQWN4ZXJsY3JyUzlfUEJ1UnpWWmNIYzhpTlpURDZ2dEY3Z3VBSzFOalhnZkNRakprNV9VNGZ1dENMR3FiamtRVEQwS2tITEhTOHdIZGkxMElYR29KSFVKMUx5c2taZDZGUHNYNlBfemo2amM4SmFFd3pfQzdnREk1UFdUUHlOZg?oc=5
-- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
-
-### 7. FDA approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill, for adults with type 2 diabetes - BioSpace
+### 5. FDA approves Saol’s Kindosys as first-ever treatment for ultrarare mitochondrial disease - BioSpace
 - 매체: BioSpace | 중요도 점수: 4
 - 분류: REGULATORY
-- 발견 링크: https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQmVpQnd5QTZnSTl6eWtHNmNIa1JYSC15NkxQcy1qc25TOUtSMVNBc3Y2TlpFcjdzRnh1YnhoYktfNU5tWkFiZWRUSUo0WWp5b3BJelVSeUF6eTZCRWFQNFFFdGJnOVlrZDlmQjU1WTRPWFVaWlVRbVdtM0liYWd1OFNaNW55YXhVeWhSSm9RX1FDSUY1bnBtbTV3TkI2bjlXZWkySi1IcmNZSWJ6SnRFYUlTQWo0dHZFZGN5cm14dTVER2FveUpoZTBGLXctUFJnZWZj?oc=5
+- 발견 링크: https://news.google.com/rss/articles/CBMitwFBVV95cUxNQUp2bVo4aFRrN0FDekZrRXhmdlY2dFYzRlMwM0RheDFkenZnbm1rQ3dueXlRbnF3emtPeHBmTkNEUG1Hay1RLVhRZkJMU0RXb2EwazJwLWZsVkR4d281V2o2Y2JaSG9KeXJncmtNWThmVHYwVS1Xam1URE15VHlVc0pYMGZpTkZTaWdJWFFPakpsWW5YMEtfWkpvQmZGcFZqYVltSzIzZi1FVlZZU0tSRWtfbmJrNFU?oc=5
 - 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
 
-### 8. Novartis pelabresib shows sustained clinical benefit at nearly 3 years in Phase III MANIFEST-2 study of first-line myelofibrosis - BioSpace
-- 매체: BioSpace | 중요도 점수: 4
+### 6. Gesynta Focuses On Inflammation, Not Hormones, As Endometriosis Phase II Nears Readout - insights.citeline.com
+- 매체: Scrip/Pink Sheet | 중요도 점수: 4
 - 분류: CLINICAL
-- 발견 링크: https://news.google.com/rss/articles/CBMi_AFBVV95cUxNckRDZU01V0pmUXBkby1BRGlxb296S01KYlNkZWVrcHdQQWZHVlVQNU9YRkJ1V0hwbWpYOVBHWFg1Q3lENVlyd0RWY2tYMVdUc053NWFQSDB1OVpFMGk3UVdjeTRnZXdQclMwcnhhUXlCZERVYm5CTjdMT1IzQm1oRTN1UkwyN2k1SkoxbHRualpPTFFDY0kwZ0RwX2VsQ0FYVjhDU1NhUDVESDloZDlFUkhHaXBuZDE4QWtEaks0ZXR6S0FDM3R2SXBNYlFpVlJmbHNrOFhPUWw3ZXpJeDdWekN1aWlxMTFaWEpxNVk2eXdmd2xrVlF3bXUwV0w?oc=5
+- 발견 링크: https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZU5oRDBScUZQRWlPYkxxSlpXY2NyaVA2dHpFdmZGQ3FTU2cxWWJyeHc2SUFGRE5SNllvTU84WndEVkhYdlJKTGpmbl9OQ2VqSnNuam82ODlQeGpTVVdJVDdMczRZZklUQ1BZZ3hYMXJXMXlyYnBEU1pBY2JVT2lCeGpvSy1ZTk1WREZYQmk0di1wV05FM0h3ZTNQUENIWGlhZWFOZ3BQcUhYdGRweExTUFJUNjdHaDlscVNjaWJGdG9Zd1VXVGZUZUx3aC1QRzRiQXdYZDVFbmJVV2M4TUZLcUMxV1U2eURxMzhRX1otbGRyVUdx?oc=5
 - 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
 
-### 9. Nuvation Bio Announces Positive CHMP Opinion for Taletrectinib for Patients with Advanced ROS1-Positive Non-Small Cell Lung Cancer - BioSpace
-- 매체: BioSpace | 중요도 점수: 4
+### 7. Lilly’s GLP-1 pill wins another FDA approval - STAT
+- 매체: STAT | 중요도 점수: 4
 - 분류: REGULATORY
-- 발견 링크: https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQ1VPMFVzS0RGcnJ2dmNPVGxUdko4UnR6UmEyU3QyYzNTVFlZeU9iNklXakctZldXNHVWa0R6emsxc0N2YzJON09sZzFwT3R5VFJYUnFXUHRremhiS0JTM2RJbnJVQmpoVVZrR2I2YTRHSHhYcWZCOG11REY2bmVXbWlXSUFFMUFpcnhhbURTeEVhSExLRVJ5NW1DRHhtenlKRGVYSHgtTWRQRXcwV3RuWHB1ekJuSmtzR3NXNUNjdW9CTGVuRXU1VHlZaGRzdUF6bmkxY0VwbllnQjMtTVNEQjZKVnJxbkNVU1dnWlVlNUk1WUo4RnVYSEdZWG5seGM?oc=5
+- 발견 링크: https://news.google.com/rss/articles/CBMinAFBVV95cUxOaVlBb1U5Rlk1OE44S1N0Y0piUDFaemVyeWdhMTBaR1JqOHltd0xQZFFtM2FLN1lJVkxQSlh5dHh5OUVlNW80cFhrNDlmZ0tSR1pvX0RqVlp1SkEzRW9WV2txNE81Q3VlRlRMZ0FKOHJYcGxUNktkNTF6cUJzY010Mkp2Z2g1V1UyTXNCaDdWNWtINTdtbnVjOUN6YzQ?oc=5
 - 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
 
-### 10. Octapharma announces Phase III results for Panzyga® as a primary infection prophylaxis in patients with chronic lymphocytic leukemia and secondary immunodeficiency at ASH 2026 - FirstWord Pharma
-- 매체: FirstWord Pharma | 중요도 점수: 4
+### 8. Merck’s $11B Prometheus bet sparks phase 3 ulcerative colitis win - Fierce Biotech
+- 매체: Fierce Biotech | 중요도 점수: 4
 - 분류: CLINICAL
-- 발견 링크: https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pa3VtSVV4OTU3WFozRWZiWVRlMDdjc2hpZE5xRWdveDJtdXBNQng3Sk5jdjF3Sy12MXllQkEtMmJxZDBRaVR4aFFJUDVabmhwMHVR?oc=5
+- 발견 링크: https://news.google.com/rss/articles/CBMiowFBVV95cUxOYW5EX3FUY1k1Y3VucEpheEFyU3J0eF9fdnlsNUVqMGhRYTJRVjEzX3FNS2N5aG1nREU5LW5iU18yaW1LcFk5MDVqUVplaEpGZDZyMC00SllOaGhyRjlfVEdqelBMZ1ZSOGx6Nm9lZXpsXzNCWS1iWl9QSnozMnp2MU1CQXlyTmFyc3FJcktmZ2hwVmljWUhicHNza0ZiRlAzaTQ0?oc=5
 - 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
 
-선별 대상 243건 중 중요도 기준 통과 30건. 상위 10건 표시.
+### 9. Novartis wins FDA approval for Khondaya - The Pharma Letter
+- 매체: Global gap recovery | 중요도 점수: 4
+- 분류: REGULATORY
+- 발견 링크: https://news.google.com/rss/articles/CBMijAFBVV95cUxQRV85OEJsaXJjaFlyTFpCUlozUWtHTXJhM3hwMmxITnlvd2dnNlpEV2VTZDhDOE1EM0JrRUFKNkhPMDhXbWRUbUlNeXZvMTdGSFlwZlRwNWR0NTVLYTNhZndvY0lwUzJRM0NseHhLZEwwcklyWWVOOWpQcXFfbGFNdFpiMm5KNDVSWHhMLQ?oc=5
+- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
+
+### 10. Saol’s Kindosys receives FDA approval for paediatric and adult PDCD - Pharmaceutical Technology
+- 매체: Pharmaceutical Technology | 중요도 점수: 4
+- 분류: REGULATORY
+- 발견 링크: https://news.google.com/rss/articles/CBMie0FVX3lxTE01YkhkVVlMVVltdVFGUDkxVk1wc0ZaakZQMndxTEpjSkVYRk85eDdUVmh0UjJtVExiSkZLSTk4N2tNZ2hCNm03UkR2SEo4SThCMHh6QVdrOU1vSFljTWg5NzdTSFlSUTlZSWhoVEhkM2E1TnhKdEhNc2l6dw?oc=5
+- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
+
+선별 대상 205건 중 중요도 기준 통과 24건. 상위 10건 표시.
 
 자동 기사 발행 없음. 원문 검증 실패는 브리핑 후보 제외 사유가 아닙니다.
