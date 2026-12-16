@@ -1,67 +1,67 @@
-# 글로벌 제약바이오 브리핑 | 2026-12-15
+# 글로벌 제약바이오 브리핑 | 2026-12-16
 
 > 자동 발견·선별된 취재 후보입니다. 원문 및 핵심 사실은 기사 작성 전 확인해야 합니다.
 
-### 1. AbbVie's Rinvoq scores in phase 3, cranking up pressure in growing HS market - Fierce Pharma
-- 매체: Fierce Pharma | 중요도 점수: 4
+### 1. Vaxart and Medigen Vaccine Biologics Announce Exclusive Regional Licensing Agreement to Advance Oral Norovirus Vaccine Candidate into Phase 2 Development - FirstWord Pharma
+- 매체: FirstWord Pharma | 중요도 점수: 7
+- 분류: CLINICAL, DEAL
+- 발견 링크: https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkMGRKenpnY3U2S2ZNUzZ5dHBpcFJlQjN0Q1FtYm84MEV4UDVjYk1qd1p2QXJxMlp4Nkp2MF9EUUI5eHpTeHRxVS10dUhVeGRzSDA4?oc=5
+- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
+
+### 2. Annexon Announces Vonaprument Phase 3 ARCHER II Trial in Geographic Atrophy Continues to Month 24 Primary Endpoint - FirstWord Pharma
+- 매체: FirstWord Pharma | 중요도 점수: 4
 - 분류: CLINICAL
-- 발견 링크: https://news.google.com/rss/articles/CBMingFBVV95cUxPazJWOVRVajBvbUxxZncwOVFxS3NFeW9YSXM0eVhyX19MTTJHRFVvZ2lEQW0tbUhINmVEUEJhYzRrYlJZZmU2dnRSeXZtRUxNYmk5cnhFSHZYSE1xT3BlOEFjVmRIUnBHVWFkNzZfUEV2LWRTNHpqQWZLSFZIZUZXaC15bUJGd0g4WXlzSmNKZ0xuMm9FczZ0M0pXSkd6QQ?oc=5
+- 발견 링크: https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sY1c3Q0lNdWdIZmw5end1bWdHVkFsUXIya0RHX0w1VzQzeW9UbjF1RnZWSmNId0pBU296MFcwY0ZWbjEzU2tBNUgxa1V2ck1BYWFr?oc=5
 - 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
 
-### 2. Capricor Therapeutics replaces CEO following FDA rejection - STAT
-- 매체: STAT | 중요도 점수: 4
+### 3. Cellectar Biosciences Presents Updated Results from Pivotal Phase 2b CLOVER WaM Clinical Trial of Iopofosine I 131 in Waldenström’s Macroglobulinemia (WM) at American Society of Hematology Annual Meeting and Exposition - FirstWord Pharma
+- 매체: FirstWord Pharma | 중요도 점수: 4
+- 분류: CLINICAL
+- 발견 링크: https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDVkJacElXdU9QT01ybFZLekFyM25VYl9KcGxNSDFjcWRaS0tNYTQ2Z2FKTlFmMWU2OXZVVGRjQUluUko3a2xLbkJkdEJqelJJdXEw?oc=5
+- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
+
+### 4. Disc Medicine Presents Positive Data from Bitopertin Phase 3 APOLLO Trial at 68th American Society of Hematology (ASH) Annual Meeting - FirstWord Pharma
+- 매체: FirstWord Pharma | 중요도 점수: 4
+- 분류: CLINICAL
+- 발견 링크: https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DenMxa0tuMDVxNHhya1ZWRkZUc0ZBb084cGJ2SDJPVnh2bzdCYVIwOXFyRVc3WkhFMGxMUHZNZzdrZXZ4QmN2TFIzWi1WeTJVV0p3?oc=5
+- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
+
+### 5. Disc Medicine Shares Update from Phase 2 RESTORE-PV Trial of DISC-3405 at 68th American Society of Hematology (ASH) Annual Meeting, Highlighting Consistent Clinical Activity and Differentiated Profile in Polycythemia Vera - FirstWord Pharma
+- 매체: FirstWord Pharma | 중요도 점수: 4
+- 분류: CLINICAL
+- 발견 링크: https://news.google.com/rss/articles/CBMiU0FVX3lxTE80RWFPRk9wcHFmLTQ3VlpVWDY2Vlc0NWIxSndyZWhTaHQtS2JIZHEyOV9fcWhVT05QdTBaU2xQN0NMT2NHdWFBZjFOVVJ2cmNxbnN3?oc=5
+- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
+
+### 6. FDA approves Novartis' Khondaya as first targeted Sjögren's treatment - FirstWord Pharma
+- 매체: FirstWord Pharma | 중요도 점수: 4
 - 분류: REGULATORY
-- 발견 링크: https://news.google.com/rss/articles/CBMimwFBVV95cUxOT0d5WHJHMFBMSFlua3ljSnZxbDN4VTVTcFJ5VlV1NHVwaFhETEZvZ0hkUFMyTTByR081dnd2a29lNnpoQU9IbHJ0Um96NGRZeUhiSWZxZnlRMzB2Vmd2VjVORE1KSE02MklMRE9pTG9XcXc2Nmd2eDBiNWd1NU0wWjlTLS1EelBQdDAzM3RocnQtaTlnNXdlNDBTSQ?oc=5
+- 발견 링크: https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DTEFadXFlRFpDb2ZraTVJNDQ1RURVWUg2MHhUQnAza3hZak9QWTd2M2tzQzN3Nzl6N0U2WW1zTDFSS0p1aGFTNncwOVp4dVpFX0FR?oc=5
 - 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
 
-### 3. FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition - U.S. Food and Drug Administration (.gov)
-- 매체: FDA Press Releases | 중요도 점수: 4
-- 분류: REGULATORY
-- 발견 링크: https://news.google.com/rss/articles/CBMizgFBVV95cUxOekFfRlItOWhKTzFCRkNwbWVCTklsUkhTRnl2aFkwNW1aa3dWbkFISm1JZzZycFBHQkVBR3BlOGtjdUR0S0NKOGExYkRjdEFtNDBiUXU5N3NRTkg2ZG9mOFkxbEJMdkdnM05SeDhYZ0xTNUVEeFBYLUpZV2pGbjBHVHFLUG9hcGY5bWpyeTdGclh1bldOX21IQW82T0JYVFFmdjJHc3d4MDBkRk11bXlfaGlfYk1zdzZmTzQwY3hRc1FsWGlXdUx1UUVYRkNiQQ?oc=5
-- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
-
-### 4. FDA Approves Rare Disease Drugs as Companies Target $1.9 Trillion Market - 조선일보
+### 7. K-Healthcare Strategy Connects Hospitals, Companies and Patients as Korea Targets the World's Top Three Clinical Trial Nations - 헬스조선
 - 매체: Global gap recovery | 중요도 점수: 4
-- 분류: REGULATORY
-- 발견 링크: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSHJ1M244Ny0wZExWVTNWMkcxMy00azdCSXFISWpFYzUwSm10ZTlGUi1BUUtvWDhLTUFZNVJqajlBQVNNLThJZFI3X3c2T01wVk92LWlja0FwZlRTRXVHMEo1UUk1bUsxdG1BdEdmZF9fNm43TXFadFNjc05sRnZ5STNvLWUtS2Rs?oc=5
-- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
-
-### 5. FDA approves Saol’s Kindosys as first-ever treatment for ultrarare mitochondrial disease - BioSpace
-- 매체: BioSpace | 중요도 점수: 4
-- 분류: REGULATORY
-- 발견 링크: https://news.google.com/rss/articles/CBMitwFBVV95cUxNQUp2bVo4aFRrN0FDekZrRXhmdlY2dFYzRlMwM0RheDFkenZnbm1rQ3dueXlRbnF3emtPeHBmTkNEUG1Hay1RLVhRZkJMU0RXb2EwazJwLWZsVkR4d281V2o2Y2JaSG9KeXJncmtNWThmVHYwVS1Xam1URE15VHlVc0pYMGZpTkZTaWdJWFFPakpsWW5YMEtfWkpvQmZGcFZqYVltSzIzZi1FVlZZU0tSRWtfbmJrNFU?oc=5
-- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
-
-### 6. Gesynta Focuses On Inflammation, Not Hormones, As Endometriosis Phase II Nears Readout - insights.citeline.com
-- 매체: Scrip/Pink Sheet | 중요도 점수: 4
 - 분류: CLINICAL
-- 발견 링크: https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZU5oRDBScUZQRWlPYkxxSlpXY2NyaVA2dHpFdmZGQ3FTU2cxWWJyeHc2SUFGRE5SNllvTU84WndEVkhYdlJKTGpmbl9OQ2VqSnNuam82ODlQeGpTVVdJVDdMczRZZklUQ1BZZ3hYMXJXMXlyYnBEU1pBY2JVT2lCeGpvSy1ZTk1WREZYQmk0di1wV05FM0h3ZTNQUENIWGlhZWFOZ3BQcUhYdGRweExTUFJUNjdHaDlscVNjaWJGdG9Zd1VXVGZUZUx3aC1QRzRiQXdYZDVFbmJVV2M4TUZLcUMxV1U2eURxMzhRX1otbGRyVUdx?oc=5
+- 발견 링크: https://news.google.com/rss/articles/CBMiigFBVV95cUxQX2ctNXZ2RUoxVE1vWlBybVRxdlRCcWo5VVg1NkwwdnlJVFlmOFZwU1pqUWNlOEtPWWNlbmxPdmo4OGJXTV9qeHJrdWRvYlc4bVMtNEUtSk9xY1A3NHgyV2NXS1JRRVlucXd3UDA1UjhzTGFsNTJMOVBRT3E3TDJaQ3Rjci1BdmFZU3c?oc=5
 - 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
 
-### 7. Lilly’s GLP-1 pill wins another FDA approval - STAT
-- 매체: STAT | 중요도 점수: 4
+### 8. LEO Pharma and Charles River Mark Milestone for Recombinant Endotoxin Testing Following EMA Approval - FirstWord Pharma
+- 매체: FirstWord Pharma | 중요도 점수: 4
 - 분류: REGULATORY
-- 발견 링크: https://news.google.com/rss/articles/CBMinAFBVV95cUxOaVlBb1U5Rlk1OE44S1N0Y0piUDFaemVyeWdhMTBaR1JqOHltd0xQZFFtM2FLN1lJVkxQSlh5dHh5OUVlNW80cFhrNDlmZ0tSR1pvX0RqVlp1SkEzRW9WV2txNE81Q3VlRlRMZ0FKOHJYcGxUNktkNTF6cUJzY010Mkp2Z2g1V1UyTXNCaDdWNWtINTdtbnVjOUN6YzQ?oc=5
+- 발견 링크: https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IQTF6eFpqV0UwSmYtQVNmUVJtOHRBM3hnMXdBZm9weUFNNldLcGVNektWR3ZLdlI3SGJxenVvYy00cFdpU2JVWmNfV3Npa3lXUFBV?oc=5
 - 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
 
-### 8. Merck’s $11B Prometheus bet sparks phase 3 ulcerative colitis win - Fierce Biotech
-- 매체: Fierce Biotech | 중요도 점수: 4
+### 9. Luye Pharma Announces U.S. FDA Approval of Supplemental New Drug Application for ERZOFRI (paliperidone palmitate), Expanding Maintenance Dosing Options for Adults with Schizophrenia and Schizoaffective Disorder - FirstWord Pharma
+- 매체: FirstWord Pharma | 중요도 점수: 4
+- 분류: REGULATORY
+- 발견 링크: https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXT01leDhDbW1jSWsyWGh2M1drZFQxaFRpWlJ4Um9oLUdDMXYwNnZrTU83VVBZTnM0dTcwZWhDczBaT3RGN1hGcVVtM2pEUkk5WThn?oc=5
+- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
+
+### 10. Lyell Immunopharma Presents Ronde-Cel Clinical Data at ASH 2026 Demonstrating a High Complete Response Rate and Durable Progression-Free Survival in Over 80 Patients with Large B-Cell Lymphoma from the Ongoing 3L+ Pivotal PiNACLE Trial - FirstWord Pharma
+- 매체: FirstWord Pharma | 중요도 점수: 4
 - 분류: CLINICAL
-- 발견 링크: https://news.google.com/rss/articles/CBMiowFBVV95cUxOYW5EX3FUY1k1Y3VucEpheEFyU3J0eF9fdnlsNUVqMGhRYTJRVjEzX3FNS2N5aG1nREU5LW5iU18yaW1LcFk5MDVqUVplaEpGZDZyMC00SllOaGhyRjlfVEdqelBMZ1ZSOGx6Nm9lZXpsXzNCWS1iWl9QSnozMnp2MU1CQXlyTmFyc3FJcktmZ2hwVmljWUhicHNza0ZiRlAzaTQ0?oc=5
+- 발견 링크: https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TTXN2QUpzaUJORWkxZE1GOGtMdW1XWVRpQXNucV9aT2wzNEk0V3BsLXQzVWstdXhOM2JsZDVBdDZUMFJGU0NycFRfOFB1YWt4SXgw?oc=5
 - 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
 
-### 9. Novartis wins FDA approval for Khondaya - The Pharma Letter
-- 매체: Global gap recovery | 중요도 점수: 4
-- 분류: REGULATORY
-- 발견 링크: https://news.google.com/rss/articles/CBMijAFBVV95cUxQRV85OEJsaXJjaFlyTFpCUlozUWtHTXJhM3hwMmxITnlvd2dnNlpEV2VTZDhDOE1EM0JrRUFKNkhPMDhXbWRUbUlNeXZvMTdGSFlwZlRwNWR0NTVLYTNhZndvY0lwUzJRM0NseHhLZEwwcklyWWVOOWpQcXFfbGFNdFpiMm5KNDVSWHhMLQ?oc=5
-- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
-
-### 10. Saol’s Kindosys receives FDA approval for paediatric and adult PDCD - Pharmaceutical Technology
-- 매체: Pharmaceutical Technology | 중요도 점수: 4
-- 분류: REGULATORY
-- 발견 링크: https://news.google.com/rss/articles/CBMie0FVX3lxTE01YkhkVVlMVVltdVFGUDkxVk1wc0ZaakZQMndxTEpjSkVYRk85eDdUVmh0UjJtVExiSkZLSTk4N2tNZ2hCNm03UkR2SEo4SThCMHh6QVdrOU1vSFljTWg5NzdTSFlSUTlZSWhoVEhkM2E1TnhKdEhNc2l6dw?oc=5
-- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
-
-선별 대상 205건 중 중요도 기준 통과 24건. 상위 10건 표시.
+선별 대상 391건 중 중요도 기준 통과 47건. 상위 10건 표시.
 
 자동 기사 발행 없음. 원문 검증 실패는 브리핑 후보 제외 사유가 아닙니다.

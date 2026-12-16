@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T23:57:08+09:00",
+  "checked_at": "2026-12-16T18:10:11+09:00",
   "status": "PARTIAL",
   "request_budget": {
     "official_feeds": 2,
@@ -8,20 +8,20 @@
     "pooled_queries": 1,
     "total_max": 18
   },
-  "candidate_count": 205,
+  "candidate_count": 391,
   "routes": [
     {
       "source": "FDA Press Releases",
       "status": "PARTIAL",
-      "hits": 7,
-      "in_window_index_hits": 3,
+      "hits": 12,
+      "in_window_index_hits": 8,
       "error": null
     },
     {
       "source": "FDA Drugs",
       "status": "PARTIAL",
-      "hits": 13,
-      "in_window_index_hits": 8,
+      "hits": 19,
+      "in_window_index_hits": 11,
       "error": null
     },
     {
@@ -40,16 +40,16 @@
     },
     {
       "source": "Reuters",
-      "status": "FAIL",
-      "hits": 0,
-      "in_window_index_hits": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "PARTIAL",
+      "hits": 100,
+      "in_window_index_hits": 98,
+      "error": null
     },
     {
       "source": "STAT",
       "status": "PARTIAL",
-      "hits": 28,
-      "in_window_index_hits": 19,
+      "hits": 18,
+      "in_window_index_hits": 17,
       "error": null
     },
     {
@@ -62,77 +62,77 @@
     {
       "source": "BioPharma Dive",
       "status": "PARTIAL",
-      "hits": 6,
-      "in_window_index_hits": 4,
+      "hits": 2,
+      "in_window_index_hits": 2,
       "error": null
     },
     {
       "source": "Fierce Pharma",
-      "status": "PARTIAL",
-      "hits": 24,
-      "in_window_index_hits": 13,
-      "error": null
-    },
-    {
-      "source": "Fierce Biotech",
-      "status": "PARTIAL",
-      "hits": 19,
-      "in_window_index_hits": 10,
-      "error": null
-    },
-    {
-      "source": "BioSpace",
-      "status": "PARTIAL",
-      "hits": 100,
-      "in_window_index_hits": 89,
-      "error": null
-    },
-    {
-      "source": "FirstWord Pharma",
       "status": "FAIL",
       "hits": 0,
       "in_window_index_hits": 0,
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "source": "Fierce Biotech",
+      "status": "FAIL",
+      "hits": 0,
+      "in_window_index_hits": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "BioSpace",
+      "status": "PARTIAL",
+      "hits": 100,
+      "in_window_index_hits": 91,
+      "error": null
+    },
+    {
+      "source": "FirstWord Pharma",
+      "status": "PARTIAL",
+      "hits": 100,
+      "in_window_index_hits": 98,
+      "error": null
+    },
+    {
       "source": "Scrip/Pink Sheet",
       "status": "PARTIAL",
       "hits": 53,
-      "in_window_index_hits": 38,
+      "in_window_index_hits": 45,
       "error": null
     },
     {
       "source": "Evaluate",
       "status": "PARTIAL",
-      "hits": 2,
-      "in_window_index_hits": 2,
+      "hits": 1,
+      "in_window_index_hits": 1,
       "error": null
     },
     {
       "source": "Pharmaceutical Technology",
       "status": "PARTIAL",
-      "hits": 11,
-      "in_window_index_hits": 5,
+      "hits": 4,
+      "in_window_index_hits": 4,
       "error": null
     },
     {
       "source": "Labiotech",
-      "status": "PARTIAL",
-      "hits": 3,
+      "status": "FAIL",
+      "hits": 0,
       "in_window_index_hits": 0,
-      "error": null
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "GEN",
       "status": "PARTIAL",
-      "hits": 1,
-      "in_window_index_hits": 0,
+      "hits": 5,
+      "in_window_index_hits": 5,
       "error": null
     },
     {
       "source": "Global gap recovery",
       "status": "PARTIAL",
-      "hits": 23,
+      "hits": 17,
       "in_window_index_hits": 16,
       "error": null
     }
