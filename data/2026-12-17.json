@@ -1,0 +1,185 @@
+{
+  "schema_version": "briefing-editorial-v1",
+  "date": "2026-12-17",
+  "timezone": "Asia/Seoul",
+  "status": "editorial-selected",
+  "generated_by": "daily-editorial-snapshot-v3",
+  "editorial_scope": "중요 기사만 선별한 자동 브리핑. 주말도 최소 건수 없음",
+  "test_run": false,
+  "domestic": [
+    {
+      "title": "K바이오, 방사성의약품 사업 확대…내년 신약 허가·기술수출 주목",
+      "summary": "퓨쳐켐은 전이성 거세저항성 전립선암 치료용 방사성의약품 루도타다이펩의 미국 임상2a상 결과를 확보하고 내년 조건부 품목허가 신청과 기술수출 협상에 나선다. 해당 치료제는 임상3상 중이며 기존 치료제 대비 낮은 방사능량으로 투여하는 것이 특징이다. 셀비온도 PSMA 표적 치료제 상용화를 추진하고 있다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31492",
+      "source_name": "더바이오",
+      "published_at": "2026-12-16T21:40:00+00:00",
+      "tag": "기술수출·계약",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "국내 제약바이오 임상3상 33건···소화기·대사질환에 집중 - 메디칼업저버",
+      "summary": "(제목 기준·원문 미검증) 국내 제약바이오 업계가 집중하는 임상3상은 총 33건으로 주로 소화기 및 대사질환 치료제에 몰려 있다. 이는 해당 분야에서 신약 개발과 상용화에 대한 관심과 투자가 활발함을 반영한다.",
+      "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sY1R6VmVYM0g2S2tnMHdrOVY2LU1WbEp2enFBb2VNbUtwMEFEZEJMOS0wWGZlZkRZQ3VMWW9KeV9vT29JaV9tRkFBbHZHNGFhZ2d0WDBvc0p0Ul9Yd1Bicm5ickVNSGtsd2NN?oc=5",
+      "source_name": "메디컬옵저버",
+      "published_at": "2026-12-16T21:00:07+00:00",
+      "tag": "신약·임상",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "의약품 양도·양수 때 약가 인하…“공급 지속 땐 기존 약가 승계해야”",
+      "summary": "내년 8월부터 약가 승계가 상속과 법인 합병으로 제한된다. 그러나 수익성 낮은 의약품 공급을 위한 정상적인 거래는 위축되지 않아야 한다는 제언이 나왔다. 공급 중단 시 약가 조정 및 차액 환수 방안도 함께 논의 중이며, 정부는 약가 인하 회피 목적 거래를 차단하는 한편 공급 공백 우려를 해소하기 위한 보완책을 검토하고 있다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48467",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-16T21:12:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "바이엘, 中리보와 최대 1.5조원 계약…심장 표적 siRNA 신약 개발",
+      "summary": "바이엘은 중국 바이오기업 리보와 심장 조직에 직접 작용하는 siRNA 기반 심혈관질환 치료제 개발을 위한 연구 및 라이선스 계약을 체결했다. 초기 2개 신약 개발을 공동 추진하며, 최대 6개 프로그램 확장 옵션도 확보했다. 총 계약 규모는 최대 약 1조5000억원에 달하며, 바이엘은 심장 표적 siRNA 기술로 심혈관질환 신약 파이프라인을 강화할 예정이다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31494",
+      "source_name": "더바이오",
+      "published_at": "2026-12-16T21:10:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "도수치료 급여 연간 최대 24회→48회…새 수술·골절 땐 추가 인정",
+      "summary": "복지부는 도수치료 건강보험 급여 인정 횟수를 기본 연간 15회에서 관절 구축·강직 혹은 새 수술·골절 환자 등 예외 대상에 한해 최대 48회까지 확대하는 개정안을 행정예고했다. 또한 도수치료와 재활기능치료 동시 산정 제한도 일부 완화되며, 급여 인정 초과 시 비급여 적용은 불가하다고 명확히 했다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48468",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-16T21:08:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "HK이노엔 비만치료제·애브비 다발골수종 신약, 신속심사 대상 지정",
+      "summary": "HK이노엔의 GLP-1 계열 비만치료제 에크노글루타이드펜주와 한국애브비의 다발골수종 치료 이중특이항체 에텐타미그가 식약처 신속심사 대상에 지정됐다. HK이노엔 약제는 혁신형 제약기업 신약, 애브비 약제는 유효성 개선으로 각각 인정받았다. 두 약제는 향후 허가심사를 거쳐 국내 출시가 기대된다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48466",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-16T21:06:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "신약을 끝까지 개발하라는데, 해본 사람이 없다",
+      "summary": "국내 바이오벤처 업계는 신약 후보물질 발굴에서부터 허가, 판매까지 직접 경험을 쌓아야 한다는 목표를 세웠다. 하지만 2025년 국내 임상시험 가운데 3상 비중은 13.9%에 그쳐 글로벌 후기 임상 주도 경험이 부족한 상황이다. 중국 바이오 기업들의 라이선스 계약 40%가 공동개발인 점을 참고해 국내도 해외 경험 인재 영입, 공동개발, 투자시장 활성화 등이 필요하다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81763",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-16T21:05:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "12년 전 가입 심사받던 한국, 이제 중국 GMP를 평가하다",
+      "summary": "한국 식품의약품안전처 김정연 의약품품질과장이 중국의 PIC/S 가입 적합성 평가에 한국 대표로 참여해 12년 전 PIC/S 가입 당시 실무자에서 평가자로 역할이 확대됐다. 한국 GMP 규제가 국제적 신뢰를 얻으며 국내 의약품 생산과 수출이 각각 약 2배, 4배 증가했다. 앞으로 동아시아 GMP 리더 국가로 자리매김하고 지역 규제 협력 공동체 구축을 목표로 한다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81774",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-16T21:04:00+00:00",
+      "tag": "허가·규제",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "[특허, 톡!] ‘K브랜드 위조품 확산’에 칼 빼든 정부 - 이투데이",
+      "summary": "(제목 기준·원문 미검증) 12년 전 PIC/S 가입 실무자였던 김정연 식품의약품안전처 과장이 중국의 PIC/S 가입 적합성 평가에 한국 대표로 참여했다. 이로써 한국은 GMP 규제 역량을 국제적으로 인정받아 동아시아 GMP 리더 국가 도약과 지역 규제 협력 공동체 구축을 추진 중이다.",
+      "source": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1RnM3YXZGNkVVZU1xWlRsZmdPWmpBRDN2N3lNUWpFR0ZOOV9DQWpLdzIyX2JNZWpsZVZjSEpYVURReFhrNnFHUWJjS1ppOFFHYmhkWA?oc=5",
+      "source_name": "이투데이",
+      "published_at": "2026-12-16T21:00:00+00:00",
+      "tag": "특허·소송",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "코디악, 'IL-6xVEGF' 황반부종 3상 시력개선 \"1·2차 달성\" - 바이오스펙테이터",
+      "summary": "(제목 기준·원문 미검증) 코디악이 IL-6와 VEGF를 동시에 타깃하는 치료제로 황반부종 대상 임상3상에서 1차 및 2차 시력 개선 목표를 성공적으로 달성했다. 이번 결과는 치료제의 유효성을 입증하는 중요한 성과로 평가된다.",
+      "source": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BdFR1Z1V3WkZfNHA0NVNDOW4wSzNCdklLWDRzUm12eFg5ckl3MDJOVzBRMUM2aV9Hc1ZhdnBVbkxwNmlxR1FDT0FvQTRSZEZYaUtUc1dvNA?oc=5",
+      "source_name": "바이오스펙테이터",
+      "published_at": "2026-12-16T21:23:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "MSD, 세계 첫 먹는 PCSK9 억제제 ‘립펜드라’ 스타틴 병용 3상 성공…복합제 개발 탄력",
+      "summary": "MSD의 경구용 PCSK9 억제제 립펜드라와 로수바스타틴 병용요법이 고콜레스테롤혈증 환자를 대상으로 한 임상3상에서 로수바스타틴 단독요법 대비 우수한 LDL-C 감소 효과를 입증했다. 안전성에도 새로운 문제가 없었으며, MSD는 복합제 개발과 대규모 심혈관 임상을 병행 중이다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31495",
+      "source_name": "더바이오",
+      "published_at": "2026-12-16T21:20:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "70억이 8640만원으로…'신신파스' 신신제약의 참담한 투자 성적표",
+      "summary": "신신제약은 건강기능식품 원료 개발 비상장 바이오벤처 파이코일바이오텍에 총 70억원 투입했으나 올해 3분기 관련 투자자산 평가손실 37억3000만원이 반영돼 영업이익 42억원에도 당기순손실 2억원을 기록했다. 파이코일바이오텍은 회생절차에 들어갔으며, 신신제약은 경영 정상화와 권익 보호를 추진 중이다.",
+      "source": "https://www.ebn.co.kr/news/articleView.html?idxno=1734664",
+      "source_name": "EBN",
+      "published_at": "2026-12-16T21:10:00+00:00",
+      "tag": "기업·경영",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "\"CSO 50% 지출보고서 미제출…제약사 관리의무 부여 법 개정 추진\"",
+      "summary": "복지부는 제약사 CSO의 지출보고서 제출률이 절반 수준임을 지적하며, CSO 관리 의무화 방안을 약사법 개정으로 제도화할 계획이다. 위법 리베이트 발생 시 제약사 행정처분 근거를 강화하고, 우수 CSO 인증제도 도입 등을 준비 중이다. 법 개정은 내년 1분기 시행 목표다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48465",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-16T21:10:00+00:00",
+      "tag": "기업·경영",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "정부, 바이오 데이터 영토 넓히지만…기업엔 아직 '그림의 떡'",
+      "summary": "과기정통부 주최 바이오융합혁신포럼에서 국가바이오데이터스테이션의 국제 연계와 100만 명 규모 데이터 구축 계획이 소개됐다. 하지만 기업들은 공개 데이터 활용이 제한적이고, 데이터 접근 절차와 품질 문제 등으로 활용에 어려움을 겪고 있다. 바이오데이터법은 국회 과기정통위 통과했으나 민감정보 보호가 쟁점이며, 데이터 활용 활성화를 위한 인프라 지원과 규제 개선이 요구된다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81772",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-16T21:03:00+00:00",
+      "tag": "산업·정책",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "릴리 먹는 GLP-1 ‘파운다요’, 비만·제2형 당뇨병 치료제 EU 동시 승인",
+      "summary": "일라이릴리 경구용 비만 치료제 파운다요가 유럽연합집행위원회로부터 체중 관리와 제2형 당뇨병 치료 적응증을 동시에 승인받았다. 임상 3상에서 체중 감소와 혈당 조절 개선이 확인됐으며, 유럽 외 주요 국가에서도 관련 적응증 승인이 진행 중이다. 릴리는 올해 말 유럽 내 출시를 목표로 하고 있다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31497",
+      "source_name": "더바이오",
+      "published_at": "2026-12-16T21:00:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    }
+  ],
+  "global": [],
+  "patent": [],
+  "telegram": false,
+  "publish_allowed": false,
+  "selected_count": {
+    "domestic": 15,
+    "global": 0
+  },
+  "note": "원문 확인이 완료되지 않은 기사는 별도 표시. 이 파일은 공개 데스크 보존용이며 텔레그램 자동발송을 의미하지 않는다."
+}
