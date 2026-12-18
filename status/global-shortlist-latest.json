@@ -1,404 +1,161 @@
 {
-  "total_input": 382,
-  "ranked_count": 46,
+  "total_input": 294,
+  "ranked_count": 21,
   "shortlist": [
     {
-      "title": "Alpha Tau Receives FDA Approval to Initiate First Alpha DaRT Clinical Trial for Recurrent Brain Metastases - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jU2dJVi1TcWhWZW1aREUzRjhtcUU1eDVnUmdPSEs2dHFRc052UTk0c2g1VE1KTVFGNFlvaHZTcGg3VGFmNGRzTkNqUkxDQTZZdDYw?oc=5",
-      "published_at": "Thu, 17 Dec 2026 15:12:37 GMT",
+      "title": "Alpha Tau Successfully Treats First Two Patients with Locally Recurrent Prostate Cancer Using Alpha DaRT® in its U.S. Multicenter ReFOCUS Clinical Trial - FirstWord Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iNUJWdlRMYUlCaVR4Z0szYUpScHdJYUI1TGJDdmdfS1ZXd21PTjZmWHExUzZXR1VzOGp0TWh4TmtCcXNReTFJWmFTZVllMUdKcGJr?oc=5",
+      "published_at": "Fri, 18 Dec 2026 18:25:25 GMT",
       "source": "FirstWord Pharma",
       "group": "GLOBAL",
       "verified_original": false,
       "timestamp_origin": "feed_or_index",
-      "score": 8,
+      "score": 4,
       "signals": [
-        "CLINICAL",
-        "REGULATORY"
+        "CLINICAL"
       ],
       "editorial_status": "DISCOVERY_READY",
       "original_url_verified": false
     },
     {
-      "title": "FDA rejects Praxis epilepsy drug over clinical trial concerns - The Pharma Letter",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVGlPQUFFSXZ6N29pYlZvU1dkelh4bFhPYjFfOHkxN1V4ZnppOEYyTjBhT0Nydzl0YkYzTW9OQngwd1ZBb09XRXl5OEpxM05YSm8wWTJTaXQ2TlJFT2VPRWt5N1pKUUVsS08xSWRzTkpfa2RxWjBLcWtpMXhLVDRNM0ZtY2dHLVEyazU3X0ljWllDNl94X1dSYzRXb1NEOTBHZF9BczFPaTA?oc=5",
-      "published_at": "Thu, 17 Dec 2026 11:07:16 GMT",
+      "title": "FDA Clears Enveda’s AI-Drafted IND for ENV-096, Its Fourth Asset to Enter Clinical Trials - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRDF6RjNRS1VDcV9zMVlGR2F6SXVNcU56WjZhb2RaRENjWHRvWDNVTkVwLTJyR0JMSDY5NllkMUZfd0lvMlRTNmZGRjRpRGs3SWtwOERUUEpMTUlwQkhwTGZmU2xiMnNyWUl3V3pMd08ybVVQN1AxbGJVVFJUdlNYX0MzYWp6c09Mdk5iUkNqNko2VXQ3ckZaU05RQUthblZRU2xzZmdnS2ZtdjNkeWVDelFXWkJSNzdEOXQ3QzRIczVDT01Vdmc?oc=5",
+      "published_at": "Fri, 18 Dec 2026 14:53:11 GMT",
+      "source": "BioSpace",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 4,
+      "signals": [
+        "CLINICAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer - U.S. Food and Drug Administration (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTzVjOUhBTjVjelVxOHhPLUt3NEhVUkRwOFo4N0JQSU5ZbGh3RlpoWEQzVXlDLXNjX3psQjVDZ0FNTUs5SHM4Y2FEaUxEdy1RSExheEJMOFBVcHh5Qk9TcW9sT09LcW9tUlpWTDFjS0pZVGNObi1mSFNzVWpobno3cDloaUE5N0FJT05wZUZhZjc3ZWZpRlZPaUxxWDhMQkZLdGhKVmlZVmRma1Y3aDRyMVlQLWxzNW01ZHlaeUVzb2s5bnVESG1ZRGhpdGduLVB1OG9nRkhTSXNMMmtJN1VLcTYtU1NBdw?oc=5",
+      "published_at": "Fri, 18 Dec 2026 16:00:00 GMT",
+      "source": "FDA Press Releases",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 4,
+      "signals": [
+        "CLINICAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "FDA proposes rule to speed up clinical trials, names participants in pilot program - STAT",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTGFQckF3RDhiVENHZFZ1eUowVGw4cWxGdW5GUE1iWFJDYTBqcl9QX1N5WnFnQm1MVjRKc3d0MjNqaE9kcFZvQjdOQk5oZWIxcnZXcWo0R0F3a2Nuc2llWFZScVdIUXpTczZOczBXaWZsY0lkbVRQbjF5dDRGQmFNSUNrRW1PQmJUSmc?oc=5",
+      "published_at": "Fri, 18 Dec 2026 17:27:45 GMT",
+      "source": "STAT",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 4,
+      "signals": [
+        "CLINICAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Faron Pharmaceuticals could have quicker route to drug approval, says Stifel - Proactive financial news",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPekVuTGVWYnB4Z1NLcllfa2N1VmNNaUJpcWlOOGwxWExsM0tGaUxMMHFreWFTdnJhN2tvYkIyLWZsVUdsU1Q2cjlEbEdkMHdFZy0yWG51Y0toNEtBTDFFRWh1MXJqQUxvMlVMcmItTFh5ei1EZ2lhVmtYTkNiZ3JhZ25QRlVvWDlkM2I1Mzl6MVd2R3FKM2FrbW40R181OFF1U01xUk1fRFE3MUhHaUtGb1VxbmFETmc0MEtqMzRLOWJHaE8wNDNhcDViTk1tM3BjUmRnREo3d1NHZGNsamU4?oc=5",
+      "published_at": "Fri, 18 Dec 2026 12:00:00 GMT",
       "source": "Global gap recovery",
       "group": "GLOBAL",
       "verified_original": false,
       "timestamp_origin": "feed_or_index",
-      "score": 8,
+      "score": 4,
       "signals": [
-        "CLINICAL",
         "REGULATORY"
       ],
       "editorial_status": "DISCOVERY_READY",
       "original_url_verified": false
     },
     {
-      "title": "Vyome Secures U.S. Patent for Novel Eye Drop Therapy Targeting Broader Ocular Inflammation in a Potential $20 Billion Market - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RaWxZZTFvN0hTUG8tT3RnSXVIc3I3OUZrenVsbko5eUt0QjdtUlhSamRfLW0xSnJkZjY2T3ppVl9oaWh2eEc3ZGxUdnQ3TExuSlg0?oc=5",
-      "published_at": "Thu, 17 Dec 2026 14:48:05 GMT",
+      "title": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options - STAT",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWVRkM2dDS3RxeC1vSm9JT1RNUXotcFQ3dmY0VXNRSnVfV0lBM2JqRkhQOGJEYVgwZ1R4ZHFlTzVqRXotMlBEZWQzclhlTDdWSlZPRXU1Y1lWZGZzUFV4V1l6NE9TZDN5SVdDcHJJUzNmNGgySjczdXpHMHFzek9WX0RVWHdnSjNfODAyV0xtSQ?oc=5",
+      "published_at": "Fri, 18 Dec 2026 09:33:12 GMT",
+      "source": "STAT",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 4,
+      "signals": [
+        "CLINICAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Positive Topline Results From a Randomised, Open-Label, Active-Controlled, Multi-Centre Phase III Clinical Trial of Becotatug (JMT101) in Combination With Irinotecan for the Treatment of Advanced Colorectal Cancer That Has Failed Standard Treatment in S - FirstWord Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aVm40OUo0WmNVRFpqbVdneTZWY08xeFRtRzQ0NlhiV0RWSngyM081a1FGQUFyMl83R0psRS1yNnhhWWNGZzAySjJMMmpKdzEtbE1n?oc=5",
+      "published_at": "Fri, 18 Dec 2026 18:25:25 GMT",
       "source": "FirstWord Pharma",
       "group": "GLOBAL",
       "verified_original": false,
       "timestamp_origin": "feed_or_index",
-      "score": 6,
+      "score": 4,
       "signals": [
-        "DEAL",
+        "CLINICAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "SCENESSE in vitiligo: CUV105 topline result - FirstWord Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYeDJteGpYZG9uX3dNUndiZkhqY19kd2tVb2dXYjBITE83ZkVndzdabFhiVDNCMVVkajkzejF0UzBhVDh1ZEtyZjZWOS1qQUZxYkZn?oc=5",
+      "published_at": "Fri, 18 Dec 2026 13:48:02 GMT",
+      "source": "FirstWord Pharma",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 4,
+      "signals": [
+        "CLINICAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Spotlight On: Top 10 clinical trials and tribulations of 2026 - FirstWord Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FZUZ6TDE4N0dYczZDQ0xxVGFzazJhZTYyQ3hmUWxySEpwTUhkNTdXdGJmQUU5Ylp4RTlHbnMxbkJyY2tSbU4xT2djYWlvRV9GdU9r?oc=5",
+      "published_at": "Fri, 18 Dec 2026 20:57:16 GMT",
+      "source": "FirstWord Pharma",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 4,
+      "signals": [
+        "CLINICAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Apple convinces US judge to cut $110.7 million patent verdict to $2 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWjVMaDVPdFBKY001dUt5ZGR0WVhZQnpDME1fUGZuSEtZSDBQZVN3TklUM2ZtMzhwTTlTTGhkeVNxdV9xSVFuOFI4T0V4VHVfbExVLVdYbmQxT1VxRmNvNFdtQzd2cDZjWFZjV1kxQ0tQRGZiNnNhRV9NaDA0T1dwTDJtVGpBTnVTQ2tjRkhoeDhYcEFuRS03MWdnNmRrUUJvbXlNX2VFMFRJcDNPNHh5aU5IWlk?oc=5",
+      "published_at": "Fri, 18 Dec 2026 15:32:52 GMT",
+      "source": "Reuters",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
         "IP"
       ],
       "editorial_status": "DISCOVERY_READY",
       "original_url_verified": false
     },
     {
-      "title": "Airfield Bio lands $285M to steer bispecific through Phase II for COPD - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSNmU5b2x3aWRPbDg4d09JbjdBMG95S3pUQjBWUmFDVXk2UXh6RWtJWXNGQUpLS3BiZWlKd1pkdVBZcEtqUFFZaDNmNlJjNVhyUlFR?oc=5",
-      "published_at": "Thu, 17 Dec 2026 18:22:30 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "CLINICAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Aura Biosciences (AURA) Names Michael Goldstein To Board Ahead Of Bel-Sar Phase 3 Readout - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFBiV2JFVFhNYmR2MVNDT3JIeXhkMEFZLU92TE5CQ29oZFNsbXJTcnduNGZTT0thNWNpV2V5OW81NUJZRGl6VzNJT2FGUlpua1JBUGM4ei03dDFOQlFFVjEtV1pkNkY4Q1Y0REp4ZVRfMk5XTlVEaTN1YzRmRnVfVnJnc3FNaHo4UXlFNkNDdU15VDRhR2RfRUdsOFFINm4wWXBrbUpFOHlaVGtoRlh1bWhlbw?oc=5",
-      "published_at": "Thu, 17 Dec 2026 08:11:00 GMT",
-      "source": "Global gap recovery",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "CLINICAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Elion’s antifungal for HIV-related infections scores in phase 2b - Fierce Biotech",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQTNJMXNiLVI5TFFsT1BUbGk1SU5MOU5iQV9mZTNQdmFSM3BEbFVwdHhRajFMNElsTDRRNElCY0RrTUxUanRlOEp1cnBEUE53UU4zekZXR1hqWTltS3gwS1luWnFhN2tGTDdBRndJOV80Ymt1UDR1ckt2OGxHV2lhVElYSkFadnpaaHY1ZjZVeTZmTU1MRENXa1B3?oc=5",
-      "published_at": "Thu, 17 Dec 2026 14:37:37 GMT",
-      "source": "Fierce Biotech",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "CLINICAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Envoy Medical Enters Final Phase of Pivotal Clinical Trial as Final Cohort Begins 12-Month Endpoint Visits - BioSpace",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeDlYN205QmFLcElqSTBOMXY5S3hKTGNDTDNpajV6RlFCOE1XTnR3eDZINmZHNEY1NUtCdDlSbjdzWGZ5WkNTcVJCcEMySzZpa2Y3YldVcmxoRnJEeWZIeDRjYVZDbk1acERTNFB5cTlyZWJSZDlrU2dnalk5dVlZX3pWc2dWS1Y4YzFYX1ItcFR5TnZEQ09RT1JUTzd2Y0l6dEY5eXpWSkQwYkpWQXhqMUxSVzNyelhzdG15aGFsLXBWNWVDSnNnbG5NcERYZm5keGc0SlZjZWNadkxXSk4w?oc=5",
-      "published_at": "Thu, 17 Dec 2026 17:09:32 GMT",
-      "source": "BioSpace",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "CLINICAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "FDA approves next-generation weight loss treatment from Novo Nordisk - STAT",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOHVSZ1ZLLU03LU92bE4xamlIYUJ1LS1pdDVDVkFlUUkxVEoxZFJhZjBpNWR1RUI0MmVPT0tBV3VFSEdLR1ZJYWFvMWZwMUpfMG5URWR2Ym5yc1cxOER6dUNxSWNVa2FlNlpFazlRT2RkOUVmUTAzbkF1ejIxbWNpaGVCelhJQldlSWtLV3QtU1hoNzQ?oc=5",
-      "published_at": "Thu, 17 Dec 2026 22:23:18 GMT",
-      "source": "STAT",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "REGULATORY"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "FutureGen Announces Late-Breaking Rapid Oral Presentation of Pivotal Phase 3 FULGENT Study Data for Gaspantatug (FG-M108) in First-Line G/GEJ Adenocarcinoma at the 2027 ASCO Gastrointestinal Cancers Symposium - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xWm4tQjNENkZxUHBtU3M5UU9GNE9jM21jenpDeUpCMnMyRlJaLXBjOUl2VE4zWi0wZEUtWFBXTVFfMUhMb0M0RmlXaGFOVy04XzNr?oc=5",
-      "published_at": "Thu, 17 Dec 2026 14:46:32 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "CLINICAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "J&J-backed Airfield Bio lands $285M series A ahead of phase 2 flight for COPD bispecific - Fierce Biotech",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQWxxb20tZkRwczFnWVFHc2VpSUdxMXRRMHZ6alVhcGl2dWdkY2JNU2lVQWNaeU1BRnVpX18yWEtheTRuOEsxMDJJb0p3dV95clhBSjA5allxd3Q3X3YwWVdoTFFIbXowSUtNcHEyWndPU2VNeTdEcUxhUnVnUTNzV2k5RGxPN3hwc2k0TXNTWWZpUFBKMjkyY3lFdXp0d3VmeDMxTjVkdw?oc=5",
-      "published_at": "Thu, 17 Dec 2026 12:00:00 GMT",
-      "source": "Fierce Biotech",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "CLINICAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "JJP Biologics Receives Clinical Trial Approval for Phase 2a Basket Trial of Nebaprubart for Immune-Mediated Kidney Diseases - BioSpace",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbG1DU2RMWHlTbVpHWkFUeU16V1NVQzBuSm9GSFo4LVVEM2FDUXFiRlAwNHZGNV9xc1RQMlVjQXM0a0QtT1FKU2ZpeTVRa1J4bzZxbmVGUlFhc3lCblJNTUVrcXVnWm1tYnRYUzFkc01Edzc2c2phVWh4dHdwcDdacXJYWmxxTXhCcDQxWl9KWEs4Uk41enZUVGNMWHN5MlJ5anZlZTdIQmpvcDFxb0t0Q09NeUI2NFhibGNDV2ZFRzNzQkwtSW94bmN0Q0NObUUxU0lHdzRtOGZFRDZyU19XUmF3cU04eHN1aTRGeVpTNDlJeldUV2c?oc=5",
-      "published_at": "Thu, 17 Dec 2026 09:35:48 GMT",
-      "source": "BioSpace",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "CLINICAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Medicus Pharma Selected to Deliver SkinJect® Phase 2 Abstract Oral Presentation at the 2027 AAD Annual Meeting - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02cjlYbXc4V3BSZUI4QUtvOGhqMlY2THRJWTFpQW9Pdi1BNUhPbjlXeVNQWWxwX0VWS1F5WmJxLUJCYUw3X1NJX3RLdjB3VWN5cEJJ?oc=5",
-      "published_at": "Thu, 17 Dec 2026 20:32:00 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "CLINICAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Novartis eyes adolescent chronic hives label for Rhapsido with new Phase III data - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHMS1FMDRhazZuVHBReV9FRDYwY3FuZEtDOExBUERwZnd3N0N1T052Wk5ESDF2aDVadkQ3bHduU3NtRnpGb0RMSjRXMGdCb1pMOUdv?oc=5",
-      "published_at": "Thu, 17 Dec 2026 12:51:32 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "CLINICAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Novartis eyes broader frontier for Rhapsido in CSU after phase 3 win in teens - Fierce Pharma",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaXdCZ3V1ckluRFBtZE9BbDk3LW4zVnplc0dyNldud1QtWHBTR016aHFMVjY5aUdOTmRxRXppdWRHZWg3OEFVMXIyWF84U0xBRHQ2OUVYTHdkLXE2ZzAySm1wOEFzNXIzYWYxRlVWMnNwV3hfSlFtUGxYRGRySExyV3FMR2FraUhOT1VPYklxdWVGUWdSNWlDQUhPWTh1RFd6LWg4cEhn?oc=5",
-      "published_at": "Thu, 17 Dec 2026 15:26:30 GMT",
-      "source": "Fierce Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "CLINICAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Paradromics Receives FDA Approval to Remove Wheelchair Dependency Requirement for Connexus® Brain-Computer Interface Clinical Study - BioSpace",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPaTZMZXp5anlibHEzYUxZZE92MGVNVnBvQlFkVE1KZHdiZ2t5Y1Nkc0xqbXY1QlZwcGVrRWhQdVhmRjFmQmo2QnBTdDY2Vm1VOXdmVlVhY2ZCQm80TEMxeFNpNkczM3V3OF8xaE5xZjRVNk1fV2xaLXFwTktuQ29pbjNmWlkwMVJLczE2R3hvYzJadlNUQjVVUTFtLU1FdXI5Y2RZTVByalE3aW1vM29HNThTdllmaDJSUFdJbzJVNkpSRjFPSGREMWxFcnRBaWVXcUFGT3Rlb3pnTXV3MDBCRFhGSGxzaXNTVzNBU0ZocUVJR1RkQVRnWlEyMFMtSXc?oc=5",
-      "published_at": "Thu, 17 Dec 2026 14:36:16 GMT",
-      "source": "BioSpace",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "REGULATORY"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Pharmalittle: We're reading about mRNA cancer vaccine results, betting on clinical trials, and more - STAT",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ0xSM1dVTEdvR3BqeHhMT1NFa29EM1pwYVMtRmdQMkNEQml4VEloUWlReFBLYmJFNC1BVG04MndiVDR6RmxMTmRwY2FxVVVmLVNoakFOTDFRU0o0ODlzcUlKSVpjY3NLbjgzNDN4aFJZaFdtNE15VUEtUEVrZG5TV0hUM3dTa2pTRXJablFER3RDTUp6VUlnS29oOU1zY1R4aHc4SnpLYnd4b05XYmc?oc=5",
-      "published_at": "Thu, 17 Dec 2026 14:37:23 GMT",
-      "source": "STAT",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "CLINICAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "SYS6070 Injection (Bispecific Antibody) Obtains Clinical Trial Approval in China - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiUks5dEZwVTNnYzI5Zk9rOWNHaTRKTjNIODl0R01UNUN0bnROVnY0SzdVYXQ0MXczbjhiZXAxMDd2SHpmTk90WXZWbUV3NmVrT3o4?oc=5",
-      "published_at": "Thu, 17 Dec 2026 18:23:50 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "CLINICAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Solstice Oncology Doses First Patient in Phase 2 Trial of Porustobart in Combination with Pembrolizumab for Neoadjuvant Treatment of MSS Colon Cancer - BioSpace",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNOWxBc3V3SEZwbnhjVDFDQzcyMG5wWWo0aWhZNFNIYXVuV2FoQjJYQ0dibzJzUUJsLWJGV2c5VkxFMDEwalRWYXpTTERBRkFZdlFLX2poVFJ1UGI4VEtXb3Z1aVIxTXNRV0UzNFM1MkxNT0QzQXlKa2p6UVlZY3dTRHVPWVpzRnB2YkRTa2FGUEt6blpUdHo4SXdYeldlbzBqdmp0c1g2Q0RPNzdVcVU4YmdGdG1YV0I3SnRnN2p4NWp0c0J2VXR1aGNRZmxGa194NjRadlNCZThHVElCcTVOYllzWFJ2cE9uOWFVUHd0S29iVFJEb3o1M2pwbkhrUHJnVHRGakdPZVBCcFVrNkNjUUNQazd6Y2hy?oc=5",
-      "published_at": "Thu, 17 Dec 2026 13:38:07 GMT",
-      "source": "BioSpace",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "CLINICAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "ASH Honors LTBR CAR T Cell Study Exclusively Licensed to OverT Bio; Company to Present Solid Tumor Data at Two Keystone Symposia - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KWU0xeVNFbWh5eEZwN2NYRXN4ck5DYnV5Mk9iQ2llblVWYm05ZWdoY1BFdnBEazZYMS15U3dnUnY5QlFzWXFSM2NkQ0ZCMDlDclZB?oc=5",
-      "published_at": "Thu, 17 Dec 2026 18:22:31 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "ASH: Simcere’s Trispecific T-Cell Engager Has Competitive Safety In Multiple Myeloma - Scrip",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdnhwLXVnb0tEZzkySjVyOE83UmVvNDFIZ3JTOVZRQjhIeDJwdWpQWGlUWTYzTHNOOEJsNk8tX1ZYRE8wdVN3b3ZISUFCeVl1VXRvQVRlX2prN3hKelozSExlMTVCWFltaW1YSXRpbXNEbnZ6cVVrTzdOU2QxbnlOMnNnbFh6QkNNS1RCeHZFT1VXNlBVZVBrZEF0NVh1U2puSHJsRno0dE9uZ2s1LWdTQTg3UnZld3pYa2FwUWVOaTJNekprRldEMWRrRzU2RFZmaUdQcHMyNktzQkQwUXpjTW9CNlRhSWNvRExVdHQxLVBSZ2Fn?oc=5",
-      "published_at": "Thu, 17 Dec 2026 08:23:03 GMT",
-      "source": "Scrip/Pink Sheet",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "SAFETY"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "AVRX: Avere (formerly NextCure) closed reverse merger Dec 11, 2026... - Quantisnow",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeXg3NndMMnlDRjdvOFVUOWJ4NFEwekxGeEVWSFpvZldwRTR4R3BpcG9wSS1sVEs4TzBtVFJ4TnVjRnkxczNPNDhmUG1wR1NSTldRb1Eta2xtMkRoM1phbEh0aWlKbC10TkRnVi1RVzFtQ3VyblhfYlZkcUFqUzVodHRwaGRiRWpUNkxHQ05iay1FaEVWNHZqbjdhc2pzQQ?oc=5",
-      "published_at": "Thu, 17 Dec 2026 13:29:17 GMT",
-      "source": "Global gap recovery",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Airfield takes off with $285M, I&I bispecific licensed from China biotech - BioSpace",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQjdTQjhVM2pWbmMzY0VTdTVtZ2JsY3U5RlBINElIVng1REswNjMxVTdfeUJqcFZzNXBlVXJIajRMb2FLeGxBZGVKeDg0M3djY2Q4Y21WQ1VnR2ZJZzlKaldwdTlHdkNDOEhLT3plMzVUWHZPZnlnUmM0VExNd0ZDeFJkZ1g5bkpFaHA3X0FFOVZDSzNYYV9mU0N5dGplTU1MNjVobmQ0SHg?oc=5",
-      "published_at": "Thu, 17 Dec 2026 15:06:00 GMT",
-      "source": "BioSpace",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Aytu BioPharma Announces Expiration of Tender Offer and Completion of Acquisition by Rosemont Pharmaceuticals - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VcktPZ0h5bXFMLVRUU3JhM18tYVZ1Vkk3UlRCRkdkVF9uOEo5VnZHenlxQnExUTNnLUFWdlpodHJmMWpzT1pJMU42S2ZoLWF4LTJn?oc=5",
-      "published_at": "Thu, 17 Dec 2026 14:38:44 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Basilea announces in-licensing of a preclinical program for a novel broad-spectrum antibiotic from Oxford Drug Design with related funding by CARB-X - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEdF9WV1FsZ0oxNXRBaVUtYkZxNmVaVVJ4Z0ZRV2w3OWVUZkFPUk9FMU5XNXVucUxDSFl6U1NGbEp5MG1IZ1lrdWk0eGZxZmtINS1V?oc=5",
-      "published_at": "Thu, 17 Dec 2026 10:22:08 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Biocodex Acquires Spasfon, Vogalène, and Vogalib From Teva Santé - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ManJta0piODlUbnUtYjRmQkx3cGFBZHBYZmpJSkJMWldmM3pwMjVic1NjS2xudmdTRzRjQmlZQ0xtSlVZR0JYODFVcTdnc1ptTnhV?oc=5",
-      "published_at": "Thu, 17 Dec 2026 17:23:14 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Contract Research Organization Market to Reach USD 175.84 Billion by 2033 at 9.8% CAGR | Coherent Market Insights - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPa25FLUF0QWh6aXAtWlhwc2FxY284N2MtUHFJaGNxNXJDNkpvNng0QlUxOURFRHVUQ0syX0xHakVBZmwxaFN5ZV9ZSnFQVnNpT2hSdm91Nk1SRDZpcktfd2FkbkR0SWx4VnZGS3lkY1hpcFpXRXFZZmxkUmw0TlJVbVZIaWVlbGMzYXZRczdqN2tvODBrTVJraHJXNnZsbFZNR09URE8zLTJpMWNua2xOSHQ2QkVfWE9TM2gtNEJsQlAtQW1FLVhEUnRPZ09tai1kdWRkOTFiamRjNEI4ODh6N2dkM2E5TFg3WEdnMVBDMXpXNmw3MmhtU2dhaFVrbkhISWJJUjNVaEZKRjNOa3IyRkZiZ3hIV0p6UVE?oc=5",
-      "published_at": "Thu, 17 Dec 2026 11:44:00 GMT",
-      "source": "Global gap recovery",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQenpuWXExX2RVeWNHaXpPSmtHc0ZSZ01VX0VrZmdiajZFVUFHVnhOV3hTRkNuT1IxOS1yUzdhWHJOSTVBSWNKRmZLWmZMQzZYLXpPY0JpRnNwbWtYOW5qZl9aSmFWY2JwZ21Kb1h3VXQxVkM0eWpjWktkMVJKcUV4Y1lnWXJ6d19hWU9hX1VIajgtZmgyRWtaQWNUQWVBSGI2TFR3OUtuTDVDRU1vVHVTTjMxNkZ6SEV1WnRiVWlVMXlIWUl3ZWpFSTRJTVI?oc=5",
-      "published_at": "Thu, 17 Dec 2026 15:37:18 GMT",
+      "title": "Canada to commit $250 billion in India investments under trade deal, minister says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbG9SX1lYVE56T0lFU3U2VWRUSWJfLUVsVXBGUThCTTNLVGtuS294S0FQQU4yNEZ0clhFVkZxRXdqbkVKdEVYckI4U3FzSGpicms5WnlJbW9xM1k1bTgwRll0Qi1NWlpXM0t3a29HWUxYUGVzMVg3cl9MSjBJeUk3aHhHNnZ2bnpHaHBFV3l6SHJORVVYUjhFalYtRGF1MEpaT3E5MFZQSGdCVFlqZUE?oc=5",
+      "published_at": "Fri, 18 Dec 2026 13:52:06 GMT",
       "source": "Reuters",
       "group": "GLOBAL",
       "verified_original": false,
@@ -411,9 +168,99 @@
       "original_url_verified": false
     },
     {
-      "title": "Editas Medicine Announces Beam Therapeutics’ Exercise of Cas9 Patent Option - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xbDhuaUtPcjVsUC0tTEl4ZWxOZVpXMUhqdldPWU1VN3pIM3M3NkM5MjIzak5LX2dpQlZzWDYxazRrSmtnME9uUVY2LUtBVnFRakow?oc=5",
-      "published_at": "Thu, 17 Dec 2026 13:49:00 GMT",
+      "title": "Climb Bio amends licensing deal with Cancer Research Technology - FirstWord Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QVGs1d2QtUWxGc0psWTdKTzlPaUp6UThTUEhHZzZ1NThXTy1zdUlEVHNQbmFBWmxMWDhaOEVnZDFxdEcwLU1fWXA3R1hmYUFmMzNz?oc=5",
+      "published_at": "Fri, 18 Dec 2026 14:11:10 GMT",
+      "source": "FirstWord Pharma",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "DEAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "EXCLUSIVE: India weighs $3.6 billion plan to get airlines buy locally made smaller jets - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZlM3TlduTWIwRUFvN0VxUkRvX3E4eXpmdnBLcjJ0UGpkdmFFNnVROWxQZFpRLVJybjVtWlJyOWtYM2E4QVJISlh1T2UycEFoeGRoNThaYVFwazBGNGowS0ZBQkZDSHY3TFQyRWw1WVpEREk0dm53bGQ1T2trV0xYN3VGX3JKa3ZUa2ItclgzOUlkN2tVbGpPLVEwTmpzLVEwMDlVNzdHOWU0ZTRndF9MbF9hdThvRmFIZklj?oc=5",
+      "published_at": "Fri, 18 Dec 2026 12:37:49 GMT",
+      "source": "Reuters",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "DEAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Ford recalls more than 343,100 Mustangs in the US over airbag deployment issue, NHTSA says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbFduREtlOUc3N3FiWjJ4V0Q0cl95QmlWd0EzQXZmVjVRaFdTY3BJQ0l0X2Y5Q2IweHdmd0pscFhoMUJUbnFoYzM2NGxlYUdPT0tJVElCSDZPNmhKRjdxaFZVWVkwSWI1TDNWNUQwdnljM2JJclhOaFZvSUNmTFR5Q3ZyNXM1a2h3Q3Y4dzc5c2gxM2E5SDhXd1Q3TS1ueXh0Q3Vham5pcFh5LS0wUkM4LXZ2NzNkQWozMG9JZThCZXFjMmY5NXM4Zg?oc=5",
+      "published_at": "Fri, 18 Dec 2026 16:50:09 GMT",
+      "source": "Reuters",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "SAFETY"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Jupiter Neurosciences Announces Acquisition of Vibes Therapeutics and Concurrent Oversubscribed $80 Million Private Placement to Advance VBX-101 in Multiple High-Value Autoimmune Conditions - FirstWord Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sTDFDSXhBSTVUN3AzdXZlREk0NFB3WjVtSWdjQWVrcTZFdHRnZWQtS1dVWkNENlRNNlZpZWVLN2FrX0wwQkpEaVdDOUx6Zm5uWlVV?oc=5",
+      "published_at": "Fri, 18 Dec 2026 18:25:27 GMT",
+      "source": "FirstWord Pharma",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "DEAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFBRLVIyUTU5LVM5blZGWDUxNWpyUHFSQ3p0bmlMV2FWSFM2aDE4ZUlncjczRDM3dHN5TVhhREtDdnhlWm1vQ3ljcDdpVy1YNkdoWlIwTklReEV4RWx5U1hpclZQOGVTVVZhMTQ4RUoybHhTc2puTEhsZGc0TXdUNjdqYlY0djVnN08zTlJ3enhVV1dZdEt1UW9nendnbGtSSjRtbXZHSkpCR0V3M3gwT2dFOG9pWGlzakp5Yg?oc=5",
+      "published_at": "Fri, 18 Dec 2026 17:10:31 GMT",
+      "source": "Reuters",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "SAFETY"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Nobel Laureate Dr. Steve Chu’s Catharos Raises $68 Million and Acquires Flux XII to Engineer Carbon Capture for Commercial Deployment - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPbUxEXzVCa2JHX3FWRDdJejY2SjFGNmMxMTJfNUo1OW5qNURfWm5fcDJjdHF5b3BEVzRiVzFfNll1V1lKLW1ta016R0dINEw3SU9wZWE5T0R5b3dUdnhrUEZ5RXVKLXp1QWdHNFR1ekhUQjVnRWh0alhOSkJCNzhBNEowa1JBN2l4blVHZzBlVmlCdU5BWWZqQWh6WVpDaTFLQjN6YllQUVJaWE5lU0xySlpjSlpOZzBPLWxhaFBIUXBoX194dFJlWU9rZllPNmxCeTdmVkhaVGRYVzRzbE5DQUNZU0oxSlFvbjlFSEZHdVVpbWtCY3V3RkFzWmZmSWM?oc=5",
+      "published_at": "Fri, 18 Dec 2026 13:54:58 GMT",
+      "source": "BioSpace",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "DEAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "The Biosimilars Forum Urges Senate to Reject Misinformation on Section 603 and Pass the Year-End Healthcare Package - FirstWord Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6anQ5SmhJc0JCY0dpTVN0UTZQdVVhXzJGSGxEUjJJeWplNFlKa2JHamo4aXE5QWhzS1hlb0RsWlJzVUltQW1XVHh2RXV0cDFNSll3?oc=5",
+      "published_at": "Fri, 18 Dec 2026 18:25:27 GMT",
       "source": "FirstWord Pharma",
       "group": "GLOBAL",
       "verified_original": false,
@@ -426,9 +273,24 @@
       "original_url_verified": false
     },
     {
-      "title": "Eli Lilly bets on oncology with $20 billion in deals this year - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMk9zMklWcGw1clhPUG5PUXVVSFcxMXJYZE9KSHJFc3JvTWpYMWxobnl3X2FhLWk3M1VfM0E4SlRHZnhIVXAtb1pRQ21WVUdKRWkwLUlxdDdnMlBnZ3cwaHl1NUdxbG5xeFR2eEZyZ0l4UWNCMS01dGF3enZrMXBBUFBhS0J0TC1SZjEzUEx5SkVaU2JmR2ZxM29xdktlLVctSkFiMk9oLTgydWRlMEFWdA?oc=5",
-      "published_at": "Thu, 17 Dec 2026 19:35:46 GMT",
+      "title": "UK dealmaking at highest since 2021 on multibillion-dollar foreign takeovers - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWWJFX3F3SkZrSm52OFFPb3d1MVFjc0J4UTlqUGUyOXJKNW8xRVV6aTVxeWF6WGFNejRqLVpTcHV3TGU4MjhMT0FEOUlJUmJoUFVYeWtUNk41R3B2czlacTZURGszS3c5aE9KaFB0SC1GdV9rUmpjR0NPRk56UzVjUmZnajVVd1ZnZG5fd1lGb2NKeGxiV2dBRXFjM2FwTE1ZZnRRajM3SERvZEVlUldJb3BRVHZKSmlOWjdKbGxlb0h1dUFD?oc=5",
+      "published_at": "Fri, 18 Dec 2026 16:36:10 GMT",
+      "source": "Reuters",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "DEAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Werewolf (HOWL) Sets 1-For-16 Reverse Stock Split Ahead Of Proposed Ambros Merger - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUG0td01EOFlOazdqbGRTQTFTc1kxdVUyS2lIbDFqWXdmY2xfeUl1bXhwWWc1WkE4VXJhblpDaWszNkNhUEZtdU1WaW04TUgwSTk4T2xwUFpQT2V6MThmYkg4Vld3SVZac1lsWDdBTEVYeTRWOGZyX3BlazdrU3lldHo2ajlZN0hDNGRFd2VMNFRTYTR1SUN3X2x4ZXVqcWd5cHBCbnJYTQ?oc=5",
+      "published_at": "Fri, 18 Dec 2026 15:15:00 GMT",
       "source": "Global gap recovery",
       "group": "GLOBAL",
       "verified_original": false,
@@ -441,16 +303,16 @@
       "original_url_verified": false
     },
     {
-      "title": "Formycon Claims First Health Canada Acceptance For A Keytruda Biosimilar - insights.citeline.com",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSUJOMmdhTEIzdmpRbktPeGgtYmRFdTNQWVotc2d3LVJwaFJTZ2xRUzZNcGViZll2LXoyWHVqeDZDT1RYLXNvMTFfcnExOERBVmltSFBQanVESlZPZEhsRC1VTXdOb19EWWotVG10aUFMWXlIcEhXRlVneUNkTjJfQWxFUEJPc2JJckMtdUhZcE9ZWmFMV096aWI3N0ZKR0o0c2ViM004RzlCTkY2YjNaQXhoSE9uX0RpU0hMaW4wbUZvaVoyaTFkRzJUT2djR2JPNDRNTXUzUTQ5NVlkdkJWTEU0YWV5TzZGZ2NkZnJWZGNFUno4SzF1THVGZ1N2QQ?oc=5",
-      "published_at": "Thu, 17 Dec 2026 13:36:52 GMT",
-      "source": "Scrip/Pink Sheet",
+      "title": "Yellow Cake and SPUT in talks to create $10 billion uranium fund - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVkwzRUF5SDEtN0Rrbnlselc2UVpqQWVlY042MUxLRDBfQkVqOGdmV040YkVpVXhXeTFZbjU4b3drc3VXLUwtb19WTlFmQnhIUk9WZVFSallRSVpxMGJMWkxFQnplTmJnQ2NnMFlHSFFKZjJacnRiWGpkeVdWdnhHVGdLN3VWOEllZVpYOUUxdGVTbXhidnk4LTZ1LUZKWHFTalRUdTdEZmdVeXYxbElfbFFYLTVPTVU?oc=5",
+      "published_at": "Fri, 18 Dec 2026 16:49:43 GMT",
+      "source": "Reuters",
       "group": "GLOBAL",
       "verified_original": false,
       "timestamp_origin": "feed_or_index",
       "score": 3,
       "signals": [
-        "IP"
+        "DEAL"
       ],
       "editorial_status": "DISCOVERY_READY",
       "original_url_verified": false
