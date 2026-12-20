@@ -1,0 +1,75 @@
+{
+  "schema_version": "briefing-editorial-v1",
+  "date": "2026-12-20",
+  "timezone": "Asia/Seoul",
+  "status": "editorial-selected",
+  "generated_by": "daily-editorial-snapshot-v3",
+  "editorial_scope": "중요 기사만 선별한 자동 브리핑. 주말도 최소 건수 없음",
+  "test_run": false,
+  "domestic": [
+    {
+      "title": "\"中바이오 무섭게 급성장\"...인구 대국 임상 데이터 '압도적 성과' - 머니투데이",
+      "summary": "(제목 기준·원문 미검증) 중국 바이오산업이 빠르게 성장하며 방대한 임상데이터를 바탕으로 압도적인 성과를 내고 있다. 글로벌 바이오 경쟁에 중요한 변수로 떠오른 상황이다.",
+      "source": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xdnMzUm1hVzJjU2FEQ2NKNUN5S1VEN1QwcUl1cGhCVHhMT19uVm9odkp5WWl0ZEdxajg1S2JqZmNjWlJXSGVjZmpwbmlJN1N1eC04ZWhhUmtXX2RqUkdoMlA4RDRGaHI0NFHSAW9BVV95cUxQWUM1SzFNeThHVjQwNHpDRVg3bmdMQ21IeEczNE5uS3piWmo2T2R5cXRqV1dyQjRuRmhjZTJXZ1VLVFl4eHpFYnhxaGl6TkNiNEpoQTVLbnhuQXBES3VBTmsyb0ZJYUJwZjNVX2ZQcms?oc=5",
+      "source_name": "머니투데이",
+      "published_at": "2026-12-19T21:00:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "위암 재발 위험 낮춘 '임핀지', 급여 확대는 과제 - 데일리팜",
+      "summary": "(제목 기준·원문 미검증) 면역항암제 임핀지가 위암 재발 위험을 낮추는 효과를 보였으나, 급여 확대에 대한 과제가 남아있다. 치료 접근성 향상을 위한 정책적 관심이 요구된다.",
+      "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwNDlwbzQ3SkIycl9fVVEtbjJHd2FjUGd4bTVwVnYyMXhYRFhhYl9BTi12X3FKbDBUNkFqeU5BVG9BdmdIQ0VROFg0S1ZmMnRDU2lN?oc=5",
+      "source_name": "데일리팜",
+      "published_at": "2026-12-19T14:24:10+00:00",
+      "tag": "약가·급여",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "차세대 MASH 신약개발 경쟁…염증·섬유화 개선 타깃 - 데일리팜",
+      "summary": "(제목 기준·원문 미검증) 차세대 MASH(지방간염) 신약개발 경쟁이 치열하다. 염증과 섬유화 개선을 목표로 한 신약들이 임상 진전에 주목받고 있다.",
+      "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zckFwUkY2Rk5nY2FJS3lZd0ozTll2SUZ3eVhfeGZreEZiV1MtZ1hxa2RhdTZLcXZLMG9xeW9nMUtPbF9wN2x1X2ZZNXZQZHJPUkhj?oc=5",
+      "source_name": "데일리팜",
+      "published_at": "2026-12-19T13:52:21+00:00",
+      "tag": "신약·임상",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "SK바이오팜, 3분기 영업익 1163억…미국 직판 성과 가시화 - 데일리팜",
+      "summary": "(제목 기준·원문 미검증) SK바이오팜이 3분기 영업이익 1163억 원을 기록하며, 미국 직접 판매 성과가 가시화되고 있음을 보여줬다. 글로벌 시장 진출 확대가 긍정적으로 평가된다.",
+      "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HczRFNmRUdTkxR2ZmbjFILUl2QU1lakFMeXNoY245LWZsR1libkJYMkdSaXJnSnpOQjlSRy00akFyclM3aW5namF2TVl2OFNVNElj?oc=5",
+      "source_name": "데일리팜",
+      "published_at": "2026-12-19T12:15:50+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "현대바이오, '페니트리움' 24명 대상 '소규모 치료목적 사용승인' 신청 - 머니투데이",
+      "summary": "(제목 기준·원문 미검증) 현대바이오가 중증 환자 24명을 대상으로 하는 신약 '페니트리움'의 소규모 치료목적 사용승인을 신청했다. 신속한 환자 치료 기회 확대가 기대된다.",
+      "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZbTBTXzBnZGdmR3BnTU9UWHhHR1FHekFTR0VEdnl4UEZhZm9MYlU3Mi12UVFVcWNGdms5Znhha3ZQUjlRaHViemE1eE9tQmNvXzYzaGdneTFsREhuX256alNFWmk3OGxi0gFuQVVfeXFMT1VSdExkbnBEVzA3dHBwa2dRU012bjN5OUVxbWZiOE90a21aVTV1dTduUzVtc2hIaHhRMmRxaVoxOUhxOGtobWpnXzd3eDU1dWpFNVY1ZHplZ3lITi1Zbm5TRThvdzQ3RHVrYldLYXc?oc=5",
+      "source_name": "머니투데이",
+      "published_at": "2026-12-19T03:06:01+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    }
+  ],
+  "global": [],
+  "patent": [],
+  "telegram": false,
+  "publish_allowed": false,
+  "selected_count": {
+    "domestic": 5,
+    "global": 0
+  },
+  "note": "원문 확인이 완료되지 않은 기사는 별도 표시. 이 파일은 공개 데스크 보존용이며 텔레그램 자동발송을 의미하지 않는다."
+}
