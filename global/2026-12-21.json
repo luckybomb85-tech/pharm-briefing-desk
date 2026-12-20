@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-21",
+  "status": "discovery-only",
+  "items": [
+    {
+      "title": "\"임상시험 핫스팟을 확보하기 위한 라틴 아메리카의 공급망 마스터링\" - Fierce Pharma",
+      "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oZ1hZbHlzbF9mcmpHdXlXenhGX3paS2xxWGNPN3k3dzVHRmpsdU1KMC1TMjQyM0w4d09DOGRteUR5bFFrUlhQcWdoWEw5MmNKalZSTEpXVDc5eGdGVk0yV1lwZDcwR05jWEhZZm9Pa0pxaW8?oc=5",
+      "source_name": "Fierce Pharma",
+      "published_at": "Sun, 20 Dec 2026 14:51:06 GMT",
+      "tag": "CLINICAL",
+      "summary": "해외 기사 제목을 자동 번역한 취재 후보입니다. 원문 내용과 핵심 사실은 검증되지 않았습니다.",
+      "discovery_only": true,
+      "original_title": "\"Mastering Latin America's Supply Chains to Unlock a Clinical Trials Hotspot\" - Fierce Pharma"
+    },
+    {
+      "title": "에어 인디아, 안전에 중요한 비행기 부품 도난 혐의로 직원 경찰에 고소 - Reuters",
+      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaUR6bVItMEJWT3VCcExBcS1mclZUdHZhR2ZZNXhfWjVSLUlVSnNWXy1oY3hzVU9TWnUxVlNEY25YdkdYdF9aSDE1QVE2OENvOXF4NEs1Rmt3V2hMWGNCUTlKWjJhZkFMWENYSXlrQVJ4eXRpZVlfVUQ2S2ZSUjdtZHFubUhxR2YwRVB3Qzd3QnNfRUxRMGtyNUhUTkZFbElOTTJSQnFPNWhBMHJVZFRvZTZNemYyYTRhY3hzcXRFa3E5Q1hPR3c?oc=5",
+      "source_name": "Reuters",
+      "published_at": "Sun, 20 Dec 2026 10:44:08 GMT",
+      "tag": "SAFETY",
+      "summary": "해외 기사 제목을 자동 번역한 취재 후보입니다. 원문 내용과 핵심 사실은 검증되지 않았습니다.",
+      "discovery_only": true,
+      "original_title": "Air India files police complaint against staff over theft of safety-critical plane parts - Reuters"
+    },
+    {
+      "title": "우크라이나는 2027년 예산을 위해 캐나다로부터 31억 5천만 달러를 확보했다고 Zelenskiy는 말했습니다 - Reuters",
+      "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPREdqeWlsRi1XbGVkQTIxMlpNSGM0eFV5ZU9BbTdTakJZVnVsa093RDlBSFZETkdJRnQtSWpPajhFMXlIa1ExeVVOVDZGaUUxQnItWV92ZVMwcjhYWXNqeXVRUG1jNE1HSUR2SDZSTHhEZ2FjV09neWhBWWh5ajVPeGZwcnh2ZkRBei1GUTVLbE1LcENHV0d2NGROMUNpWTlkTHYyRkE0VHE3SFA2ZElLLUNOZWF5Unha?oc=5",
+      "source_name": "Reuters",
+      "published_at": "Sun, 20 Dec 2026 19:55:10 GMT",
+      "tag": "DEAL",
+      "summary": "해외 기사 제목을 자동 번역한 취재 후보입니다. 원문 내용과 핵심 사실은 검증되지 않았습니다.",
+      "discovery_only": true,
+      "original_title": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says - Reuters"
+    }
+  ],
+  "translation_status": "complete"
+}
