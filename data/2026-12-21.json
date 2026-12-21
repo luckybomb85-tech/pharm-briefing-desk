@@ -1,0 +1,196 @@
+{
+  "schema_version": "briefing-editorial-v1",
+  "date": "2026-12-21",
+  "timezone": "Asia/Seoul",
+  "status": "editorial-selected",
+  "generated_by": "daily-editorial-snapshot-v3",
+  "editorial_scope": "중요 기사만 선별한 자동 브리핑. 주말도 최소 건수 없음",
+  "test_run": false,
+  "domestic": [
+    {
+      "title": "‘아밀린’ 비만약 시대 개막, 노보 첫 美 허가에 릴리·로슈 추격…K바이오도 가세",
+      "summary": "노보노디스크가 주 1회 투여하는 아밀린 복합제 비만 치료제 '글렘웨이(Glemway)'의 미국 FDA 품목허가를 받았다. 이는 아밀린 기반 비만 치료제 중 세계 최초 허가 사례이며, 임상 3상에서 경쟁사 릴리의 '젭바운드' 대비 체중 감량 비열등성을 입증하지 못해 시장 경쟁은 치열할 전망이다. 릴리와 로슈도 각각 아밀린 수용체 작용제를 활용한 복합제 및 단독요법 신약 개발에 박차를 가하고 있다. 국내에서도 셀트리온, 한미약품 등이 관련 신약 개발에 나서 비만 치료제 시장 경쟁 구도가 변화하고 있다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31605",
+      "source_name": "더바이오",
+      "published_at": "2026-12-20T21:30:00+00:00",
+      "tag": "허가·규제",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "'원료 직접 합성 68% 약가 우대' 상시 적용 길 열린다",
+      "summary": "보건복지부는 원료의약품을 직접 합성하는 제약기업에 약가를 68%까지 상향할 수 있는 우대 정책을 재평가 후에도 상시 적용하는 방안을 추진 중이다. 기존에는 약가 재평가로 인하된 의약품에 대해 적용이 제한적이었으나 앞으로는 재평가 일정과 관계없이 직접 합성 제품에 대해 약가 우대가 가능해진다. 이 정책은 국내 원료 생산 기반 강화와 의약품 공급 안정성 확보, 그리고 원료의약품 관련 기업 M&A 활성화에 기여할 것으로 기대된다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81876",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-20T21:07:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "논란의 벽 넘은 임신중지약 허가… 식약처, 변화의 문 열다",
+      "summary": "식품의약품안전처가 국내 첫 임신중지의약품인 현대약품 ‘미프지미소’(미페프리스톤·미소프로스톨 복합제)를 허가했다. 이로써 내년 1분기부터 약물로 임신중지가 가능해지는 등 제도 변화가 시작된다. 허가 과정에서 위해성관리계획을 마련해 의료기관 내 투약 후 환자 상태 관찰과 응급 처치를 의무화하는 등 안전관리에 방점을 뒀다. 다만 의료 현장의 환자 접근성 개선과 위해성관리 경험을 표준 진료로 정착시키는 추가 과제가 남아 있다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81873",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-20T21:05:00+00:00",
+      "tag": "허가·규제",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "빅파마, AI 신약에 수조원씩 베팅… 국내는 기술접목·공동연구",
+      "summary": "2026년 4분기 글로벌 제약사들이 AI 신약개발 기업과 계약 규모 총 71억 달러에 달하는 대형 협력 사례를 발표했다. 아스트라제네카, 릴리, 길리어드, 질랜드파마 등은 AI 플랫폼을 활용해 다양한 적응증 신약 후보 물질 발굴과 약물 전달체 개발에 속도를 내고 있다. 국내는 프로티나, 온코크로스 등 바이오기업과 제약사들이 AI 기술 기반 공동연구와 신약개발 협력을 강화하고 있으나, 대형 계약보다는 기술접목과 연구에 무게를 두는 차이를 보인다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81862",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-20T21:03:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "약가개편 후폭풍…약 배송 확대 논란…국산 비만약 등장 - 데일리팜",
+      "summary": "(제목 기준·원문 미검증) 최근 약가개편에 따른 영향과 약 배송 서비스 확대를 둘러싼 논란, 그리고 국내에서 개발된 국산 비만 치료제에 대한 소식이 함께 보도되었다. 약가 정책 변화가 제약시장과 환자 접근성에 미치는 파장과 신약 등장의 의미가 주요 내용이다.",
+      "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MY3NxM1lwUzByYTljZmlsUmxJYmJwWElXVVJvVi1YekV1RjZRbnZveHZjZVBWaFRFbDg5bTVaVllLbmpTSjJIMnFFbmZYak5sa1Q3TnJn?oc=5",
+      "source_name": "데일리팜",
+      "published_at": "2026-12-20T21:00:50+00:00",
+      "tag": "약가·급여",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "두 번 고배에도 포기 없다…'임델트라', 급여 삼수 도전 - 데일리팜",
+      "summary": "(제목 기준·원문 미검증) 제약사가 개발한 치료제 ‘임델트라’가 의료보험 급여 인정 획득을 위한 세 번째 시도에 나섰다. 과거 두 차례 급여 심사에서 고배를 마셨으나, 제품의 치료 효과 및 안전성 개선을 입증하며 급여 재도전을 준비 중이다. 급여 선정을 통해 환자의 치료 접근성을 높이고 약제 시장 내 입지를 다지는 것이 목적이다.",
+      "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IZzNscW5Tb2k1bnNMa1ZHbndTNnl0cmtENE1XR2dlQUVMc0d4TE1scEZwenV2VTFpZmZVSW8xMkx0RmdNMUowcWpxaTdLTlpLak1hcm9B?oc=5",
+      "source_name": "데일리팜",
+      "published_at": "2026-12-20T21:00:30+00:00",
+      "tag": "약가·급여",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "K바이오 기술수출 22조 시대…알테오젠·한미약품 쌍끌이 - 데일리팜",
+      "summary": "(제목 기준·원문 미검증) 국내 제약바이오기업들이 68회 미국혈액학회(ASH 2026)에서 혈액암 치료 관련 다양한 임상 결과를 발표하며 치료법 발전에 기여하고 있다. 큐로셀은 CAR-T 치료제 '림카토' 장기 생존 데이터를 공개했으며, HLB이노베이션과 리가켐바이오, 지씨셀 등도 차세대 CAR-T, CAR-NK, 항체약물접합체(ADC)를 활용한 치료법 연구 성과를 선보였다. 한미약품은 급성골수성백혈병(AML) 환자 대상 신약 '투스페티닙' 병용 임상 1/2상 결과를 발표하는 등 국내외 치료 옵션 확대가 기대된다.",
+      "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qSGVLRTQ1RVN1RjhPd19lVXhIaHc1Q3lWSDJTNHBIS1BHVDczcHZ6SWh0MHE5c25iRThmZXcwczVnZHdhU0R2Z19aNTNzTG9oTlFxZ1NB?oc=5",
+      "source_name": "데일리팜",
+      "published_at": "2026-12-20T21:00:45+00:00",
+      "tag": "기술수출·계약",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "정진바이오, ‘시크리톰’으로 피부재생 시장 도전…재생·항노화·항염 잡는다",
+      "summary": "정진바이오사이언스가 인체 탯줄 유래 중간엽줄기세포의 시크리톰과 히알루론산을 결합한 복합 바이오 소재를 개발해 비임상시험에서 피부 주름 억제 및 염증 감소 효과를 확인했다. 이 복합 소재는 기존 줄기세포 배양액보다 뛰어난 피부 재생 활성을 보여 피부재생뿐만 아니라 항노화와 항염 작용까지 기대된다. 산업통상부 지원 연구사업으로 진행 중인 이 기술은 난치성 염증 치료제 개발에 축적된 시크리톰 원천기술을 피부재생 분야로 확장한 결과다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31607",
+      "source_name": "더바이오",
+      "published_at": "2026-12-20T22:15:00+00:00",
+      "tag": "기업·경영",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "환인제약, 대규모 투자 결실…3Q 누적 영업익 115% 늘고 잉여현금 14배 껑충",
+      "summary": "환인제약이 대규모 생산시설 투자 효과와 정신신경용제 중심의 자사 제품 판매 확대로 올해 3분기 누적 영업이익이 전년 동기 대비 115% 증가했다. 잉여현금흐름도 14배 이상 확대되며 무차입 경영을 유지하고 있다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31601",
+      "source_name": "더바이오",
+      "published_at": "2026-12-20T21:40:00+00:00",
+      "tag": "기업·경영",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "[연말 특집②] 2027년 ‘정미년 붉은 양의 해’…제약바이오 ‘양띠 경영인’ 누구?",
+      "summary": "2027년 정미년을 맞아 국내 제약바이오 산업을 이끄는 양띠 경영인들이 주목받고 있다. 한미사이언스 김재교 대표, HK이노엔 송근석 대표 등은 신약 케이캡의 미국·유럽 진출과 사업 다각화를 추진 중이다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31602",
+      "source_name": "더바이오",
+      "published_at": "2026-12-20T21:20:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "희귀의약품 지정 해제 요청제 도입…해제까지 6개월 유예",
+      "summary": "식약처가 ‘희귀의약품 지정’ 해제를 요청할 수 있는 제도를 마련해 2026년 12월 18일부터 시행한다. 제약사, 의약단체, 소비자단체 등이 희귀의약품 지정 해제를 요청하면 식약처는 타당성 평가를 실시하고, 학회 및 환자단체 의견을 수렴한 후 지정 해제 여부를 결정한다. 지정 해제가 결정되면 시행일을 6개월 이후로 지정해 충분한 유예 기간을 둔다. 이는 희귀의약품 지정 관리의 투명성과 합리성 강화를 위한 조치다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48504",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-20T21:12:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "알케미스, 'OX2R 작용제' 과수면증 2상 \"긍정적 탑라인\" - 바이오스펙테이터",
+      "summary": "(제목 기준·원문 미검증) 알케미스가 개발 중인 'OX2R 작용제' 신약이 과수면증 환자를 대상으로 한 임상 2상 시험에서 긍정적인 초기 결과를 도출했다. 이번 성과는 해당 신약의 안전성과 유효성 가능성을 제시한다.",
+      "source": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE45WVd5dXEyUGFuRFhLSWg4WklGV3lxYzJVSVBxaWotTXNaUnZILTMwTF94cV9RRm5lblBIX1pabE40bnJkT1R6aUdwT2NYZklUZUlxNGU1WQ?oc=5",
+      "source_name": "바이오스펙테이터",
+      "published_at": "2026-12-20T21:06:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "비보존제약 리베이트 32품목 판매정지…신풍제약도 9품목",
+      "summary": "식품의약품안전처는 최근 3개월간 의약품 관련 행정처분 결과를 공개하며, 비보존제약과 신풍제약이 약사법 리베이트 위반으로 각각 32개와 9개 품목에 대해 3개월간 판매업무정지 처분을 받았다고 발표했다. 비보존제약의 독감치료제와 항생제 등 주요 품목과 신풍제약의 다양한 성인용 약제들이 처분 대상에 포함됐으며, 추가로 정우신약, 다솔생명과학 등도 판매중지 및 허가취소 처분을 받았다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48498",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-20T21:06:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "혈액암 치료 새 가능성 여는 K바이오… 美학회서 잇단 성과",
+      "summary": "국내 제약바이오기업들이 미국혈액학회에서 CAR-T 치료의 장기 생존 데이터, 차세대 세포치료제, 항체약물접합체 임상 결과 등을 공개하며 혈액암 치료의 한계를 극복할 신약 개발 가능성을 선보였다. 특히 큐로셀과 HLB이노베이션의 임상 성과가 주목받았다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81877",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-20T21:04:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "안전상비의약품 품목 확대 연내 추진 고수...\"위원회 구성 과거 사례 참고\"",
+      "summary": "보건복지부는 안전상비의약품 품목 확대를 올해 안에 추진하기로 하고, 관련 논의를 위한 위원회 구성을 시작했다. 대한약사회가 확대에 반대 입장을 나타내는 가운데, 복지부는 창고형 약국 명칭 사용 제한 등 법령 및 규제 관련 사항도 준비 중이다. 다만 시행 시 계도기간 부여와 국회 약사법 개정안 통과 여부에 따른 제도개선 협의체 구성을 고려하고 있다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48502",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-20T21:04:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "MSD '립펜드라', 스타틴 병용으로 초기 치료 가능성 입증 - 메디칼업저버",
+      "summary": "(제목 기준·원문 미검증) MSD의 고지혈증 치료제 '립펜드라'가 스타틴과 병용 시 초기 치료제로서의 가능성을 임상에서 입증하였다. 이 결과는 고지혈증 치료 패러다임 변화에 영향을 미칠 수 있는 중요한 효능 데이터다.",
+      "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WenhfUG9PNmRrcThkWDFxVk1kRmpxMTJGZVZiWUJSVWF5cWNFeHBwRGx5ZkNwdVNXcE9vTlFzbF9DZDE0bGdzd1V1SWcxZGtWY2cwTnc4MDVzUF91MElRaFN2c3Q4RGxRR0xn?oc=5",
+      "source_name": "메디컬옵저버",
+      "published_at": "2026-12-20T21:02:30+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    }
+  ],
+  "global": [],
+  "patent": [],
+  "telegram": false,
+  "publish_allowed": false,
+  "selected_count": {
+    "domestic": 16,
+    "global": 0
+  },
+  "note": "원문 확인이 완료되지 않은 기사는 별도 표시. 이 파일은 공개 데스크 보존용이며 텔레그램 자동발송을 의미하지 않는다."
+}
