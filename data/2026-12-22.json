@@ -1,0 +1,152 @@
+{
+  "schema_version": "briefing-editorial-v1",
+  "date": "2026-12-22",
+  "timezone": "Asia/Seoul",
+  "status": "editorial-selected",
+  "generated_by": "daily-editorial-snapshot-v3",
+  "editorial_scope": "중요 기사만 선별한 자동 브리핑. 주말도 최소 건수 없음",
+  "test_run": false,
+  "domestic": [
+    {
+      "title": "[연말 특집④] ‘특허절벽’ 빅파마, 항암·비만 베팅…거래액 91%가 빅딜, 中 약진",
+      "summary": "2026년 글로벌 빅파마는 특허 만료에 대응해 항암제와 비만 치료제를 중심으로 대형 M&A와 기술 이전에 집중했다. 올해 1월부터 12월 21일까지 공개된 335건의 제약바이오 거래 중 10억 달러 이상 대형 거래가 91.3%를 차지하며, 사노피의 인스메드 인수(410억 달러) 등 100억 달러 이상의 초대형 거래 8건이 있었다. 특히 중국 바이오기업도 주요 협력사로 부상했다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31668",
+      "source_name": "더바이오",
+      "published_at": "2026-12-21T22:20:50+00:00",
+      "tag": "특허·소송",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "[대원제약 체질 개선] 건기식, 약가 인하 공백 메울 '열쇠'로 - 딜사이트",
+      "summary": "(제목 기준·원문 미검증) 대원제약이 건강기능식품 사업을 확대하며 약가 인하로 인한 매출 공백을 극복하기 위한 전략을 추진하고 있다. 건강기능식품을 약가 하락의 보완재로 활용해 시장 내 입지를 강화하려는 움직임이다.",
+      "source": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84cXA0SjR3Y3JCaXV3eXpDNnBFa0cyd3JCT2NQYTBiZ3FROVhCOHNZZ1dGdWxnczVXaVgyNmYtam5QMGRaXzBJOWxDVDloOUk?oc=5",
+      "source_name": "딜사이트",
+      "published_at": "2026-12-21T22:00:00+00:00",
+      "tag": "약가·급여",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "LGD, 보안필름 없이 화면 '엿보기 차단'…美 특허 확보",
+      "summary": "LG디스플레이가 특정 영역의 시야각을 조절해 화면을 동시에 공유 모드와 프라이버시 모드로 나누는 '투명 표시 장치' 기술에 대해 미국 특허를 등록했다. 이 기술은 OLED, LCD, QLED 등 다양한 디스플레이에 적용 가능하며, 차량용과 IT기기 시장에서 활용될 전망이다. 신호 라인 축소를 통한 ESG 효과도 기대된다.",
+      "source": "https://www.ebn.co.kr/news/articleView.html?idxno=1734936",
+      "source_name": "EBN",
+      "published_at": "2026-12-21T22:00:00+00:00",
+      "tag": "특허·소송",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "국민이 혁신신약에 바라는 것, '완치' 넘어 '일상 회복'",
+      "summary": "한국갤럽의 인식조사 결과, 국민은 혁신신약에 대해 질병 완치뿐만 아니라 치료 과정 통증 및 부작용 감소, 환자의 삶의 질 향상과 사회경제적 부담 경감을 중요한 가치로 인식하고 있다. 특히 환자 개인뿐 아니라 가족과 사회, 국가 차원에서도 빠른 일상 회복과 경제활동 복귀, 보건안보 확립 등이 기대되고 있다. 정부는 희귀질환 치료제 신속등재 제도 등 신약 건강보험 접근성 개선을 추진 중이다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81906",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-21T21:07:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "‘코대원에스’ 미등재 특허 무효심판 3건으로 확대 … 양대 수탁사 코오롱·제뉴원 직접 등판",
+      "summary": "대원제약의 진해거담제 코대원에스시럽의 미등재 3차 제형 특허에 대해 경보제약, 마더스제약, 코오롱제약, 제뉴원사이언스 등이 무효심판을 청구하며 특허 분쟁이 다자구도로 확대됐다. 기존 1·2차 특허 무효심판이 진행 중인 가운데 후속 3차 특허 심판으로 경쟁사 출시 지연 방어를 노리고 있다. 후발 무효심판은 일사부재리와 민사 소송 대응, 우선판매품목허가 기간 확보를 위한 전략으로 분석된다.",
+      "source": "https://www.hkn24.com/news/articleView.html?idxno=351996",
+      "source_name": "헬스코리아뉴스",
+      "published_at": "2026-12-21T21:04:35+00:00",
+      "tag": "특허·소송",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "“미국 진단시장 판 갈린다”···EUA 종료로 엑세스바이오 등 ‘반전 예고’ - 팜이데일리",
+      "summary": "(제목 기준·원문 미검증) 미국 신속사용승인(EUA) 종료로 인해 진단시장 판도가 변화할 전망이며, 엑세스바이오 등 관련 기업들이 새로운 반전을 예고하고 있다. 이는 제약·바이오 진단 분야의 규제 변화에 따른 시장 전략 변화로 주목된다.",
+      "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FZEE1UHNZQlBiSVNiemxyams1WDlxZzVKMWdILXJCemRucTFaUHJtdHR1eGV3d2pyZ25TS3Z5b0R1dzZrT1RaM09CTzBWMXVyc1FwbndBMjFhYy1IM3BpajRHblNCTEc4T1YzM1R3?oc=5",
+      "source_name": "팜이데일리",
+      "published_at": "2026-12-21T22:00:04+00:00",
+      "tag": "기업·경영",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "팬데믹 대비 백신·치료제 기술주권 국가 방역정책 고도화 '가시권'",
+      "summary": "질병관리청은 제4차 국가 감염병 위기대응 기술개발 추진전략(2027~2031년)을 확정하며 백신과 치료제의 국산화 및 AI 기반 신속개발 체계 구축을 추진한다. 이를 통해 팬데믹 및 감염병 위기에 대응하기 위한 기술주권 확보, 임상 진입 지원, 통합 면역감시체계 구축 등을 강화할 계획이다.",
+      "source": "https://www.newsthevoice.com/news/articleView.html?idxno=48510",
+      "source_name": "뉴스더보이스",
+      "published_at": "2026-12-21T22:00:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "[연말 특집③] 한미약품, 선급금만 3억달러…‘兆 단위 빅딜’의 질이 달라졌다",
+      "summary": "2026년 국내 제약바이오 기술수출 계약에서 한미약품이 선급금 3억 달러를 확보하며 선두에 섰다. 한미약품은 비만치료제 HM17321, 단장증후군 치료제 소네페글루타이드, 파브리병 치료제 LA-GLA 등 3종 신약을 대상 기술수출해 총 계약 규모 약 40억 달러를 이끌었다. 특히 HM17321 기술수출 계약의 선급금은 연간 R&D 투자액을 넘어섰다.",
+      "source": "https://www.thebionews.net/news/articleView.html?idxno=31666",
+      "source_name": "더바이오",
+      "published_at": "2026-12-21T21:45:52+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "아비나스, ‘BCL6 PROTAC’ 희귀혈액암 1상 “ORR 53%” - 바이오스펙테이터",
+      "summary": "(제목 기준·원문 미검증) 아비나스는 BCL6를 표적으로 하는 PROTAC 치료제의 희귀혈액암 환자를 대상으로 한 임상 1상 결과에서 53%의 객관적 반응률(ORR)을 보고했다. 이번 임상 데이터는 해당 신약 후보의 높은 효능을 시사하며 다음 임상 단계 진입에 긍정적인 영향을 미칠 전망이다.",
+      "source": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DT1U4dl85Nk1WTUk0ekVfa2p3QzNoTU80eUF2NVEyZHA5SjljdVRKdW5ab1FJcTNnZnVUdEZUVlBSOWMyYllFenBLeWpEQ1g1c1U2STA2WQ?oc=5",
+      "source_name": "바이오스펙테이터",
+      "published_at": "2026-12-21T21:30:00+00:00",
+      "tag": "신약·임상",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "릴리 AI 빌려 시행착오 줄인다… K바이오 6곳 합류",
+      "summary": "일라이 릴리의 AI 신약개발 플랫폼 '릴리 튠랩'에 국내 바이오기업 6곳이 합류했다. AI를 통해 후보물질의 물성, 안전성 등을 예측해 신약개발 효율을 높이는 전략이다. 각 기업들은 자사 AI 플랫폼과 병행하거나 후보물질 평가에 활용하면서 연구개발 기간 및 비용 절감 효과를 기대한다. 다만 이번 협력은 기술이전이나 공동개발 계약과는 별개로 평가되며, 후보물질 권리는 참여기업이 보유한다.",
+      "source": "https://www.hitnews.co.kr/news/articleView.html?idxno=81908",
+      "source_name": "히트뉴스",
+      "published_at": "2026-12-21T21:05:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "verified",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "'약품' 뗀 국전, 반도체·항암제·제약 AI로 성장판 확대 - 데일리팜",
+      "summary": "(제목 기준·원문 미검증) 국전이 전통적인 의약품 사업을 넘어 반도체, 항암제 신약 개발, 제약 AI 등 신기술 분야로 성장판을 확장하며 다각화 전략을 강화하고 있다. 이는 제약바이오 산업 내 차별화된 기술 도입과 사업 모델 전환의 일환이다.",
+      "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51amZteExpVEI4eWtxNUdwZ2RJaTJ2QmpjWFdZZ1Z2NGNZbXctMFBkbjFYNXdNbTlheDlJYlo1aTdpZVlFSzRVS3lCNW5sMlFTSjhfR2RR?oc=5",
+      "source_name": "데일리팜",
+      "published_at": "2026-12-21T21:00:15+00:00",
+      "tag": "신약·임상",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    },
+    {
+      "title": "아스타 매각 무산 후 갈등 확산… 에스디바이오, 270억 돌려받을 수 있나 - Chosunbiz",
+      "summary": "(제목 기준·원문 미검증) 에스디바이오는 아스타 매각이 무산된 이후 270억 원의 반환 가능성을 두고 갈등이 심화되고 있다. 이번 사건은 제약 산업 내 M&A 과정에서 발생하는 재무 및 법적 이슈를 재조명한다.",
+      "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOEZCeVE3cGY3TzI2eWNhQ1R5bEZfWjl0d1I2dW9tZUJwSzc0UFQ4b0FyYUMtYkEyNENHQmZ3ajE1V2d3RUJBZ0ZDekUzVnE1dGpldUk2MnVQMldfc0s2dUFURjBoX3lwNG1LclpGSl9LNXUwR3A3WGNWYWgwZ1otTWVqMUg1MzDSAZsBQVVfeXFMUGJGVjg0TjhJVU1lWHUtNll1MWhqSXVfYnJhMWRHXzlDbkJtanVTcmdLMXpXMzNVc2N5SkVrTHBCSHAxUlFHYjBGTzhMZzhJbDVuc0wtNFZ1aml1eDhVSkxlX3J5RC1OaV9saUtaaWtmc0RoRjBaXzcxT2xFRl9SZmktUzZHZUE2SXZ1ZHJLS05xVllNOGJYTnNxTEU?oc=5",
+      "source_name": "조선비즈",
+      "published_at": "2026-12-21T21:00:00+00:00",
+      "tag": "의약품·시장",
+      "verification_status": "candidate",
+      "selection_status": "selected",
+      "original_title": null
+    }
+  ],
+  "global": [],
+  "patent": [],
+  "telegram": false,
+  "publish_allowed": false,
+  "selected_count": {
+    "domestic": 12,
+    "global": 0
+  },
+  "note": "원문 확인이 완료되지 않은 기사는 별도 표시. 이 파일은 공개 데스크 보존용이며 텔레그램 자동발송을 의미하지 않는다."
+}
