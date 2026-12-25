@@ -1,26 +1,11 @@
 {
-  "total_input": 308,
-  "ranked_count": 25,
+  "total_input": 149,
+  "ranked_count": 4,
   "shortlist": [
     {
-      "title": "Gilead’s CAR T-cell therapy Zenddmya secures FDA approval in blood cancer - Pharmaceutical Technology",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzgxR1ZtU0dWWW5kbDBmS2FxaTI5N2tXZ01DdmhFMUsyMk5UMjBZRVBFUE5UWndjV2VBbGdjMTB1UW80b2pVSmY3b3JaT1dCTlNqMmkybEx3aWk3SUZBN1piY0JVV0ZWb0FxalBHOGlkRmNqMDNSbHh2aFlCa01ud2VtWQ?oc=5",
-      "published_at": "Wed, 23 Dec 2026 10:04:48 GMT",
-      "source": "Pharmaceutical Technology",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "REGULATORY"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "MediciNova takes a hit as pivotal study of ALS hopeful comes up short - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fZnpVQVo3SmJ1XzMtWGVuOUltV05lLVVPUzBkQ0FQMjh2Q21lMkgwTmRWaFZ4NjlnSFcxMVNndUJLdzFnc2kyVVFHd0RuQmxLZlBr?oc=5",
-      "published_at": "Wed, 23 Dec 2026 13:06:37 GMT",
+      "title": "Moderna, Recordati tout pivotal win for mRNA-based rare disease therapy - FirstWord Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzUERIVlZJamRJYzZRdDVmX29Vamh4dk5wTUxKbW02MUVNZTJEUW1Kam00ampxejVMWjRreG04ZkhFNW8tQ0ZJalp0LUN2TzhnN09v?oc=5",
+      "published_at": "Thu, 24 Dec 2026 20:11:37 GMT",
       "source": "FirstWord Pharma",
       "group": "GLOBAL",
       "verified_original": false,
@@ -33,9 +18,9 @@
       "original_url_verified": false
     },
     {
-      "title": "NeOnc Receives FDA Comment Letter Outlining a Phase 3 - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zV0JPSndvNm5VUTRSalJBX2ozTkZhRzM4MktjclBQd2N2N2VrV1NwSzh3RVBuczAtV2NFU1diLW5IU2dpRl8zNVhHWTRucV9sTlRF?oc=5",
-      "published_at": "Wed, 23 Dec 2026 21:32:16 GMT",
+      "title": "Relmada Therapeutics Submits IND for NDV-01 to Initiate Phase 3 SPECTRUM Program in Non-Muscle Invasive Bladder Cancer - FirstWord Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sa0FZSmtNcURKcXlHV2I2YktWTUdadVRyYkVVNGQwbVc2b3llRmdWRU4zQUtwcWN6eGFjMWdKcm1IZktBQTJHTnQzQTh1LUNpc3h3?oc=5",
+      "published_at": "Thu, 24 Dec 2026 14:52:13 GMT",
       "source": "FirstWord Pharma",
       "group": "GLOBAL",
       "verified_original": false,
@@ -48,85 +33,10 @@
       "original_url_verified": false
     },
     {
-      "title": "Nxera Pharma’s Partner Neurocrine Biosciences Doses First Patient in Phase 2 Trial of NBI-1117567 for Cognitive Impairment in Alzheimer’s Disease - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qMEtDSzZCbEo2bDJJTzIxOERxRVhGTUpnc2lhWTY0VHUzc3J3NVY4RktqcHJhVDlZaTVsRWJGWTBocHdWc2xXUWx6TkFpWEF5VWhz?oc=5",
-      "published_at": "Wed, 23 Dec 2026 10:16:29 GMT",
+      "title": "Antengene Triggers the Full USD 20 Million Near-Term Milestone Payments Under the Global License Agreement with UCB for ATG-201 - FirstWord Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42b05TMGhlVy1SYTgxTTdDeUlmdWhsYmtwOGx2bXFrMTQzVTktdUNfTkRWdHpUZzFfUnQtNEpoUS16d2Z5cTMtaWlNQnFleU5BOF9r?oc=5",
+      "published_at": "Thu, 24 Dec 2026 13:29:58 GMT",
       "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "CLINICAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Phase I/II Clinical Trial of SYS6070 Injection for the Treatment of Advanced Solid Tumours Officially Initiated at the First Centre in China - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjcVNXby14RlVUV3ZZQWFtalR2M1FDWlpuV3pyLWZJQ1pyNWtqd3RYSnJZd3hENXNnWWhLZmp1ZUJvb2tKNkRUVW9mMW1lRTUybk53?oc=5",
-      "published_at": "Wed, 23 Dec 2026 18:16:08 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "CLINICAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Ribo Submits EU Phase 2 CTA for FXI siRNA RBD1119 in Secondary Stroke Prevention (ORBIT-XI-Stroke) - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMVGlIaVRKUWJ0M1llamxaclN1b0Q5WjR5bndKVTVEMTJrd3A5N3RsZzlnOE1PTzFnQ2x3aEUtbjhYN28tWGFCMUwtRzBOYU5NTzI0?oc=5",
-      "published_at": "Wed, 23 Dec 2026 18:16:09 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "CLINICAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "US FDA approves Viatris' fast-acting non-opioid pill for acute pain - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRUhNS3JIeFJsSGowVE1qaU12YnRlQkJnZ3k4emJSR294U292TnBxV1A1U0NjaUJka2xheU1BaDhSVUU0eWRsRUlfMjJRTmRXMjFvZjdpUGw1Q01uUDFyTXVwTWE2SC14aDBkUmE2aG5yVzBTd2FpSm9iczBqd09IeTZaZzRLVDRGLVpFejk4WmJBcEVYQUUzSWhia1h6RDRaYkphMTVFOFdpT1I2UC1Vc1Y3RVNpb3I1TEdrZjRn?oc=5",
-      "published_at": "Wed, 23 Dec 2026 15:36:26 GMT",
-      "source": "Reuters",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "REGULATORY"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "A Longer Biosimilar Waiver And An SPC Extension? EU Remains Divided Over Biotech Act - insights.citeline.com",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQQ3dRRlNIMk0wWm11a2JaQ0g4ZF9kRHJHWkNGcGZ4SUZGZk5YcDhyVmdjUURLUFVyVGlNSE5sOG82TU1jVkc3eG92SzJQZ2tnVzczSmplZlNmOEI2YmlyWW16MXduWEdmSkFaNklRaHZGU0NoRHlpREl2Tlh4ZVEwN3JsOUc3dnF3cUl4UERfakdrcE1xX2FCOVJBRlU1Y0VfejJhZXhGOHlMV2RVOHlfbkZEeDlyOEtTNG52Y2p1dVA0dmE1STVPa0NGUWNKOTVzaWVGeFZXZGNLTWdmOW56T2dTS3hOVTBYSWZDZTE5OE15R1JxVFZsd0czYWNTSWM?oc=5",
-      "published_at": "Wed, 23 Dec 2026 11:34:00 GMT",
-      "source": "Scrip/Pink Sheet",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "IP"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Altria, Japan Tobacco lift Imperial bid to $38 billion with 'final' offer - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5",
-      "published_at": "Wed, 23 Dec 2026 17:19:48 GMT",
-      "source": "Reuters",
       "group": "GLOBAL",
       "verified_original": false,
       "timestamp_origin": "feed_or_index",
@@ -138,24 +48,9 @@
       "original_url_verified": false
     },
     {
-      "title": "AstraZeneca licenses RNA therapy for respiratory diseases - STAT",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU095WXRUVDBsem05ZzBBSWtLdXJWNTlhdW9YS2k1ZEdSQmdIZ3ZsMmZQaG52dEtVZndMYXROZDBvRXVkaXkwWklwMEs4ak01ZHBDVUFLams2LUJQUTM2bklVSDNaX2M0Y1ltbkVqS1AyS0xLbzRaX2VLSTlnVElrVi1hREt0T1VHQzV3Wl8yQ3ZhTXFoRmQ3bnp1MVRpd0VvQ1QyR204a0c4eVE?oc=5",
-      "published_at": "Wed, 23 Dec 2026 14:46:50 GMT",
-      "source": "STAT",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Big pharma races to acquire obesity and RNA drug technologies - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZFc1dGs5bmtoZzYtdXlXaXhGVnMydFFRRzh6LXhZcnNWVjVmQzZ3Rk5NU1hqOTNnMnYwcnIzUWFsWXhacmtqdXZWcHJiRmh5aGY3QnNKZkJzRTNONmk5Qi1BejRKWjcyWjRpN2FPMDdvVlRIVExCOHVndTN1Y1lFTdIBlAFBVV95cUxOck5DWnRMWFRmR0ZPeFNDWWlhUTdXU1lGdWRUNl9Vbk4tUkV1bFZHUGtRTEF3ckxQeXhUN05kSVB1MDJvSDhhWjFYbjN0VHo3TER0ZTdWZVVueGNLM2RPQ2FNSG9KNGJEU0czSXNtRDZMcXNQa3ZxMGhMQWpBZDhYOHZuUkZKdEhjOGIyTDU3QndZOFMw?oc=5",
-      "published_at": "Wed, 23 Dec 2026 21:00:00 GMT",
+      "title": "Tiziana Life Sciences Announces Acquisition of Shares by Executive Chairman and Founder - Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcTBPeVFEWllyTmJoUTdNM2dhMW5ZaVNFalBoQVN2ajY1MGJRcnc3YmFlbEk5eDhBX1JSRnhqWG1sRzBGNGVNV3o3My05SUl3SEN5czJFc1dJTG01X1lMRC1Ub0lMMU1xSThVYzRnRGxOVWphNHVBa0hVc3dWTmlNWVNqU1pzTDRkNU1JQlUzUFlUbER3anlmM3lnSU9XRHRZZGVYWlYxOWFreERkdXd4UFhuQmRtY21XWGc?oc=5",
+      "published_at": "Thu, 24 Dec 2026 14:09:01 GMT",
       "source": "Global gap recovery",
       "group": "GLOBAL",
       "verified_original": false,
@@ -163,216 +58,6 @@
       "score": 3,
       "signals": [
         "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Blau Farmacêutica Set To Expand Reach With Pembrolizumab Licensing Agreement - insights.citeline.com",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUmNtME5HY2xFbVRkMXlLaXJwXzhBeGx1Q0FzR0k3Z1pjXzVGd0xPdjRmclNteFRzZnlpcjFZUWJRZm1TRjFUR3RUZi11cXZoVG5MaVpMeUhzWEFBelZuSWk0U25OaFJVRXZFcmtKc2tQc1NtdGYtSzkySFFvSFQza0tqazVuMVJFaDlPRFpMT1BYWGRlbF96V3dPeXRKQjVHb2RYS1BtOXRDeXdWcjNnemswX2tLZ05ZMkpKLVZRclNGQ0IzM3V2TF9BZ29ObnJuMGt5aG1zOFB4QkVJRHBub2Z0QkJNb3FkaXNwWWZhMFFCZUtBRl9BUUd3NA?oc=5",
-      "published_at": "Wed, 23 Dec 2026 11:35:43 GMT",
-      "source": "Scrip/Pink Sheet",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Foresee hands off ALDH2 activators to Mitovera in $478M licensing deal - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvYUYzZW1wUFJRNXAxZ0RhV0MyV0tjTnZoTF9zVVRSWWIwR00wTTJwOEFQVm5hV2IxTEE3ZXptMERzeFR1ZHJHTW5SYjByb3hhZzA0?oc=5",
-      "published_at": "Wed, 23 Dec 2026 20:21:37 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Formation Bio signs $397.5m licensing agreement with Medivir - Pharmaceutical Technology",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaEptV2x0MDUwSldTTkhkOGYxQTk0RE45eFEwZmR1ZU1xbllDU0NVZkJMY01BS0RwMmhQSHJWQXpzcFVTSk9LSktzNFFOdTJlbkNTdllCbEN4SzNoc3c0ZW5NVy1PM005UWZtMWNudGt1TUFGNkdJSjlDTFBORzBBTnRyTUpwbklrNzMxNDZtYWNfMWM?oc=5",
-      "published_at": "Wed, 23 Dec 2026 10:04:48 GMT",
-      "source": "Pharmaceutical Technology",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Klaria submits application for extended patent protection for its Alginate film technology until 2047 - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WUzFOSXotTDBtQU5EOXloVlg0a3B3SjdvY1NoT3hoMTJTSjRnandWb3FuTWo5U3YxY3pkek1nbm9yM0Fkdk9JS2dJdTkwalpRVkNB?oc=5",
-      "published_at": "Wed, 23 Dec 2026 21:32:14 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "IP"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Nona Biosciences Announces License Agreement with AstraZeneca to Advance Next-Generation T-Cell Engagers - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NQVFlQlZZc254SU5uSHVGY1BhdDVfcDZxdWF1RldySjFQS1o1YnE5cFZraVIxS1pNcWpQbW9vVHhVUDZaNUcyOWJYVHctYzd5eGJJ?oc=5",
-      "published_at": "Wed, 23 Dec 2026 08:36:25 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Pfizer crafts $250M molecular glue partnership with China’s HitGen - BioSpace",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNFpZNmpHa2FXV0VINW9TWTM3RFE1SjJSODFvZ0lmdFJwODdJOGhmNGlHRWtlb1d3SldJZmphSk5uOF9mSHZtZHQzay1McHpycG5DN043cnA5ckZyMmlETDZoTUhnNEl3VmlBTUtFaGtTc3B2X1d5S1N6OG5hdEhHRUJFYWhjX3BMLXFYUXIwQktWam5JRTRNMkM2VWhaV2c?oc=5",
-      "published_at": "Wed, 23 Dec 2026 12:43:00 GMT",
-      "source": "BioSpace",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Polyrizon (PLRZ) Completes Acquisition Of 51% Stake In Arrow Aviation Valued At $17.2 Mln - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2lWLUFkbXJWZEY2Qi0yRUs4WUtpNzhoOTI4UEo2dnEwVWJBZU1FdklWWHAyc2RuSmUwcXFnS0JVdHQwbFpBblVWdUN2bTZMWnhyLVpZT2RHT3lJMjhxclNVUTlGWkNlOEJuYXRFaGZkU0ZSWlVoeFllSHAtUVViNFhTQ0xpZGZmbUdJcV96VUdJVTlkQ0J1cmtYOWJWMW5YcEplR3p4dUlzNDA?oc=5",
-      "published_at": "Wed, 23 Dec 2026 08:58:00 GMT",
-      "source": "Global gap recovery",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Pulmatrix Sets 1-for-8 Reverse Split Ahead of Proposed Eos Merger - Securities.io",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdENpcDhKdzdrQWttbE1CeVBCd25GZUVBcjBZbFRFSFViZ0J5QnRzWXdWbFNhcktJMDd1WWRmck54THJTZTU5eDJ4QUstNW9Qcmd4Qy1FR1hHbHo5bEVsRkpGTHNSMHVrU3NVVnpMN2p2S3pPWlBQeFpDUHllUms1YlpoXzg0TWtJc1hVNV9rSnEtZXo4M29v?oc=5",
-      "published_at": "Wed, 23 Dec 2026 12:34:04 GMT",
-      "source": "Global gap recovery",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Regulatory Recap: Bill Eliminating Biosimilar Interchangeability Passes US Congress - insights.citeline.com",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOS2QwRXhIc0NjaG1FYkVCSElFVW5EZ0ZMRWw3ZnE5RUhEY2NEX3lMOFhRLU84c2RvZnhqYkVDc3FvMWJWdjJoMVpTc1hpUUJuR0NpX2pMQUpZMFptb0VkTXRYUHIzRzV3LS1WbkRuRjJJM1VuXzh5X1E5NmhId0F2SFZBMFN2djE4VnlscTZjTWtHMWVmMW4zYkNCbk5lWENJeVVMSTJfSEFfckgzZHAwa3FHSno4b1N0VXl2cXlLVUdrcHpkay1IVkhESWhCWDJDSTMxOGhsRmdaZWpSZUVpS2RvQUV6dnZaNWR2VEx4TmxwNWJRTkJyVHh2NHBXRFJWSkZYRGVkU3NhSnd6OE1HRWlRXy11cDkwMFo4?oc=5",
-      "published_at": "Wed, 23 Dec 2026 11:37:32 GMT",
-      "source": "Scrip/Pink Sheet",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "IP"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine - BioPharma Dive",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORGtSVGJGRFQ0UzF1RGFra281ZU1zc2RZcDlNR3lqQjZKMTExRTVKOC0yaWcyWlhsdmNpSjUzNUdROVo4eXpSRUlaRGVVcWJtMF93YnNQMWxzODB5MlZRZ0o0RnlONnRDSmVNMEpXTjN6SHU4Y2tEcjIwWk1lX1YtVkZ4VjNhQ3pGSTRYdnQyRWRjMkR5SnFZN0pyR3VhUlZqU0Y0QXN4MHpacHFFN0E?oc=5",
-      "published_at": "Wed, 23 Dec 2026 13:49:54 GMT",
-      "source": "BioPharma Dive",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "SAFETY"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Toyota recalls over 146,000 hybrid vehicles in US over possible engine stall, NHTSA says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc2V1Y0FVRXcyYnpWTk83MXJINmVnc3NCcE9nYVN1ZHhxSXgwSE1IaGs2U2x1eEs4eU5qVHg3TTRmSFNaSVhtUUdFaVAzVEREbmtadjdrLXVuMUlwUGlWVnBER01rbElRRkYyeG5wOV95LTJVOFk2WjNpM09lbzdiTzJiY1ZYOXU3UW1BNDJxemJBUXhjQW5EYUQ4SDlYRjFuaUxFVUw2a0ZmN1JqYXZSSTVhdkhBY3p3QnotSzFWV2JwR1Y4Nkhxcm00bw?oc=5",
-      "published_at": "Wed, 23 Dec 2026 16:02:37 GMT",
-      "source": "Reuters",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "SAFETY"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Vera Therapeutics Announces U.S. FDA Granted Priority Review for the TRUTAKNA (atacicept-vymj) Supplemental Biologics License Application for Full Approval in Adults With IgA Nephropathy - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSaEVqM2hoM3ZQQkppbnZQUG8zRVhYNWxKak81V2RCREdzRHpmM1BXWWo2aHlEVUZ1Q0FVRlRHRVpQME5vSHNnS1dCbUlOcG95NzlV?oc=5",
-      "published_at": "Wed, 23 Dec 2026 21:21:37 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Viatris' Pacira buyout delivers with FDA nod for non-opioid pain med tipped for $500M in peak sales - Fierce Pharma",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQzNGOTFYeW5NQnhHVF8tNEhpSnUxOTlwTFJYV3lLdUlCbUlZaVE0M19PdWRFYVp3TjBKVVhvT2tSSl9GODZqeXVKSmhJSHdSRjhkVEZoVEZCMG50XzZibkhfdk1jREtNeUdQa3hzMFNrNjQwZXBKOVpBM3VvN1YzQUtrVWFfYW81U0N4cFRXMDRlckVfakpSeXhzaGNYV3lvZ1NMTEFjRkFmdGZYeVBoTw?oc=5",
-      "published_at": "Wed, 23 Dec 2026 15:28:18 GMT",
-      "source": "Fierce Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Warnings of cyber disruptions spur demand for cash at Canadian ATMs - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT3hvZ2xNeG5CRlloUzcyY1k4WC1RVV93NHdHYVUtMENTYkFwLTQwYU1mbkJCZDh0bVJuTVFZVzBIZkhWdndlczYtdWNGWDRLQjB5MG5RUlVOR0JZV1FOZHdUM3dOLWJuZEFGMU1ubk94czF3QnluenVrWGx6TUZOam1kTlFtNm9jdFVUNjBVRy1KVnRpRTBuZ1JocDEyVFZRaUhPUW1xUDVIMlhpX05EemFzSDI1cXNtSjgtaXlKS2RVVzFGdmRaak0yWHY?oc=5",
-      "published_at": "Wed, 23 Dec 2026 21:57:51 GMT",
-      "source": "Reuters",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "SAFETY"
       ],
       "editorial_status": "DISCOVERY_READY",
       "original_url_verified": false
