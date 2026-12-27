@@ -1,18 +1,63 @@
 {
-  "total_input": 175,
-  "ranked_count": 1,
+  "total_input": 187,
+  "ranked_count": 4,
   "shortlist": [
     {
-      "title": "Unlicensed gambling firms face Premier League sponsorship ban from 2027 - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUll1aFpUYVFMd29adkZCNWRmQ3hLS2hLazk5aHBleVJVNHF2WWdydlYxS21faXVlOE5wdUVReTBXa2wwTVNEdDdHSGVkMW5BQUZoRXktSjdYM2dnS1J5eFRQdXV1eUFELVVqMUNBMTVDelk1akpZcTdoNWNXX1VKVmRiNXVKUTFaYk5HbXVyLWU2ZWNfTVVhUlAwaUlXdmRiRVJLU2haTUl2Z0pGS3d6T3BJTWFsZTQ?oc=5",
-      "published_at": "Sat, 26 Dec 2026 09:05:51 GMT",
+      "title": "Psychedelic medicines face another challenge beyond FDA approval - Drug Discovery News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUW55M1IzQkJKN0JqRjFoTHFvM280TG9aYUViV0lobVJNUldvY00zNzhfeEc1ZWkzWURQd2t3Vm9aMzhyZXhYdERwakhMZ1kwcUlVMV84SFZwUUczLWMtNkU4T3NSTjlMU01OVC1RemZ6SU85SWJMS18yaTlqbU5VOEIwamJMdEMzSzVURmowVHdaSjNhUXN3bGR3RHdOeGY5MThhOWdKNA?oc=5",
+      "published_at": "Sun, 27 Dec 2026 11:37:13 GMT",
+      "source": "Global gap recovery",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 4,
+      "signals": [
+        "REGULATORY"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Clinical Efficacy and Safety of Perioperative Corticosteroid Injections in Rotator Cuff Repair: A Meta-Analysis Stratified by Injection Timing. - FirstWord Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zWXJVOHpCWFFZeVQ2VklJRHo3SXVuOUV0eTdZX0NoTnpvMDdyaFRmYTRmU2h5RjlCc0R6UktyOGF6T0tWbzJXYkRrOHlkbEExMVVz?oc=5",
+      "published_at": "Sun, 27 Dec 2026 10:08:18 GMT",
+      "source": "FirstWord Pharma",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "SAFETY"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "IPA opposes data exclusivity, warns of delays in affordable generic medicines - FirstWord Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5QlNZMGY1UVgxV1kzb0JnQW5BQkFKSEstNEV2TmpuSlZtN3F2cHBWMkhwUmU0RndieXF1ZjVpb04tQmV0QzREcnQ5cW11ajNWMDFN?oc=5",
+      "published_at": "Sun, 27 Dec 2026 17:18:14 GMT",
+      "source": "FirstWord Pharma",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "IP"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Sudan says it recalled ambassador in Ethiopia's Addis Ababa after border conflict - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWTg1Yy1QRENOYTBPYzduMEJ1YWZ1S2NSbEV2bFBvX0RLbkxMeWwxT1RSTm1vODg1cF9mNUNfQmNnVGNNOHNMZkVaV0hSNWI3Z01PRFZMTm9QaUFYTUdGbmxvZnJBbFVuajBCY3RXdzdla01yOERaWnFudEI5dTFvNWsxZ1REejZvenp6UzhnVV9vdndQdXdWenZKTUxRTDZxaVBmZ1hleXZfSWluaWM5NURhYmNCU0RxN0N0WWgwNm03TzFw?oc=5",
+      "published_at": "Sun, 27 Dec 2026 19:51:16 GMT",
       "source": "Reuters",
       "group": "GLOBAL",
       "verified_original": false,
       "timestamp_origin": "feed_or_index",
       "score": 3,
       "signals": [
-        "DEAL"
+        "SAFETY"
       ],
       "editorial_status": "DISCOVERY_READY",
       "original_url_verified": false

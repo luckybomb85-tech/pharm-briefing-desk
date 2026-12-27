@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T08:31:21+09:00",
+  "checked_at": "2026-12-28T08:39:56+09:00",
   "status": "PARTIAL",
   "request_budget": {
     "official_feeds": 2,
@@ -8,20 +8,20 @@
     "pooled_queries": 1,
     "total_max": 18
   },
-  "candidate_count": 175,
+  "candidate_count": 187,
   "routes": [
     {
       "source": "FDA Press Releases",
       "status": "PARTIAL",
-      "hits": 1,
-      "in_window_index_hits": 1,
+      "hits": 0,
+      "in_window_index_hits": 0,
       "error": null
     },
     {
       "source": "FDA Drugs",
       "status": "PARTIAL",
       "hits": 2,
-      "in_window_index_hits": 2,
+      "in_window_index_hits": 1,
       "error": null
     },
     {
@@ -48,8 +48,8 @@
     {
       "source": "STAT",
       "status": "PARTIAL",
-      "hits": 1,
-      "in_window_index_hits": 1,
+      "hits": 0,
+      "in_window_index_hits": 0,
       "error": null
     },
     {
@@ -69,29 +69,29 @@
     {
       "source": "Fierce Pharma",
       "status": "PARTIAL",
-      "hits": 0,
-      "in_window_index_hits": 0,
+      "hits": 1,
+      "in_window_index_hits": 1,
       "error": null
     },
     {
       "source": "Fierce Biotech",
       "status": "PARTIAL",
-      "hits": 1,
+      "hits": 0,
       "in_window_index_hits": 0,
       "error": null
     },
     {
       "source": "BioSpace",
       "status": "PARTIAL",
-      "hits": 72,
-      "in_window_index_hits": 72,
+      "hits": 66,
+      "in_window_index_hits": 66,
       "error": null
     },
     {
       "source": "FirstWord Pharma",
       "status": "PARTIAL",
-      "hits": 0,
-      "in_window_index_hits": 0,
+      "hits": 18,
+      "in_window_index_hits": 18,
       "error": null
     },
     {
@@ -110,17 +110,17 @@
     },
     {
       "source": "Pharmaceutical Technology",
-      "status": "FAIL",
+      "status": "PARTIAL",
       "hits": 0,
       "in_window_index_hits": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "error": null
     },
     {
       "source": "Labiotech",
-      "status": "FAIL",
+      "status": "PARTIAL",
       "hits": 0,
       "in_window_index_hits": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "error": null
     },
     {
       "source": "GEN",
@@ -132,8 +132,8 @@
     {
       "source": "Global gap recovery",
       "status": "PARTIAL",
-      "hits": 0,
-      "in_window_index_hits": 0,
+      "hits": 1,
+      "in_window_index_hits": 1,
       "error": null
     }
   ],
