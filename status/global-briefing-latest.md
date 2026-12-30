@@ -1,67 +1,67 @@
-# 글로벌 제약바이오 브리핑 | 2026-12-29
+# 글로벌 제약바이오 브리핑 | 2026-12-30
 
 > 자동 발견·선별된 취재 후보입니다. 원문 및 핵심 사실은 기사 작성 전 확인해야 합니다.
 
-### 1. 60 Degrees Pharmaceuticals Announces Plan to Release Hospitalized Babesiosis Clinical Trial Results and Request FDA Pre-sNDA Meeting in February 2027 - BioSpace
+### 1. As Mpox Clade Ib Cases Rise in the USA, Treatment with NV-387 Oral Gummies Shows Promise in a Phase II Clinical Trial - Phase IIa Stage is Successfully Completed with Demonstration of Safety and Tolerability - BioSpace
+- 매체: BioSpace | 중요도 점수: 7
+- 분류: CLINICAL, SAFETY
+- 발견 링크: https://news.google.com/rss/articles/CBMi4gJBVV95cUxPNThUbl9VRERQenU5U3pKUml5UUkxZTZTMVlaeWRkOXp3TU4wWWxxMG9RcDlMVFgwSHhvT0ZkYUc3Z082Q3FxenJfdzAzc0xXUEYxeXJVdkhKZHh0eXZLNjJKX1ljV1pQX0dTcHdGQXNzX1l6MEtOR0hBaXItbVlZM1NMUk9WZEVXQ1pnV080OFI3N1B6blhrZFlkemFTZ1UtYmpEWGlPeld3d2ZCSmJPSTVITXZBNndROXNyN1FUWmYzU0lWazk5amhlNkRkQmV4RUNxY3ZtNW80azVRNEhWT1BjTGV1ZlhLQkh5ak5JbGlld2V4OEtCcDV4V1Fsak9RdkRFSjR5ejdmT2NmX3ZPYzgydnF1RHBXc0I2MDF3UzlsNlIzT0RCbW5mQ0hMX2tucHl3VUNOYm9abWlyRDVXYXRSaXRRbklzWEZmLXpoY1pIME02eEtiMzJ2Snd4cmFyaWc?oc=5
+- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
+
+### 2. Moderna avoids $1.3 billion payout in COVID vaccine patent case - Reuters
+- 매체: Reuters | 중요도 점수: 6
+- 분류: DEAL, IP
+- 발견 링크: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcTVad1I3bEhEenNwcjRPZFVXSHpZOEhtRzlHd2VEUFlxY2xacnhxWmd1Smw0Z2MzLWN0dVF6U3VTVjNLMEJOUnZBeGlYZEU2SUZUSjZxYnBGdUtqVHNIMFowbU1zSHRzRV9GS3kyaHhwV3h5Sm5LTEE0c3RjcGlBbFZXS2hjNkRJdTRpQ2U4U2JmcWZaNTFDcTJCOWRqOF9uR3FqSS1CZ3dndXlvanpscFJWM200QlBXaHhsNDhoZWt6anhFLVExT2l2dG9PVkh1bUdqZl8taGs4YnhTUy00?oc=5
+- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
+
+### 3. Clearmind Completes Dosing of First Cohort of Alcohol Use Disorder Patients in Its Phase I/IIa Clinical Trial of CMND-100 - BioSpace
 - 매체: BioSpace | 중요도 점수: 4
 - 분류: CLINICAL
-- 발견 링크: https://news.google.com/rss/articles/CBMimAJBVV95cUxQOHJQbThsdGdpYnZmVzYzTjBqZ3FRWndranZBenFDeXNFLVZVaTF2X3h3N012QnZDNm5pVFhyWk0tbFFNT3ZpNnJTdTcxdmozRzFIN29QN1d2SnNMZF9qY0l2ekVWM0xwZllDR3RHLXJvM1FsTlFFZnktLXZsQWMyTk5LM29ITW1scFpEaDBRcDY2RnY4OFdDNkhZajJkVzhoN3BEamtXbmk5VzdGQzV2R1FTQVhvdERFYXhVSUdnb19XZU9xSjU0YjE1akVGbVlBSms1a3Y0SEp4UVRPX1NRN293VjFCZXo3c05idFpmcHIzM2wwV0JVdjdROEtKRXlYd2JhT3cyZkUzMVMtT1Rkdm8xY0VVa2Yx?oc=5
+- 발견 링크: https://news.google.com/rss/articles/CBMi8wFBVV95cUxOc09VN2xrM0NWbDJRSFFDQklfczJTbWI4Y3pYVDhhM2QwRjh3cFNyR0NfLUpFMHZ6MXFzaFRWbks3T3dtWjEzTXdqcGpYQjM4c19SSHdVdi1uM3lLUzFqWUVSOThUeUFDUTlzaFhMN0MzNFlRbmdweHdPTW5YR2JUMkp6aXgxaGtZY1RqVWhHZmVmUVhKUTdqOWxGNnRtcW51bzVxSGdLNk8xU1RndmMwR1Q0QUlXekdCSFQ4Tkh5aEJheFJxUmNBcTJ5Z1d6U256dmpoQ0NpcXNWTGxYMnE2SThIeGFKSThqbDFINTdxVEZndGM?oc=5
 - 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
 
-### 2. InspireMD Announces FDA Approval of Original CGuard® Carotid Stent System for Carotid Artery Stenting (CAS) Procedures - BioSpace
-- 매체: BioSpace | 중요도 점수: 4
-- 분류: REGULATORY
-- 발견 링크: https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQjh3WFYwMkR1b1NDZjVHMkhISjNTVFNTLVdQX0FlX3BoQ2xWQVJGOWMwZzQwOVVzNFZ6aG1oUDRzQ3JjQURrRzlnSVdoa1dYZmhpWEt4NFJoT25DSjR6c3dENTh2cGg0SC1uMnFxTXlpTHhIZTN2S3FHeldpM01uTEpXZlhGOGZzN3VFUWY3cjRtcjA5Smd6bFJ5Q042UWtQVnJVT1RjWkQ4bVZ2S3B2V3Qxd2V3bzVIazhfTDdsUFdrT1dzLVJLX1lCX3luLXZBMl8tVUVEWF9WRnkwYzdFWTNKcjNOdVVwWTBz?oc=5
-- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
-
-### 3. MIRA Hires WEP Clinical for Ketamir-2 Phase 2a Trial - StockTitan
+### 4. SynAct says dengue drug shows promise in phase 2 - pharmaphorum
 - 매체: Global gap recovery | 중요도 점수: 4
 - 분류: CLINICAL
-- 발견 링크: https://news.google.com/rss/articles/CBMivwFBVV95cUxPWXFrNUNSMDNjNFFLcXBfWXRwR0ZMVGVwaFdkeTA1UjUyVEVXc00tcWtUZjBNT0poWTNfMFdSbWZ4QmhCN2V6MnRTOHF0SFNCR0p1UjIwUmlKRUhSMEpxNHRlWmZjUms1b0pFQ19GRU5UcGpUTGJVSzBkVURUTGhRSFp1bGMzSDNwVW5QZmpZUWY0VkpjaU9NZENfNXBSTUFPNDE0d2ducTVwUHAxUTJZTW52STZIZ1RWbmprOUxfaw?oc=5
+- 발견 링크: https://news.google.com/rss/articles/CBMigAFBVV95cUxOMURKQ2tCd0tZdEIxV0NZSm5zeUdaTDNyU0hsS2U0Q0toZXA2V1hTeDk0UUc4U3Y5b3N6QlNoRl9rLUI4c1cwOUdtc3puMFRXZy1TNng3OEFtXzlYQ01wbHFnX0JjVGpPX2trRWVWOTJhUmFvM01tZUpXWXdrS0pPaA?oc=5
 - 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
 
-### 4. MIRA Pharmaceuticals Engages WEP Clinical as CRO to Advance Ketamir-2 Into Phase 2a Proof-of-Concept Study for Neuropathic Pain - BioSpace
-- 매체: BioSpace | 중요도 점수: 4
-- 분류: CLINICAL
-- 발견 링크: https://news.google.com/rss/articles/CBMi-wFBVV95cUxQaFV5QXN0NF9LaEh2Q0RpT2dpZy1mNzNOUkswSFVIdm53MDdSQi1aTndMM0JMU0VWN1dFWU9UNUpZTHUyNE1mVG1KdmJ0eS1EY01UMDRvZjJaNzV1MnBPRU1saC13YnJSSVNyQTZJM0VLakdOX2k2cWVsVGtPeV9lN0V0U2E2VE05LWRiVm1mbkxQSFptaW9zUEpZVm1UNXJmR3hKZUFrOVpTYllwa1cwZ0V1TG02aENhemdoLTh5TGN6eTRjbTU1d1IxN3BFZE84SVJpUjRlOVJVY2p3amhtNk5VVzdQZUdwWWx4Nk9sY3hGaGgxdE5ZMi1sbw?oc=5
-- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
-
-### 5. Medicus Pharma Receives FDA Feedback Supporting Initial Stage of Teverelix® Phase 2b/3 Registrational Intent Advanced Prostate Cancer Study - BioSpace
-- 매체: BioSpace | 중요도 점수: 4
-- 분류: CLINICAL
-- 발견 링크: https://news.google.com/rss/articles/CBMiigJBVV95cUxPZF9DNjNvUzhnSVBpTFpHWjFyOWp0cjBZeXhheHd5UXU0a1JJSkNCWnFCWU93YU1FZWNFR3JkT29xTjVrMzEyZW5GVWxQdHRDZ1pCSjdUamRDZjBmaWNtSkVVLUNDRHZ1MDRkVkJfRk8xODlabGRqYmF2QmRFWGFsSGtEVGFoNmZvMGk4OFpoUG05SkV4d1pCU013YUpETmQ0Y1JzZHdVYm1MOERtS3g5RDlsZWVEanpjYV9zX0s4LVhxTWNTbTdmT29RWHVUSjZSSThNQURrQm9OZVg5Z1UzX2ROdzAzc0RGZ01UTFpwQ242U1hTQXlkVk9qU1FJRjZNZ0xWMnJTeFhkUQ?oc=5
-- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
-
-### 6. Vivex Biologics’ VIA Disc NP® Maintains Pain Relief and Functional Improvement at 12 Months in Pivotal, Sham-Controlled ASCEND Trial - BioSpace
-- 매체: BioSpace | 중요도 점수: 4
-- 분류: CLINICAL
-- 발견 링크: https://news.google.com/rss/articles/CBMi_gFBVV95cUxOc0s0RnM1TzZFazc1SG8yQ3EyN2drbFFXWmU4ME1TWkZ5ckQ0T1ZvY1ZwV3NlZTlOSHNNMXpqeV9GVzhkekZKajNCa2pBTmFXM2owZGVtZVVMZnM0U2tXRUdZOXFaU0NHYUJJTmJHeURuOW00QlZob3J5QUxTWnJGc1JWZWRsU214dDRwYVVONlB4aGdzVW9YSl9FWHlBSkVROFBsem1IekNuYnVHdzgyeWdncXJvZFd1TWFROHRfUXpnZTBsUTRXeXQ1NlFYdEpMN3RYTndNemt0d0hTSzFUZzZ0R3pyc3N2eXV5S2NaTnhVMWhIdWFXVlpONHo4UQ?oc=5
-- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
-
-### 7. Weight Watchers Expands Clinical Offerings with Access to Novo’s Newly FDA-Approved Glemway - FirstWord Pharma
-- 매체: FirstWord Pharma | 중요도 점수: 4
-- 분류: REGULATORY
-- 발견 링크: https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HVnRaSklSajl0cUc0NXNmUm9wYXlCZmh1ek1DWDlBX3lPdi15RkxmTnBWY1R1Z1p4SjRIX3kyVmV4eDNma0M4VHhGWEdIa3R0dm5F?oc=5
-- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
-
-### 8. Ambros Therapeutics Announces Closing of Merger with Werewolf Therapeutics and Previously Announced Oversubscribed Private Placement of $150 Million - BioSpace
-- 매체: BioSpace | 중요도 점수: 3
-- 분류: DEAL
-- 발견 링크: https://news.google.com/rss/articles/CBMilgJBVV95cUxPRHloTjMxVlpEdEh1VEMtSUZPazJja0Y1cjAydWRDUXUwM0EzVzZuUEFLa2tKMUtQVU5HR3ZPcVJQbThrNjlPVnVrYjBMOS1vTzc2TGtuVjNPRlZnU21mNXNybkZWclR1UDZNLXV2UDhjRGZGYWlISXFMTG90TGU3T2lxRWdsSGpISVAwbm1DVzZlQVNZZWtfNEJBbjV2dnpaUzd0dndMUnlraVluMWttY0ZvWkhFUVV6cG9sdHVJbjVTMEx0VlRkY0ZEclJNYkRIbk1VUExYWWMxUVRocU1FNjRGSlNQLWtMRU1HS280a29qbFpnYTc1Mm5KVTliMUNYME5FZXN2SnIwQXpHLXhpN2IwM3NKZw?oc=5
-- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
-
-### 9. Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show - Reuters
+### 5. AI raced ahead in 2026 despite doomsday warnings and opposition to data centers - Reuters
 - 매체: Reuters | 중요도 점수: 3
 - 분류: SAFETY
-- 발견 링크: https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5
+- 발견 링크: https://news.google.com/rss/articles/CBMivwFBVV95cUxQN1pDV3pVSXFjeEhDbnJ3T2c4OVREUnctbS1fd3RaV0o5Y3hvNmppTGZDYTFmWDJSMmNlaEU1TFhUMnRNNzVuX1R3R1o5YzUyZ05pQ2NSVVhwV1A4dEZ2UFl3TzJHbk4xdDhrTjh2X2o0cXN3RHhRTi1NUkVDVnl4dFpPSWNNYl9LMTZ1dzFaN3BCYUI0d2k0S1l0eHBTRVdSelFWY1BXOGFBT3pmQVFyTlpfdzhFWFEwVkQ3Z3RWdw?oc=5
 - 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
 
-### 10. JCR, Italfarmaco Enhance Rare Disease Partnership - Scrip
+### 6. Ambros Completes Merger With Werewolf, To Debut On Nasdaq Under Ticker 'AMBX' On Dec. 29 - Nasdaq
+- 매체: Global gap recovery | 중요도 점수: 3
+- 분류: DEAL
+- 발견 링크: https://news.google.com/rss/articles/CBMipAFBVV95cUxQME55ZVJOSVVQV2pkTjdFWldIX2pkc1JLNXBWekpfbGE4M2wxNHZTcW5yMG1zNmNZTVVZRFgtbGpEQkwxekxDNXRfbzU1b3VUbk5uR1gxTmNsNm9vMjhfVUtiTVBMUGMtem5PUVdyWUdaZnZWUzEzYzA1ekQ4TlMyNEN6QVNRNFhZaTBBYmlpbWo0eGZCWXJkSEg1MjE4RWtXU3c2Tg?oc=5
+- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
+
+### 7. Biosimilars Deals Explode In 2026, As Industry Leaders Lay Groundwork For Future Opportunity - insights.citeline.com
+- 매체: Scrip/Pink Sheet | 중요도 점수: 3
+- 분류: IP
+- 발견 링크: https://news.google.com/rss/articles/CBMijAJBVV95cUxOdWUwTlJSbHA3ZWRLQnJsVjNBakFLbGJZVkc1Y3RXRVNoX1UxQ3k5dnRTd29MYzZXbldmbWVOVml6ZFY3NEItaGRqV2FwV1M0Q195aU00Um1LaFhvZUVVQWJOUDQxNU1rMVJlVjgwZnlFRTZCdE1XV1VrZEh2MTNjejczdW9RUHZPUGl0TVdJN1lua1JsaUZYcTQzUnp5TkI0TVRrQlRSUFl1cHlDY0JDaWtlRXVGTnhLOTNycnpBUnYwcHhQU3p4S1NaanVLY0kzbXZBb2tOV3hRS0lkU2c0ZDZjc0luQ2Vab1daVGw2NzNfbG85MUU0SmQ2Qmo2WnA3LTJYSThsSFV5VFZL?oc=5
+- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
+
+### 8. Coloplast competitor MIMEDX closes acquisition after antitrust delay - MedWatch
+- 매체: Global gap recovery | 중요도 점수: 3
+- 분류: DEAL
+- 발견 링크: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aZEc0ZTI2V1ZZNFNVWThKS3Z4bHpIYkdaWUY0bjJkY1FGazZlUy1DM0tVcEJnampBNl9MQ054cGxBa3NVRzN3TmROeTkyVXBGYzNJeFNqQV9vSDFGZ0NXVlB1UQ?oc=5
+- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
+
+### 9. Ionis To Take AstraZeneca Payment As It Exits Wainua Development Partnership - insights.citeline.com
 - 매체: Scrip/Pink Sheet | 중요도 점수: 3
 - 분류: DEAL
-- 발견 링크: https://news.google.com/rss/articles/CBMixgFBVV95cUxNelZWVk5ZYjhpUGl5QzFnWEV5VXkyQkFTcC1Xbl8xaGMxc0pQU3Vxa2tyV3ZQNGlwaFRiSDVqVUlETWZVbHgteHJ0OHVjTmd3YzNrTS00YnZ2cFdtOE9kc0NZQktud0tXS3BLRWxxckNQQURCeWhiWXU4ZTgxMGhaNUYtWk95ZGxCVFBYellPZ2xNd3V4b01HRVlOa1V6elktdjViN1JxNzNUZ2RZNl9pVDdqaEE1MzlxWUxrak5SdkZ0N05IZGc?oc=5
+- 발견 링크: https://news.google.com/rss/articles/CBMi6wFBVV95cUxObkJxX2p6emlvWHdLMmNIOEVwZjJhMEhTOFZFeC1XZmp6Skp5Z1BuYmx0Ylo0eXRJc1hkRFdLeURHVGxFYVRTRHBzUlFiZU1KSWVxUGhMYWFRdVBQeFlZbklIZDA4T2EwX093dW82ekswTlliRzZUc0xhZHB3WWhmSUcwcVMxalpGcEt5TVhrMGZRSUJJUWdYOHJyVmFzQmlDYi11dy1VSHBWQXlhMnhKVTZZaV9MbkpBMVVDVWZGbVBTOWdhZW9ReWxQTjR1cUh0R1N5TkllcmlRd1BRMi1BTnhXN1ZNeXdZYU1r?oc=5
 - 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
 
-선별 대상 248건 중 중요도 기준 통과 17건. 상위 10건 표시.
+### 10. J&J moves ahead with $5.5 billion talc settlement - Reuters
+- 매체: Reuters | 중요도 점수: 3
+- 분류: DEAL
+- 발견 링크: https://news.google.com/rss/articles/CBMiugFBVV95cUxNcjBVY2Vka3B0YWF1YnRXcVBWNHhTYXJjWnl3NGp5a0ltaHhzTzMwSEVQVVpkMEdsRHp5S2VQQlR6Um1XZ3ZlUmI5LURIaVBfeEtleHR5Q0ZjNG9mOGVLU0Z0cmlrNDdpeEoxMWRZVWNGdkJVNmsyYl95RnNrMk84V1dhWU5vWWZlZ25tNXdsM1puRk44MGtHd0YwRndrSVl3VUJ0clB4Yzc4SW1oeFF1NWUxZVlnUFd5V1E?oc=5
+- 확인 수준: 검색 색인 후보 (원문 사실관계 미검증)
+
+선별 대상 237건 중 중요도 기준 통과 15건. 상위 10건 표시.
 
 자동 기사 발행 없음. 원문 검증 실패는 브리핑 후보 제외 사유가 아닙니다.
