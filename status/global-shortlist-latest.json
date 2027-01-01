@@ -1,27 +1,11 @@
 {
-  "total_input": 178,
+  "total_input": 220,
   "ranked_count": 17,
   "shortlist": [
     {
-      "title": "Zydus and Formycon sign exclusive licensing agreement for pembrolizumab biosimilar FYB206 for European market - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PS2Z4aXVaeEY3S2hoLXU4T2VyMmRrdzZ5MmFlR3NJR2NZZEVHbWJOM2M2QmVpWFplN3V3MmlhczA0MWFFMEc4ZHFYTkgtNHhqc2t3?oc=5",
-      "published_at": "Wed, 30 Dec 2026 18:01:20 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 6,
-      "signals": [
-        "DEAL",
-        "IP"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Alzinova strengthens its medical expertise ahead of the Phase II ADVANCE trial - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCWVhuYkkxTkFrUHo0b01Jd01FQ0hyVFhFRnkzNjRHR3NnMzM0ZFRoR3JEMnlzQTdDNlFIR2kzMFd5aHRnWkNnQmkzVnQ3UUVTVUE0?oc=5",
-      "published_at": "Wed, 30 Dec 2026 15:41:15 GMT",
+      "title": "Enliven Therapeutics Announces First Patient Dosed in the ENABLE-2 Pivotal Phase 3 Trial of Relcobatinib (ELVN-001) in Patients with Previously Treated Chronic Myeloid Leukemia - FirstWord Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45Mkg2UzJVSGVVa2hRd2lLbmp4OURvN0kycmVoREVDMUs1bzR4cWtweUpCVkFoUl9XeEprdkJvRXFYc0dyRE1NUG5RS05fYUpGc0Nj?oc=5",
+      "published_at": "Thu, 31 Dec 2026 13:09:57 GMT",
       "source": "FirstWord Pharma",
       "group": "GLOBAL",
       "verified_original": false,
@@ -34,24 +18,9 @@
       "original_url_verified": false
     },
     {
-      "title": "Lynk Pharmaceuticals Announces First Patient Dosed in Phase II Clinical Trial of LNK01004 Ointment for Chronic Hand Eczema - BioSpace",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZTdSZXpOcGZkeGw2Q2k0cFE2UnhYcXZzMDdhMVVhSENJQXFraWRENVQwbTRfeEpMa2J3Wk8xM0hEaGZTdV9TMU55cl9iYWh3dmNTR2FYQ25XcTdNS29aVTE4NkdvVHVfTUl2WlowX0N4X1FGZnI0Tl91cWNwVlMyVm90MDVWUmxIZENtazV0MnEyTUVYS1dEYjVVclplWVF6SXpwZ2k0MlZ2VHBlNXQyWnRSa3gxUFdYRHBFRXU1aUJKckhaR1MwVFp4eUF1LXRVRTdsdW94NmRuNzhUeHhDM2JNdVVPUmtyRVV3R1owM0NCQWhB?oc=5",
-      "published_at": "Wed, 30 Dec 2026 12:47:19 GMT",
-      "source": "BioSpace",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "CLINICAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "SYH2078 Injection (Double-Stranded Small Interfering Rna Drug) Obtains Clinical Trial Approval in the U.S. - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hMHI3allJM3Rndi1FZVRFMjNyc3U3b25lTFBVSUZ0eEJxVmxSUi1kLVNKNmRRcFhqMzlRWVhVdGNaWjNVZE5ydWE2RU9RV25TTGJB?oc=5",
-      "published_at": "Wed, 30 Dec 2026 18:01:20 GMT",
+      "title": "Indacaterol and glycopyrronium bromide powder for inhalation obtains clinical trial approval - FirstWord Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CRmYwQzByR3J4UlhnN1YxclNON1JMZnY0NnZaM0VTTDBYTUs0a2cyTFBqclZsM0NNSXNGLWowdkhBZUxLZGxmMkV2VFludWtqVFBz?oc=5",
+      "published_at": "Thu, 31 Dec 2026 08:16:09 GMT",
       "source": "FirstWord Pharma",
       "group": "GLOBAL",
       "verified_original": false,
@@ -64,10 +33,10 @@
       "original_url_verified": false
     },
     {
-      "title": "StimCardio Announces First Patient Enrollment in NeuroPulse Pivotal Study for Atrial Fibrillation - BioSpace",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYVIwZVprWDJWZnlPUjJJNnI2Y2tIRDVjdi1Gb2ZsV1FYRVdDeXVQTFlVdFFENWExVVNDZXc5Um9fcmNFdlNuQzRtQ1lIQ2I2YVlCQTFCSlo4S3E0aEdWY2V0Y19PamJoUk03OUU2QnFQNURGNkVWREJTajdHd2kwOWV4NUU0NTFDd3R2eTcwSVhkN2JjTW1ENjNRUmVYR0N2RTR5YXhCT3F0NTR6cnRqazV6WUJ6VDlPZUVzNVZFbDZlT2lSLUdBR2N0SFI4aEVKSlVR?oc=5",
-      "published_at": "Wed, 30 Dec 2026 16:04:22 GMT",
-      "source": "BioSpace",
+      "title": "Silexion Therapeutics Announces Successful Completion of First Cohort Dosing in Phase 2/3 Clinical Trial of SIL204 in Locally Advanced Pancreatic Cancer - FirstWord Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSbUd4OEoyOF9zNnRkR3VQa2JXcEItOTNLTlJmNUlsMWRoMlFnaEIxLW9iVGJqanFpc2RKODNMd1drWm45WGt1LVlzUDhEME51eFFJ?oc=5",
+      "published_at": "Thu, 31 Dec 2026 17:56:52 GMT",
+      "source": "FirstWord Pharma",
       "group": "GLOBAL",
       "verified_original": false,
       "timestamp_origin": "feed_or_index",
@@ -79,84 +48,9 @@
       "original_url_verified": false
     },
     {
-      "title": "Aphios Receives U.S. Patent Notice of Allowance for Novel Nanotechnology to Inactivate Pathogens in Whole Blood - BioSpace",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeHRrdDF4WEZkNWdCbkE1MUs4bVQ3TmQtMDZZNHRwYVpwSTBiQXhKS1pJQndjZlhMZW53Y1lkV2JUS2lBVEp0TEdUU2hOX0RSajVRamd6UTUxVFEzR0k4YmR0ckg1d2J5N0NESGhLRDZnX3pvak51RXpobkFhUlNUQlUzMEJqY0VhUFRXRnBoUWk1NnBmSnNZdWxjaTltVFR0eDNfX1JTSXhUVVBEZ040X3JQVVJDNDF5b0FPOHVkMFA4aFNkRjlpLTQyYWZzQl8ydmRpV2VSVHVCU0wtYVNnelN5RG8?oc=5",
-      "published_at": "Wed, 30 Dec 2026 16:04:33 GMT",
-      "source": "BioSpace",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "IP"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "BTS 2026: Can India Turn A Billion People Into A Healthcare AI Advantage? - insights.citeline.com",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNFRCYzJGWndsQjBmWUR2SnluSXRpcVpUNGRZczZwWUd6eVVvNFJabkpvVWxvUDdZRHJZVGpydUFyNnRXS21iZUw4d3FCX0h4MDdGZHN3bzczRG1iWTFhTzBVQmtsbk5teDBqcFFaZThKaFNubktDVXpSQzVwTC11Tll1UExyeGw1VEdPbllaM25qX3pQTTFmUG5aTVFaSVBmZXBCZW5UYTQ4YUdBVXB1bEhZQUM1dU1ody1XTDRLWGdTenY4MDRHZWlxU3JTUkItVEwzcDd0VnIyalJLLU1j?oc=5",
-      "published_at": "Wed, 30 Dec 2026 11:41:29 GMT",
-      "source": "Scrip/Pink Sheet",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "ClearOne and Vivani Medical Extend Merger Agreement for Cortigent - Business Wire",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOck9BaHg5MVdrMTk1cmNSajM1cl81ekVxMzZuNjVueVVlSUlRSGQ1UnJVd1l1TGxXNVY1TFQtUlF0M0VOSVpWc3dVdGhtTTZsTk90YVNuZ3hwZU1saGdjTE85MnJIa1hPZ1FfVmhMb1ZnMHVjcHpma1MxTGxndGZpUDZSb2VmQTVJZjBEVk1Jelh3R1JtZFhFRGFXNnNZVEptaWtQVThTUFRkelZldHJMTW9YYjVLUW9mYjZkczg1aw?oc=5",
-      "published_at": "Wed, 30 Dec 2026 14:00:00 GMT",
-      "source": "Global gap recovery",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "DataMEDS AI Signs Definitive Agreement to Acquire TBIA Cancer AI Blood Test and LymPro Alzheimer's Blood Test from Estate of Todos Medical - BioSpace",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRzdxVDNzam9YNy1FUUZVZkZRRTFRblI4UXplZHhtN2lnSjA0NUxZU292b0tVc0U5U3M1d3JXNlZZaU5nQUZINUdVLXYzclN6VWYxOEk5SnBRUWRBbkY0azhnVjB0STd6V2VMNE1FcEF4SHFrcVByNlVuTlZxc3pzdTBvRlFhdnhOZnItT1RrOWNnbnB1c0RNV29TU21pWWFMZGRrZXdaMU1ZdGNTa0phNWExMzY4X3J1aEt6NldCd19GbGE5eWxNTU1RVHpSV0JySWtoc0NEQTh0V1FSdlRfbThweTJyTndKN0loZ2pqbDZOOU1CYlBqakZ5NmVkZmNnak5LX0htaWE?oc=5",
-      "published_at": "Wed, 30 Dec 2026 16:04:23 GMT",
-      "source": "BioSpace",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Japan's SMBC set to invest up to $5.7 billion in India's Yes Bank in record cross-border deal - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ1hsZVlWUlJFWUtRZEhVZEYydmxhMDFZQ1JOd0VodUViZDRvOWlYbHpxT05RUlpQTG5qbldTUjJIMGRxZGppZHNkanREU2RPMFdJZmF6a2Rod1N6MlhqdXQtUjd5ODhkbVd2MGhFOXB6RWQ1WnRZcTlTa2IwNU1lSERHTHZtWXRMYmRrUG5Zb3JRQVNjVHZSSnhvNzQ3Ry1ZcjRLM1JlZG1CRzdxM3c?oc=5",
-      "published_at": "Wed, 30 Dec 2026 17:46:28 GMT",
-      "source": "Reuters",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Kia to recall about 93,000 US vehicles over instrument panel display failure - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0RBUU5pakFENm5pOHlPakY1WTExbjl5aFpTUU5Hd1BvLThWTW9OeFcyNU50SUtISzYzdWdYS1VER05wVmtTeUhsR1NDcjAwUERRVllkamM4UVJ6Yk40ejNIOVhjT243V1dYRmxPUW45OS1GV0JEQjZ6YTZhd3VwR2xPVmhYZXZwU2J6aUhOSDZKQm9JVU1uOHdIR3RQZ21PLXFPTENGY3FHU19kWEJvNFRCN2cyaGJORFFoY1VoTkxvM1E?oc=5",
-      "published_at": "Wed, 30 Dec 2026 19:22:15 GMT",
+      "title": "BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVHB5T0FRTm4zYXJpdHY4d3FZcGh1N2E0SC1FV2FCZXk3N0VHYkNVWmlGS0taVWNTWUx5WmxmZGlWemwwbVZyYjdBNTN1cnZHeFRZRVB2SkloVi1BaFBUUFM4NFNHTzdJOVFTVm51bUdBb3JNUWkySld6OEwtbFJHaW16V0xZcGd1ZWxub3AxcHNnRnNGLVpQRVpjLS1vaXY2eVowak1Mc1lxWi04clowdTNyeDJiTTM4YlM2RTh1NWFMZjF0MXNuek5wSF9Vdw?oc=5",
+      "published_at": "Thu, 31 Dec 2026 17:41:08 GMT",
       "source": "Reuters",
       "group": "GLOBAL",
       "verified_original": false,
@@ -169,10 +63,40 @@
       "original_url_verified": false
     },
     {
-      "title": "Medline slapped with 3rd FDA warning for manufacturing quality violations in 2026 - Fierce Biotech",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS0lRRUpjblh2aGNQNmw0djM3OU15S2MwdDZhcUpGcG9uMVRsOUMxcFZEUzM4QUVBaVVFaTdtYVBTQ0RtSDZ1d00xQWpvU3VNWHVuRGcyVUxCNm1xVkNwT0U3Mm9ZZjcwY1ZzR1czYUZLaW04UWlsQ3ZlaGczZmdMc1pvdmhETHI2N05MSUlTeUw3aXlLY0xCOTJ5b2xESGlPQ2VpQXdzNG14SlE?oc=5",
-      "published_at": "Wed, 30 Dec 2026 16:06:17 GMT",
-      "source": "Fierce Biotech",
+      "title": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUcxMm1BNy13RDBOaWJrMlhQQ0F2RXc2MlJHTjBrRU9ud25OTkc1SzJJdFNKTFZmdHh3bTBfdkpSVURReGNZZmlsWjlUbkpka2FzNEk2NXhPX3JoVzhVTFRGV3VmTXd3WGk3cnBuei12RndCZF92THNzVUQ4R3pqbVJURjRsVUZ5N3RNU3VITklpaUVnWWRDbFhPWDZiZHFpZ2oxSHIzV2ZtTHc5YWdySmdIcFU0c3EzMTBXV2twdm96dw?oc=5",
+      "published_at": "Thu, 31 Dec 2026 16:41:14 GMT",
+      "source": "Reuters",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "DEAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Fed injects $20.5 billion in repo facility ahead of year-end - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVjBjLVhrX25acHhxdU0wRlNNNzIzNXh0elhtemFzZjVLQUIwaUw2NDVBZGo2YmVpQ1NINW13OWE0SnVfc1BKNzJWUWJkSmlSc1o2cnc2UVp5bk82Yk1nOTlMRlNIY3R3Y1NMNG1MQ0QyT01lN2RVTnNCZEFMYlVFdGpzVXAya1BFbWdtTTI4dTY5REVRRExJcnRQTWR2WnpZYTRN?oc=5",
+      "published_at": "Thu, 31 Dec 2026 20:06:49 GMT",
+      "source": "Reuters",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "DEAL"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Flood, avalanche warnings posted as California braces for year-end storms - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkdGTjJ5R1pTLUpISFFLUGIydy12dlpGSktfT3VLUWt2VERIU25UWGVPTm1hMGN5QXp0M2p1dmRhRWt0R1lQYjhMdFBBYnVDVC1fNlh2dXlZVVFKTERGVGVfMmRQSWJRVURnemwwemZ5VkkyMXdlQXJjc0l4a3hycDd5VkhTYU9Sb3drRWswck9udXY4bHE3NjBGdWFoOUlDZ1Qyb1JWQmdjV08td3NzNDM5cnpPMmpONjJmai0wSUs3TUc1Zmc2THVR?oc=5",
+      "published_at": "Thu, 31 Dec 2026 20:32:10 GMT",
+      "source": "Reuters",
       "group": "GLOBAL",
       "verified_original": false,
       "timestamp_origin": "feed_or_index",
@@ -184,9 +108,9 @@
       "original_url_verified": false
     },
     {
-      "title": "Moderna secures $1.3bn reprieve in Covid vaccine patent dispute - Pharmaceutical Technology",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRjUwSG5sTzlGWm9kVDVrb3VRZEEzVGlVYUJzbjYzVW9RM0RQUE1NalRSREtHU1hPOUYyM2F0UFhjZjZnMVJnSHRMYmtPdDF1TzdoaExLYnRLYlY3QTE1eThhSDJmR0pKU1RGMjkwYkVkMXRHSFBvb21CaF9YOVZxSVd6Z19tcGlab1JUbnlMemw0eEJ6YzNoeXlZYTJmUmdLclozQmIxa05BeVNBOUhN?oc=5",
-      "published_at": "Wed, 30 Dec 2026 15:21:32 GMT",
+      "title": "Formycon and Zydus agree European licence for biosimilar FYB206 - Pharmaceutical Technology",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdjdwdmhZdkcyUnJBaEllbGVEVE5Ld2QyN2hLY0RTRGhGa1BqUy1vUHY3c2toUkxZVldYZ3BDOVlRYzRVT1RndHlQdFZBM0x0dzF5TGRNZTN5TVJ1MTJjVS1aWUNlS3hhWDkxT3RzaDVYeFRRYVE5aVRsbFpIcVdoODFB?oc=5",
+      "published_at": "Thu, 31 Dec 2026 10:37:06 GMT",
       "source": "Pharmaceutical Technology",
       "group": "GLOBAL",
       "verified_original": false,
@@ -199,9 +123,9 @@
       "original_url_verified": false
     },
     {
-      "title": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcHdaOHpmUElXU2Uzc1lOeEdHWEVmRnZpYk16YjhnbEdMcmZzd1kwT05VMTZPbkZyS1NpVjhYbEVqUkxMOEZvV2FXcDlvTGxReF9SUEdKa0pUUHZyUXZoM2hDcXNGU0djNWhzdXFSNk8xZ2RMbG9DbzQxam9tTE80T3hTaDRrRDNycHJTYjJoUGd2di1ybHhwVVQ3VENBWWRIZUhsLVlvOEFnUmdVTHc?oc=5",
-      "published_at": "Wed, 30 Dec 2026 20:44:49 GMT",
+      "title": "India's Yes Bank shares drop after $7.5 billion SMBC deal sparks dilution concerns - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQV9OTmQ5UFdPRm90TDIycHlWalNISnBUVC1ORFRBNWdwNDRWZl9DbDU5aHE0R2t6MGtZRjhiWG1LczNQRkt4QmRDVktLS0pBMldCbVdIZC15bkFLbDc1RktWcGhEMnVuNkRwUjBxVVZORUFKU0R5blZrb2otVlAtbTdpR0FXQy0zYXllWEg4VUhwUDVLZ3hUNE4xajhOREpuTGt1b3ZkaW1GdFpoSV9fd0M0eFZiOEFRNFZJRk8yeGJZQTlMMnc?oc=5",
+      "published_at": "Thu, 31 Dec 2026 17:43:03 GMT",
       "source": "Reuters",
       "group": "GLOBAL",
       "verified_original": false,
@@ -214,10 +138,10 @@
       "original_url_verified": false
     },
     {
-      "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5",
-      "published_at": "Wed, 30 Dec 2026 13:31:53 GMT",
-      "source": "Reuters",
+      "title": "Intelligent Bio Solutions To Acquire SMARTOX - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OamhKaVFPdk52UTY0U3k5Mkd6U29aeFFEWTBXSklMX211Uy1BWkl5MkhfYnRFN1ZoZkloNHFpbTlROTlEd1dIZGZPc1pQSXpFd0RDWEFCT3ZxbTh3UFlqUnVZbVRDM2VJdG1mMVBPejY0UUw4WHlPNVdVemJxQQ?oc=5",
+      "published_at": "Thu, 31 Dec 2026 13:55:00 GMT",
+      "source": "Global gap recovery",
       "group": "GLOBAL",
       "verified_original": false,
       "timestamp_origin": "feed_or_index",
@@ -229,10 +153,10 @@
       "original_url_verified": false
     },
     {
-      "title": "SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUprS1UxWGJiZFhDWXo5LU5DLVJYbGdzNnVkR2M0Q214a1lkZzA2bFVWTmczNExDZDV5cmdTcDJDdXExZVhqWmtncGtHa0p4TGZYbTVaM0U5eFdqRlNlMEVXZEJJZXJjSnptZ1F1ZFRzYW9KSk9ZMlJkeldkRDNpT2dxSlFOMVBRdmpwSzhxZWtSYXdOaVB3LTRzejhyY1dHMUdUeTF6WVlHMzBYMWdCVWJvNA?oc=5",
-      "published_at": "Wed, 30 Dec 2026 10:32:01 GMT",
-      "source": "Reuters",
+      "title": "Junshi Biosciences Enters into License Agreement for JS203 (CD20/CD3 BsAb) with Fosun Wanbang - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOUNyVktzZnYydHpXVUQzZjdkWlg1LVZfNmx0dnZwYTRuWk4zckVPX3paWFBSVHNNdGxNakcyNWpXdkZkMk5GZE10WXFHTHZ1X0RWTE9MN2JGb1llcHNKbXUyUVVKUzZIc3YzSnJPZm94UkxBQ3VPUVJNMm5EcndKUnM3Rl96R1AtMmRndTU5cWpXaW93MTNoQS1aS1dXZkhkSTRoTnhScTFDbVVEN1JpMEZ0bEEwenozdnhzWVNDSTBHbk9obDYzamE2RQ?oc=5",
+      "published_at": "Thu, 31 Dec 2026 14:30:31 GMT",
+      "source": "BioSpace",
       "group": "GLOBAL",
       "verified_original": false,
       "timestamp_origin": "feed_or_index",
@@ -244,9 +168,84 @@
       "original_url_verified": false
     },
     {
-      "title": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNVV0Y3EzWGhkMVZIRGxIVnNVTU5OU1BDTFFvUy1WRlZXTzB4MVYzUHgxWEhLMXI2ZGtIWkpSb1NQb3k1RllKTVotNGI1UmVfbGRWRGtIT3JzSm54MnhON2tkLUNpV1VLVkNhazhaYmctRHI4ay1xTEQteVJtYXFjRzFXWjR2dV9jM3lFMEplNGRPbTcybVpOZ1RCZV9UWHptWDBrT3FCTGdfUkJaS2VVRFZwV01yTnkzb2N4UGNZTko?oc=5",
-      "published_at": "Wed, 30 Dec 2026 18:56:31 GMT",
+      "title": "Medical Device Recalls - U.S. Food and Drug Administration (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSjU2d2NPb0haMUJ4R3lSd3hhOUd2cmRBRGw0cGNUaDE5RlpaVGNUb2R6LWpURFIwdFFmUFJZMTVidVhxTF9YSkZaY3k0aGFBVUVxTllPYjNoOERjTEs5T0l3QUF6Q2lrbGFuX2F4MzZkQzMxUFpna183S0ZVRm5IY3JFb3dLOFBnZ1hvZmJxNnRGX0JzbjRBNEFadWRIcW12V09XNS0xcUdrZw?oc=5",
+      "published_at": "Thu, 31 Dec 2026 11:50:37 GMT",
+      "source": "FDA Press Releases",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "SAFETY"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWduaENOU294RUhYZUpFMjFDcURsTExYaWpxMnV5RFdKMmlfREdrWFVkbUI2Z2tZX05OdGd6XzlWZmlqM0hNdGh1aWJ3MDAxeHcxZ0tIejEzTGdabkUtaVNCeXZQWVYxZWtaMGJDbW1wbEFGT0hoUEZSWXUzSjNiY3NOOWZ0VFZqVU5CMVZzZG5zb3JFeGMzckxFaldwRTZORW4tZ1hDczFHUldFZ2NzRVNKSU9rZTg?oc=5",
+      "published_at": "Thu, 31 Dec 2026 21:43:44 GMT",
+      "source": "Reuters",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "SAFETY"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Sandoz launches generic semaglutide in Canada, advancing access to affordable GLP-1 treatment option in key global market - FirstWord Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xd0ZxTHpSVWhHTGQ3V3J0Y2JfUHRTNVNya2ltTXlMYTh5YUlUcXZUQXZKYUFzRFB2SDNUZkN6blBhQ0RKSEhwU1l4MVpHaU0yM3ow?oc=5",
+      "published_at": "Thu, 31 Dec 2026 21:09:18 GMT",
+      "source": "FirstWord Pharma",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "IP"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Trump signs US aviation safety bill after fatal air collision - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHI1TzZ5YzdBdXh3ZnVEdnZQZ1NnMjJCY0VRdWloNWZNaWx5Z20wSUlqLWNVQWlUOVQ0Mmo5X0tKV2QxQnhFbVlnVEthRjhFRTZIa2VkYmI5Y1dsaE1sYm1jMzd0dlg1dUNZQUdELU1uLXlVd3p1SjRxVkQ2d2xaRUV6ZmZrWFBWNFRQODA4TEw0c3dKMU9Rdm5pOGdnb0IyVGdWZHBNV21vaGNsWUFyOUdaQ1g?oc=5",
+      "published_at": "Thu, 31 Dec 2026 19:21:24 GMT",
+      "source": "Reuters",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "SAFETY"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "US judge rejects Trump administration bid to block Minnesota climate lawsuit - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcXk4N19Gc3BNcmtxcThTRU1xYTJXQnA2M0taeDVrbmFLVE1CdVdSa1ZMZ2lNMXI3Zk5XTE00ZGdZemQzZGdhUmZtLWxEaFFPN0xOWEtNYkRocXhDMVZJMS04MVhmMXJiUHVSWk5hSmU5OEFLY3NFN2lUSW9OUEN0N1FXdjNPc3Atb2pySDZqUUVJNHFRc0lPRWlSS1UyMTBNMXU5ZTZQYjYtbTZTVXQ4YVhQOVNWZWM5ZXVZSjVrZ2VnVktj?oc=5",
+      "published_at": "Thu, 31 Dec 2026 21:34:21 GMT",
+      "source": "Reuters",
+      "group": "GLOBAL",
+      "verified_original": false,
+      "timestamp_origin": "feed_or_index",
+      "score": 3,
+      "signals": [
+        "IP"
+      ],
+      "editorial_status": "DISCOVERY_READY",
+      "original_url_verified": false
+    },
+    {
+      "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
+      "published_at": "Thu, 31 Dec 2026 16:31:45 GMT",
       "source": "Reuters",
       "group": "GLOBAL",
       "verified_original": false,
