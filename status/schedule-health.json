@@ -1,6 +1,6 @@
 {
   "status": "FAIL",
-  "checked_at": "2026-12-31T10:18:18+09:00",
+  "checked_at": "2027-01-01T10:38:52+09:00",
   "timezone": "Asia/Seoul",
   "detail": "schedule collector failed: RuntimeError: OPENAI_API_KEY is not configured"
 }
