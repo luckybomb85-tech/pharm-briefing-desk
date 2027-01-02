@@ -1,221 +1,72 @@
 {
-  "total_input": 220,
-  "ranked_count": 17,
+  "total_input": 184,
+  "ranked_count": 7,
   "shortlist": [
     {
-      "title": "Enliven Therapeutics Announces First Patient Dosed in the ENABLE-2 Pivotal Phase 3 Trial of Relcobatinib (ELVN-001) in Patients with Previously Treated Chronic Myeloid Leukemia - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45Mkg2UzJVSGVVa2hRd2lLbmp4OURvN0kycmVoREVDMUs1bzR4cWtweUpCVkFoUl9XeEprdkJvRXFYc0dyRE1NUG5RS05fYUpGc0Nj?oc=5",
-      "published_at": "Thu, 31 Dec 2026 13:09:57 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "CLINICAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Indacaterol and glycopyrronium bromide powder for inhalation obtains clinical trial approval - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CRmYwQzByR3J4UlhnN1YxclNON1JMZnY0NnZaM0VTTDBYTUs0a2cyTFBqclZsM0NNSXNGLWowdkhBZUxLZGxmMkV2VFludWtqVFBz?oc=5",
-      "published_at": "Thu, 31 Dec 2026 08:16:09 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "CLINICAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Silexion Therapeutics Announces Successful Completion of First Cohort Dosing in Phase 2/3 Clinical Trial of SIL204 in Locally Advanced Pancreatic Cancer - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSbUd4OEoyOF9zNnRkR3VQa2JXcEItOTNLTlJmNUlsMWRoMlFnaEIxLW9iVGJqanFpc2RKODNMd1drWm45WGt1LVlzUDhEME51eFFJ?oc=5",
-      "published_at": "Thu, 31 Dec 2026 17:56:52 GMT",
-      "source": "FirstWord Pharma",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 4,
-      "signals": [
-        "CLINICAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVHB5T0FRTm4zYXJpdHY4d3FZcGh1N2E0SC1FV2FCZXk3N0VHYkNVWmlGS0taVWNTWUx5WmxmZGlWemwwbVZyYjdBNTN1cnZHeFRZRVB2SkloVi1BaFBUUFM4NFNHTzdJOVFTVm51bUdBb3JNUWkySld6OEwtbFJHaW16V0xZcGd1ZWxub3AxcHNnRnNGLVpQRVpjLS1vaXY2eVowak1Mc1lxWi04clowdTNyeDJiTTM4YlM2RTh1NWFMZjF0MXNuek5wSF9Vdw?oc=5",
-      "published_at": "Thu, 31 Dec 2026 17:41:08 GMT",
-      "source": "Reuters",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "SAFETY"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUcxMm1BNy13RDBOaWJrMlhQQ0F2RXc2MlJHTjBrRU9ud25OTkc1SzJJdFNKTFZmdHh3bTBfdkpSVURReGNZZmlsWjlUbkpka2FzNEk2NXhPX3JoVzhVTFRGV3VmTXd3WGk3cnBuei12RndCZF92THNzVUQ4R3pqbVJURjRsVUZ5N3RNU3VITklpaUVnWWRDbFhPWDZiZHFpZ2oxSHIzV2ZtTHc5YWdySmdIcFU0c3EzMTBXV2twdm96dw?oc=5",
-      "published_at": "Thu, 31 Dec 2026 16:41:14 GMT",
-      "source": "Reuters",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Fed injects $20.5 billion in repo facility ahead of year-end - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVjBjLVhrX25acHhxdU0wRlNNNzIzNXh0elhtemFzZjVLQUIwaUw2NDVBZGo2YmVpQ1NINW13OWE0SnVfc1BKNzJWUWJkSmlSc1o2cnc2UVp5bk82Yk1nOTlMRlNIY3R3Y1NMNG1MQ0QyT01lN2RVTnNCZEFMYlVFdGpzVXAya1BFbWdtTTI4dTY5REVRRExJcnRQTWR2WnpZYTRN?oc=5",
-      "published_at": "Thu, 31 Dec 2026 20:06:49 GMT",
-      "source": "Reuters",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Flood, avalanche warnings posted as California braces for year-end storms - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkdGTjJ5R1pTLUpISFFLUGIydy12dlpGSktfT3VLUWt2VERIU25UWGVPTm1hMGN5QXp0M2p1dmRhRWt0R1lQYjhMdFBBYnVDVC1fNlh2dXlZVVFKTERGVGVfMmRQSWJRVURnemwwemZ5VkkyMXdlQXJjc0l4a3hycDd5VkhTYU9Sb3drRWswck9udXY4bHE3NjBGdWFoOUlDZ1Qyb1JWQmdjV08td3NzNDM5cnpPMmpONjJmai0wSUs3TUc1Zmc2THVR?oc=5",
-      "published_at": "Thu, 31 Dec 2026 20:32:10 GMT",
-      "source": "Reuters",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "SAFETY"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Formycon and Zydus agree European licence for biosimilar FYB206 - Pharmaceutical Technology",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdjdwdmhZdkcyUnJBaEllbGVEVE5Ld2QyN2hLY0RTRGhGa1BqUy1vUHY3c2toUkxZVldYZ3BDOVlRYzRVT1RndHlQdFZBM0x0dzF5TGRNZTN5TVJ1MTJjVS1aWUNlS3hhWDkxT3RzaDVYeFRRYVE5aVRsbFpIcVdoODFB?oc=5",
-      "published_at": "Thu, 31 Dec 2026 10:37:06 GMT",
-      "source": "Pharmaceutical Technology",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "IP"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "India's Yes Bank shares drop after $7.5 billion SMBC deal sparks dilution concerns - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQV9OTmQ5UFdPRm90TDIycHlWalNISnBUVC1ORFRBNWdwNDRWZl9DbDU5aHE0R2t6MGtZRjhiWG1LczNQRkt4QmRDVktLS0pBMldCbVdIZC15bkFLbDc1RktWcGhEMnVuNkRwUjBxVVZORUFKU0R5blZrb2otVlAtbTdpR0FXQy0zYXllWEg4VUhwUDVLZ3hUNE4xajhOREpuTGt1b3ZkaW1GdFpoSV9fd0M0eFZiOEFRNFZJRk8yeGJZQTlMMnc?oc=5",
-      "published_at": "Thu, 31 Dec 2026 17:43:03 GMT",
-      "source": "Reuters",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "DEAL"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Intelligent Bio Solutions To Acquire SMARTOX - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OamhKaVFPdk52UTY0U3k5Mkd6U29aeFFEWTBXSklMX211Uy1BWkl5MkhfYnRFN1ZoZkloNHFpbTlROTlEd1dIZGZPc1pQSXpFd0RDWEFCT3ZxbTh3UFlqUnVZbVRDM2VJdG1mMVBPejY0UUw4WHlPNVdVemJxQQ?oc=5",
-      "published_at": "Thu, 31 Dec 2026 13:55:00 GMT",
+      "title": "Big Pharma Is Riding High. But A $120 Billion Patent Cliff And Cheaper Weight-Loss Drugs Could Spoil The Party. - International Business Times",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVnVhTGFwXzk1YnhRTTJHWmtLME1WdE5XWEtvOWFPQlhTY00temo4eXAxY2lRaWQwM2ktYUJHMGQ3bmY4RUhTMTcxOWVNelRZb0lEV1FGQlhtQzE3VGdGWE9rbV9wREtMYW5yZjdHUldsTjNSOEM3cEw2ZjVzbnpVN1hFc3JvV0h5Uy10bQ?oc=5",
+      "published_at": "Fri, 01 Jan 2027 11:36:01 GMT",
       "source": "Global gap recovery",
       "group": "GLOBAL",
       "verified_original": false,
       "timestamp_origin": "feed_or_index",
-      "score": 3,
+      "score": 6,
       "signals": [
-        "DEAL"
+        "DEAL",
+        "IP"
       ],
       "editorial_status": "DISCOVERY_READY",
       "original_url_verified": false
     },
     {
-      "title": "Junshi Biosciences Enters into License Agreement for JS203 (CD20/CD3 BsAb) with Fosun Wanbang - BioSpace",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOUNyVktzZnYydHpXVUQzZjdkWlg1LVZfNmx0dnZwYTRuWk4zckVPX3paWFBSVHNNdGxNakcyNWpXdkZkMk5GZE10WXFHTHZ1X0RWTE9MN2JGb1llcHNKbXUyUVVKUzZIc3YzSnJPZm94UkxBQ3VPUVJNMm5EcndKUnM3Rl96R1AtMmRndTU5cWpXaW93MTNoQS1aS1dXZkhkSTRoTnhScTFDbVVEN1JpMEZ0bEEwenozdnhzWVNDSTBHbk9obDYzamE2RQ?oc=5",
-      "published_at": "Thu, 31 Dec 2026 14:30:31 GMT",
-      "source": "BioSpace",
+      "title": "Big Pharma’s 2026 Launch Class Targets Mass Markets As Exclusivity Losses Loom - Scrip",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZnJqZVFERTcwYlJLNHRndFdHWUxtUFB6cUdSVWtTUjZOZGpNTV9zbkNWSnlkOEctXzNSSUtHakN2ZTljY0QzZ3NmSmRNX2pveFh6d0h6TDgxRTZJOHBSVzZGREROUWhZYWw3bExMTnkzaGNEOWRqbjdYUGxHZ3lac0ZOWXdSdDhxeVhybXM5REhORDQ4aXJZaW4zY2xSQng0MGtUR2RkNHFaWUJ0TVZrM25vbm1sM3NIS2Voa2JTQTVJUWJNUmF1WW5OaTY2UVEtUGdCRFFCVW5ydlRWWXMxNGRGbWF2SXJqMlE?oc=5",
+      "published_at": "Fri, 01 Jan 2027 13:33:00 GMT",
+      "source": "Scrip/Pink Sheet",
       "group": "GLOBAL",
       "verified_original": false,
       "timestamp_origin": "feed_or_index",
       "score": 3,
       "signals": [
-        "DEAL"
+        "IP"
       ],
       "editorial_status": "DISCOVERY_READY",
       "original_url_verified": false
     },
     {
-      "title": "Medical Device Recalls - U.S. Food and Drug Administration (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSjU2d2NPb0haMUJ4R3lSd3hhOUd2cmRBRGw0cGNUaDE5RlpaVGNUb2R6LWpURFIwdFFmUFJZMTVidVhxTF9YSkZaY3k0aGFBVUVxTllPYjNoOERjTEs5T0l3QUF6Q2lrbGFuX2F4MzZkQzMxUFpna183S0ZVRm5IY3JFb3dLOFBnZ1hvZmJxNnRGX0JzbjRBNEFadWRIcW12V09XNS0xcUdrZw?oc=5",
-      "published_at": "Thu, 31 Dec 2026 11:50:37 GMT",
-      "source": "FDA Press Releases",
-      "group": "GLOBAL",
-      "verified_original": false,
-      "timestamp_origin": "feed_or_index",
-      "score": 3,
-      "signals": [
-        "SAFETY"
-      ],
-      "editorial_status": "DISCOVERY_READY",
-      "original_url_verified": false
-    },
-    {
-      "title": "Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWduaENOU294RUhYZUpFMjFDcURsTExYaWpxMnV5RFdKMmlfREdrWFVkbUI2Z2tZX05OdGd6XzlWZmlqM0hNdGh1aWJ3MDAxeHcxZ0tIejEzTGdabkUtaVNCeXZQWVYxZWtaMGJDbW1wbEFGT0hoUEZSWXUzSjNiY3NOOWZ0VFZqVU5CMVZzZG5zb3JFeGMzckxFaldwRTZORW4tZ1hDczFHUldFZ2NzRVNKSU9rZTg?oc=5",
-      "published_at": "Thu, 31 Dec 2026 21:43:44 GMT",
+      "title": "India RBI receives $166.88 billion under concessional forex swap schemes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa0VBbGJUREVNbjM1NXlYbGtGSnV3VFpLTzhWc2ZtZHY3QUdLMjQ5LVpQUkRJb1JkMk9ZanNObWlOZ3FORDRHQ3ZNZnNGZ3EtX3lxWFdyN2N4MTBrYTdfUDVHREZNUlFqUlFmXzQzTTVpS3lPRkx0WWV0eFlzU082aWtNcDNhQzgwS21sTTVWWWUtM2QwUmozNmtnMW9pdEExSldCSndPQXA3SHZ3bFpWWDN4Y01mdW1EUGc?oc=5",
+      "published_at": "Fri, 01 Jan 2027 11:29:11 GMT",
       "source": "Reuters",
       "group": "GLOBAL",
       "verified_original": false,
       "timestamp_origin": "feed_or_index",
       "score": 3,
       "signals": [
-        "SAFETY"
+        "DEAL"
       ],
       "editorial_status": "DISCOVERY_READY",
       "original_url_verified": false
     },
     {
-      "title": "Sandoz launches generic semaglutide in Canada, advancing access to affordable GLP-1 treatment option in key global market - FirstWord Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xd0ZxTHpSVWhHTGQ3V3J0Y2JfUHRTNVNya2ltTXlMYTh5YUlUcXZUQXZKYUFzRFB2SDNUZkN6blBhQ0RKSEhwU1l4MVpHaU0yM3ow?oc=5",
-      "published_at": "Thu, 31 Dec 2026 21:09:18 GMT",
+      "title": "July - September 2026 | New Safety Information or Potential Signals of Serious Risks Identified by the FDA Adverse Event Monitoring System (AEMS) - FirstWord Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBY3FtVkpYVzlkSm1LclBZWVJXc1FsN0xtb25FM3h3Tnk0MjA2a0swbWRZXzB0RVpITlBDV2lRSXlzWXQ0US04Qlo2TWtMUjVkVXF3?oc=5",
+      "published_at": "Fri, 01 Jan 2027 21:07:32 GMT",
       "source": "FirstWord Pharma",
       "group": "GLOBAL",
       "verified_original": false,
       "timestamp_origin": "feed_or_index",
       "score": 3,
       "signals": [
-        "IP"
+        "SAFETY"
       ],
       "editorial_status": "DISCOVERY_READY",
       "original_url_verified": false
     },
     {
-      "title": "Trump signs US aviation safety bill after fatal air collision - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHI1TzZ5YzdBdXh3ZnVEdnZQZ1NnMjJCY0VRdWloNWZNaWx5Z20wSUlqLWNVQWlUOVQ0Mmo5X0tKV2QxQnhFbVlnVEthRjhFRTZIa2VkYmI5Y1dsaE1sYm1jMzd0dlg1dUNZQUdELU1uLXlVd3p1SjRxVkQ2d2xaRUV6ZmZrWFBWNFRQODA4TEw0c3dKMU9Rdm5pOGdnb0IyVGdWZHBNV21vaGNsWUFyOUdaQ1g?oc=5",
-      "published_at": "Thu, 31 Dec 2026 19:21:24 GMT",
+      "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
+      "published_at": "Fri, 01 Jan 2027 11:43:52 GMT",
       "source": "Reuters",
       "group": "GLOBAL",
       "verified_original": false,
@@ -228,24 +79,24 @@
       "original_url_verified": false
     },
     {
-      "title": "US judge rejects Trump administration bid to block Minnesota climate lawsuit - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcXk4N19Gc3BNcmtxcThTRU1xYTJXQnA2M0taeDVrbmFLVE1CdVdSa1ZMZ2lNMXI3Zk5XTE00ZGdZemQzZGdhUmZtLWxEaFFPN0xOWEtNYkRocXhDMVZJMS04MVhmMXJiUHVSWk5hSmU5OEFLY3NFN2lUSW9OUEN0N1FXdjNPc3Atb2pySDZqUUVJNHFRc0lPRWlSS1UyMTBNMXU5ZTZQYjYtbTZTVXQ4YVhQOVNWZWM5ZXVZSjVrZ2VnVktj?oc=5",
-      "published_at": "Thu, 31 Dec 2026 21:34:21 GMT",
-      "source": "Reuters",
+      "title": "Public Alert No. 052/2026 – Alert on the Recall of Multiple Batches of Clonotril (Clonazepam) 0.5 Mg Tablets in Singapore due to out-of-Specification Results – NAFDAC - FirstWord Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGakpGSFpUMS1xdHNOOVJEUWs5bHZOWUROQWlDNGlzTUZVaUVRWXhEV293LXJaRTI1M3lKSm5XazExZExVOHF2NlNhMFhaazVFVW9J?oc=5",
+      "published_at": "Fri, 01 Jan 2027 21:03:43 GMT",
+      "source": "FirstWord Pharma",
       "group": "GLOBAL",
       "verified_original": false,
       "timestamp_origin": "feed_or_index",
       "score": 3,
       "signals": [
-        "IP"
+        "SAFETY"
       ],
       "editorial_status": "DISCOVERY_READY",
       "original_url_verified": false
     },
     {
-      "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
-      "published_at": "Thu, 31 Dec 2026 16:31:45 GMT",
+      "title": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5",
+      "published_at": "Fri, 01 Jan 2027 16:08:07 GMT",
       "source": "Reuters",
       "group": "GLOBAL",
       "verified_original": false,
